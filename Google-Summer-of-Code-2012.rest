@@ -14,7 +14,7 @@ If you're interested in applying to work on statsmodels for Google's Summer of C
 Many questions can be answered by the `GSoC FAQ <http://www.google-melange.com/document/show/gsoc_program/google/gsoc2012/faqs>`_. 
 
 Ideas for Google Summer of Code 2012 Projects
-=============================================
+---------------------------------------------
 
 The area where the coverage in statsmodels is lacking is still pretty
 wide. So, if a student has a strong preference, then it should be or
