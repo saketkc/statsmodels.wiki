@@ -1,0 +1,13 @@
+.. math:: \\frac{x^5}{2*x + 1}
+
+:math:`x^5`
+
+The CDF is defined as:
+
+.. math:: \\exp\left(-\\lambda\\right)\\sum_{i=0}^{y}\\frac{\\lambda^{i}}{i!}
+
+where :math:`\\lambda` assumes the loglinear model. I.e.,
+
+.. math:: \\ln\\lambda_{i}=X\\beta
+
+The parameter `X` is :math:`X\\beta` in the above formula.
