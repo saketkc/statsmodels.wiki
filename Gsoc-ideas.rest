@@ -1,7 +1,7 @@
 Gsoc-Ideas
 ==========
 
-see `here <https://github.com/statsmodels/statsmodels/wiki/Google-Summer-of-Code-2012>`_
+For general information see `here <https://github.com/statsmodels/statsmodels/wiki/Google-Summer-of-Code-2012>`_
 
 Ideas for Google Summer of Code 2012 Projects
 ---------------------------------------------
