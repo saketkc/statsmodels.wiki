@@ -1,0 +1,4 @@
+Gsoc-Ideas
+==========
+
+see `here <https://github.com/statsmodels/statsmodels/wiki/Google-Summer-of-Code-2012>`_
