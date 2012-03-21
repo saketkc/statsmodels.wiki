@@ -1,16 +1,20 @@
 Google Summer of Code 2012
 ==========================
 
-Statsmodels is applying to participate for the fourth time in GSOC under 
+Statsmodels is participating for the fourth time in GSOC under 
 the umbrella of the the `Python Software Foundation <http://wiki.python.org/moin/SummerOfCode/2012>`_ .
 
 If you're interested in applying to work on statsmodels for Google's Summer of Code, you should:
 
  * get in touch with us on the statsmodels `mailing list <http://groups.google.com/group/pystatsmodels>`_ or with one of the mentors.
- * develop a viable project proposal. This ideas page is a start, but it's highly recommended to start to discuss it with us as early as possible.
+ * develop a viable project proposal. The `ideas page <https://github.com/statsmodels/statsmodels/wiki/Gsoc-ideas>`_ is a start, but it's highly recommended to start to discuss it with us as early as possible.
  * submit your proposal on the Google Summer of Code student portal early so we can help you refine it
 
 Many questions can be answered by the `GSoC FAQ <http://www.google-melange.com/document/show/gsoc_program/google/gsoc2012/faqs>`_. 
+
+Students should read the PSF `Google Summer of Code Expectations <http://wiki.python.org/moin/SummerOfCode/Expectations>`_ to understand what is expected of accepted students. 
+
+Our **ideas** page is `here <https://github.com/statsmodels/statsmodels/wiki/Gsoc-ideas>`_
 
 
 
