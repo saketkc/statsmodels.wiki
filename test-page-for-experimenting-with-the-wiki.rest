@@ -1,3 +1,6 @@
+\[ P(E) = {n \choose k} p^k (1-p)^{ n-k} \]
+
+
 .. math:: \\frac{x^5}{2*x + 1}
 
 :math:`x^5`
@@ -6,8 +9,19 @@ The CDF is defined as:
 
 .. math:: \\exp\left(-\\lambda\\right)\\sum_{i=0}^{y}\\frac{\\lambda^{i}}{i!}
 
-where :math:`\\lambda` assumes the loglinear model. I.e.,
+where :math:`\\lambda` \( \lambda \) assumes the loglinear model. I.e.,
 
 .. math:: \\ln\\lambda_{i}=X\\beta
 
 The parameter `X` is :math:`X\\beta` in the above formula.
+
+math without rst markup see `https://github.com/github/gollum`_
+
+\[ y = f(X \beta) + \epsilon \]
+
+\[ E(X_t, \epsilon_t) = 0 \]
+
+\[ E(\epsilon_t, \epsilon_{t'}) = 0 \hspace{3} \textbf{for all} \hspace{3} t \neq t' \]
+
+If we additionally assume that the errors are i.i.d. normal, then ...
+
