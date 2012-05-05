@@ -1,6 +1,5 @@
-
-Nonparametric Estimation
-========================
+SMEP: Nonparametric Estimation
+==============================
 
 George Panterov (Ralf Gommers)
 
