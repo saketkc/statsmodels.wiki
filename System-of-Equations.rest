@@ -1,5 +1,5 @@
-Estimating system of equations
-==============================
+SMEP: System of Equations
+=========================
 
 Alexandre Crayssac (Josef Perktold)
 
