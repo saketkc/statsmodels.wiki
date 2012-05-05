@@ -1,6 +1,5 @@
-
-Extension to Non Linear Models
-==============================
+SMEP: Non Linear Models
+=======================
 
 Divyanshu Bandil (Josef Perktold)
 
