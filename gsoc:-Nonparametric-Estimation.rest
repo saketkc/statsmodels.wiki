@@ -18,14 +18,14 @@ become more and more appealing to researchers. There are several
 commercial packages such as Matlab and Mathematica that can currently 
 handle some nonparametric estimation. In addition some open source 
 packages like R have libraries that can handle some nonparametric 
-estimation [4]_ . The goal of this project is to develop an open-source, 
+estimation `[4]`_ . The goal of this project is to develop an open-source, 
 Python-based alternative to these sources within statsmodels (see `[1]`_ 
-and [6]) which would make the package even more appealing to 
+and `[6]`_) which would make the package even more appealing to 
 practitioners and academics and hopefully make Python the primary 
 choice for computational work. 
 
 The main focus of my summer work will be to expand the current 
-nonparametric capabilities of statsmodels [2,3] in three main 
+nonparametric capabilities of statsmodels `[2]`_ `[3]`_, in three main 
 directions: develop the fully data-driven bandwidth selection methods 
 and improve the existing “rule-of-thumb” methods; make it possible to 
 handle conditional and unconditional multivariate kernel density 
@@ -37,7 +37,7 @@ Project Schedule
 
 Pre-GSoC 
 Get familiar with the profiling tools for Python and organize and 
-familiarize with the existing code in the sandbox [3]. Look for 
+familiarize with the existing code in the sandbox `[3]`_. Look for 
 tutorials for optimization for speed of the data-driven methods for 
 bandwidth selection. 
 
@@ -69,7 +69,7 @@ backbone of the models to come. Code the appropriate tests for the
 conditional, unconditional density estimators and the nonparametric 
 regression. Cross-check results with the nonparametric package “np” 
 written for R and make sure all computational methods are working 
-properly [4]. 
+properly `[4]`_. 
 
 Week 8 – 10 (July 16 – July 29) 
 Begin work on extending the model library. Write two classes that can 
@@ -81,7 +81,7 @@ Explore the feasibility of including more advanced models such as
 nonparametric simultaneous equation models and nonparametric panel 
 data models. Check if there is existing code that overlaps and start 
 the groundwork. These should overlap with the current existing 
-capabilities of statsmodels [1]. Begin work on the documentation for 
+capabilities of statsmodels `[1]`_. Begin work on the documentation for 
 the models and start writing tests for the nonparametric models 
 developed in the second half of the summer. Compare results with 
 other existing packages. 
@@ -94,17 +94,26 @@ any issues with the documentation are complete.
 References
 ----------
 
-External hyperlinks, like Python_.
-
-.. _Python: http://www.python.org/ 
-
-.. [4]: http://cran.r-project.org/web/packages/np/index.html 
-
 .. _[1]: http://statsmodels.sourceforge.net/ 
 
-.. _[2]: https://github.com/statsmodels/statsmodels/tree/master/statsmodels/no... 
+.. _[2]: https://github.com/statsmodels/statsmodels/tree/master/statsmodels/nonparametric
 
-[3] https://github.com/statsmodels/statsmodels/tree/master/statsmodels/sa... 
-[4] http://cran.r-project.org/web/packages/np/index.html 
-[5] https://github.com/gpanterov/Nonparametric-kernel-density-estimation 
+.. _[3]: https://github.com/statsmodels/statsmodels/tree/master/statsmodels/sandbox/nonparametric
+
+.. _[4]: http://cran.r-project.org/web/packages/np/index.html
+
+.. _[5]: https://github.com/gpanterov/Nonparametric-kernel-density-estimation
+
+.. _[6]: https://code.launchpad.net/statsmodels 
+
+[1] http://statsmodels.sourceforge.net/
+
+[2] https://github.com/statsmodels/statsmodels/tree/master/statsmodels/nonparametric
+
+[3] https://github.com/statsmodels/statsmodels/tree/master/statsmodels/sandbox/nonparametric
+
+[4] http://cran.r-project.org/web/packages/np/index.html
+
+[5] https://github.com/gpanterov/Nonparametric-kernel-density-estimation
+
 [6] https://code.launchpad.net/statsmodels 
