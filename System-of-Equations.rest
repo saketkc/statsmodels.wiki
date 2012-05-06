@@ -18,7 +18,7 @@ Project
 
 The project proposes to provide classes and functions to easily manipulate, estimate and test system of linear regressions within the statsmodels module. Such software already exists and I decide to base my proposed features on the systemfit package for R (see `[1]`_) which has the advantages of being open source and since it has been tested on a variety of datasets its reliability is demonstrated. 
 
-We restrict the field of study to system of equations which contains only linear equations between response and explanatory variables (see `[7]`_ for a general discussion). There exists two main type of system of linear equations. The more traditional multivariate linear model does not allow for the response variable of one regression equation to appear as predictor in another equation. On the contrary, we speak of simultaneous equation system (SEM) when this restriction is waived. These structural equations are meant to represent causal relationships among the variables in the model.
+We restrict the field of study to system of equations which contains only linear equations between response and explanatory variables (see `[3]`_ for a general discussion). There exists two main type of system of linear equations. The more traditional multivariate linear model does not allow for the response variable of one regression equation to appear as predictor in another equation. On the contrary, we speak of simultaneous equation system (SEM) when this restriction is waived. These structural equations are meant to represent causal relationships among the variables in the model.
 
 First I will focus on estimating systems of equations with purely exogenous regressors because the computation of parameters follow straightforward and general matrix computations. In this case the system of equations can be consistently estimated by ordinary least squares (OLS), weighted least squares (WLS), and seemingly unrelated regression (SUR). If the disturbances across equations are not contemporaneously correlated and have the same variance in each equation, the GLS estimator is equivalent to OLS and it is efficient. The weighted least squares (WLS) estimator allows for different variances of the disturbance terms in the different equation but assumes that the disturbance terms are not contemporaneously correlated. If the disturbances are contemporaneously correlated, a generalized least squares (GLS) estimation leads to an efficient estimator for the coefficients. In this case, the GLS estimator is generally called "seemingly unrelated regression" (SUR) estimator.
 
@@ -30,7 +30,7 @@ Besides we will provide many statistics about regressions like estimator of the 
 Timeline
 --------
 
-I already set up my development environment (including python, modules and git), and I have made a patch to the existing partial code for estimating system of equations in statsmodels (see `[6]`_). Between acceptance and the beginning of the program I have my final exams but I hope there will be time for getting more familiar with python modules I plan to use (e.g. numpy, pandas) and for reviewing some econometrics chapters.
+I already set up my development environment (including python, modules and git), and I have made a patch to the existing partial code for estimating system of equations in statsmodels (see `[2]`_).
 
     Weeks [1,4]
         Data structures : user and internal representation of data (using pandas)
@@ -55,29 +55,13 @@ References
 
 .. _[1]: http://cran.r-project.org/web/packages/systemfit/vignettes/systemfit.pdf
 
-.. _[2]: http://www.tse-fr.eu/
+.. _[2]: https://github.com/statsmodels/statsmodels/pull/198
 
-.. _[3]: http://www.france-ioi.org/user/perso.php?sLogin=lock
-
-.. _[4]: http://orac.amt.edu.au/fario/fario07results.html
-
-.. _[5]: http://ackrite.org/rapport_INRA_L3.pdf
-
-.. _[6]: https://github.com/statsmodels/statsmodels/pull/198
-
-.. _[7]: Russell Davidson and James G. MacKinnon (2004). Econometric Theory and Methods. Oxford University Press, chapter 12
+.. _[3]: Russell Davidson and James G. MacKinnon (2004). Econometric Theory and Methods. Oxford University Press, chapter 12
 
 
 [1] http://cran.r-project.org/web/packages/systemfit/vignettes/systemfit.pdf
 
-[2] http://www.tse-fr.eu/
+[2] https://github.com/statsmodels/statsmodels/pull/198
 
-[3] http://www.france-ioi.org/user/perso.php?sLogin=lock
-
-[4] http://orac.amt.edu.au/fario/fario07results.html
-
-[5] http://ackrite.org/rapport_INRA_L3.pdf
-
-[6] https://github.com/statsmodels/statsmodels/pull/198
-
-[7] Russell Davidson and James G. MacKinnon (2004). Econometric Theory and Methods. Oxford University Press, chapter 12
+[3] Russell Davidson and James G. MacKinnon (2004). Econometric Theory and Methods. Oxford University Press, chapter 12
