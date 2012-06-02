@@ -2,7 +2,10 @@ Scratch Notes
 =============
 
 
-loading json ::
+loading json
+------------
+
+::
 
  >>> import statsmodels.stats.tests
  >>> cur_dir = statsmodels.stats.tests.__path__[0]
