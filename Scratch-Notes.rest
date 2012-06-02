@@ -16,4 +16,4 @@ loading json
  [u'cooks', u'std.res', u'dfits', u'std.err', u'std.dev', u'correlation', u'cov.unscaled', 
   u'stud.res', u'hat', u'cov.scaled']
 
-used in "statsmodels\stats\tests\test_diagnostic.py"
+used in ``statsmodels\stats\tests\test_diagnostic.py``
