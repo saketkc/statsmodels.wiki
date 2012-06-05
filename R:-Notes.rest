@@ -5,6 +5,8 @@ Some collected notes for using R.
 
 **Warning** I don't know much R. So this might not be the best way to do it
 
+TODO: SUR example, sink, commit cat_items
+
 Introspection
 -------------
 Assuming we already made a call to systemfit and assigned the results to ``SUR`` ::
