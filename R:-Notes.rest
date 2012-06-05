@@ -62,6 +62,8 @@ A for loop that prints out all numeric attributes as python code that creates nu
 Create named list and save to python module and ``R2nparray``
 -------------------------------------------------------------
 
+::
+
     > aa = list(covparams=SUR$coefCov, rank=SUR$rank)
     > R2nparray(aa, fname="temp3.py")    
 
@@ -78,7 +80,7 @@ The content of ``temp3.py`` module is then ::
 Saving a dataframe
 ------------------
 
-``f`` is a data frame with fitted values from the ``SUR` model
+``f`` is a data frame with fitted values from the ``SUR` model ::
 
     > class(f)
     [1] "data.frame"
@@ -123,27 +125,28 @@ The resulting python module contains the merged content ::
 Save all ``cat_items``
 ----------------------
 
-a new version that saves everything that is not blacklisted, but currently mainly numerical types are useful::
+a new version that saves everything that is not blacklisted, but currently mainly numerical types are useful.
+(TODO:not committed to statsmodels/tools yet, and no name cleaning)::
 
-    > cat_items(SUR, blacklist=c("eq", "control"))
-    call = '''systemfit(formula = formula, method = "SUR", data = panel)'''
-    coefficients = np.array([0.9979991848420328,...,0.0429020916196108]).reshape(15,1, order='F')
-
-
-    coefCov = np.array([157.3943509170185,...,0.002035467551712387]).reshape(15,15, order='F')
+    > cat_items(SUR, prefix="sur.", blacklist=c("eq", "control"))
+    sur.call = '''systemfit(formula = formula, method = "SUR", data = panel)'''
+    sur.coefficients = np.array([0.9979991848420328,...,0.0429020916196108]).reshape(15,1, order='F')
 
 
-    residCovEst = np.array([176.3202565715889,...,104.3078782568039]).reshape(5,5, order='F')
+    sur.coefCov = np.array([157.3943509170185,...,0.002035467551712387]).reshape(15,15, order='F')
 
 
-    residCov = np.array([180.2786473970981,...,111.6549965340746]).reshape(5,5, order='F')
+    sur.residCovEst = np.array([176.3202565715889,...,104.3078782568039]).reshape(5,5, order='F')
 
 
-    method = SUR
-    rank = 15
-    df.residual = 85
-    iter = 1
-    panelLike = '''TRUE'''
+    sur.residCov = np.array([180.2786473970981,...,111.6549965340746]).reshape(5,5, order='F')
+
+
+    sur.method = SUR
+    sur.rank = 15
+    sur.df.residual = 85
+    sur.iter = 1
+    sur.panelLike = '''TRUE'''
 
 
 
