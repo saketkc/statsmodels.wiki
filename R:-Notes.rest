@@ -26,7 +26,7 @@ Assuming we already made a call to systemfit and assigned the results to ``SUR``
      [1] "eq"           "call"         "coefficients" "coefCov"      "residCovEst"  "residCov"     "method"       "rank"        
      [9] "df.residual"  "iter"         "control"      "panelLike"   
 
-    $class
+    $class(SUR)
     [1] "systemfit"
 
     > cc = SUR$coefCov
