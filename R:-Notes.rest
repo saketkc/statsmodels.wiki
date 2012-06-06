@@ -5,7 +5,14 @@ Some collected notes for using R.
 
 **Warning** I don't know much R. So this might not be the best way to do it
 
-TODO: SUR example, sink, commit cat_items
+The SUR example and the new helper functions are currently in my `branch <https://github.com/josef-pkt/statsmodels/compare/774824f9...Rtopy>`_
+
+Skipper's original file is in ``tools/R2nparray``
+
+The files can be sourced in R to make the helper functions available (for example with Windows path separators) ::
+
+    source("E:\\path_to_repo\\tools\\R2nparray\\R\\R2nparray.R")
+    source("E:\\path_to_repo\\tools\\topy.R")
 
 Introspection
 -------------
@@ -32,8 +39,8 @@ Assuming we already made a call to systemfit and assigned the results to ``SUR``
     > class(SUR$eq)
     [1] "list"
 
-Looping over names and ``mkarray``
-----------------------------------
+Looping over names - ``mkarray``
+--------------------------------
 
 A for loop that prints out all numeric attributes as python code that creates numpy arrays.
  * ``SUR[ [name]]`` or ``get(SUR, name)`` accesses the names attributes (?) of the object SUR.
@@ -59,8 +66,8 @@ A for loop that prints out all numeric attributes as python code that creates nu
 
     iter = np.array([1])
 
-Create named list and save to python module and ``R2nparray``
--------------------------------------------------------------
+Create named list and save to python module - ``R2nparray``
+-----------------------------------------------------------
 
 ::
 
@@ -122,8 +129,8 @@ The resulting python module contains the merged content ::
     >>> temp5.covparams.shape
     (15, 15)
 
-Save all ``cat_items``
-----------------------
+Save all - ``cat_items``
+------------------------
 
 a new version that saves everything that is not blacklisted, but currently mainly numerical types are useful.
 (TODO:not committed to statsmodels/tools yet, and no name cleaning)::
