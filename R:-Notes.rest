@@ -148,5 +148,21 @@ a new version that saves everything that is not blacklisted, but currently mainl
     sur.iter = 1
     sur.panelLike = '''TRUE'''
 
+Redirecting output to file - ``sink``
+-------------------------------------
 
+Our helper functions use ``cat`` to write the output. ``cat`` print the strings to the standard output. The output can be redirected to a file using ``sink``, for example ::
+
+    fname = "tmp_sur.py"
+    append = TRUE
+
+    sink(file=fname, append=append)
+    mkarray(SUR$coefficients, "params")
+    mkarray(SUR$coefCov, "cov_params")
+    mkarray(SUR$residCovEst, "resid_cov_est")
+    mkarray(SUR$residCov, "resid_cov")
+    mkarray(SUR$df.residual, "df_resid")
+    sink()
+
+``sink()`` clears the redirecting of the output. When there is an exception in the code, then ``sink()`` is not called and the interpreter shell doesn't print any output anymore. Typing ``sink()`` once or several times will bring the standard output back to the shell.
 
