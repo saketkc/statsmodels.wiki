@@ -1,5 +1,5 @@
 SMEP-D: Data Structures for Input to Models
-=============++============================
+===========================================
 
 **Status:** Discussion
 
