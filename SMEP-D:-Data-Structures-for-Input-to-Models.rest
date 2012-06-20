@@ -1,5 +1,5 @@
-SMEP: Data Structures for Input to Models
-=========================================
+SMEP-D: Data Structures for Input to Models
+=============++============================
 
 **Status:** Discussion
 
