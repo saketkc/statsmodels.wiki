@@ -16,6 +16,27 @@ Students should read the PSF `Google Summer of Code Expectations <http://wiki.py
 
 Our **ideas** page is `here <https://github.com/statsmodels/statsmodels/wiki/Gsoc-ideas>`_
 
+Our accepted students
+---------------------
+
+Divyanshu Bandil
+blog: http://nonlinearstatsmodels.blogspot.in/
+blog feed: http://nonlinearstatsmodels.blogspot.com/feeds/posts/default
+
+Alexandre Crayssac
+blog: http://blog.a.crayssac.net/
+blog feed: http://ackrite.org/blog/?feed=rss2
+
+Justin Grana
+blog: http://landopystat.blogspot.ca/2012/04/it-beginskind-of.html
+blog feed: http://landopystat.blogspot.ca/feeds/posts/default
+
+Georgi Panterov
+blog: http://statsmodels-np.blogspot.ca/2012/04/gsoc-application.html
+blog feed: http://statsmodels-np.blogspot.com/feeds/posts/default
+
+
+
 
 
 
