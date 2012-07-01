@@ -3,6 +3,8 @@ SMEP: Goodness of fit tests
 
 **Status:** partially implemented, largely planning
 
+.. contents::
+
 Continuous Distributions
 ------------------------
 
