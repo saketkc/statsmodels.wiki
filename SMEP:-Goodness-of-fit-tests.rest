@@ -72,6 +72,7 @@ case: Distributions with estimated shape parameters
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 In this case the asymptotic distribution is not nuisance parameter free. 
+
 P-values or critical values can be obtained through Monte Carlo simulation, and maybe parametric bootstrap.
 
 Tests based on binned data
@@ -82,11 +83,7 @@ chisquare test:
    But, parameters are supposed to be estimated by MLE with the binned data in order 
    for the chis-square distribution to be the correct distribution of the test statistic.
 
-
-
-
-
-
+see also special cases or applications below, at end
 
 Discrete Distributions
 ----------------------
@@ -113,4 +110,53 @@ Other Cases
 Copulas
 ~~~~~~~
 for multivariate case.
+
+GOF for Regression
+~~~~~~~~~~~~~~~~~~
+
+Since parameters are estimated, this should be taken into account in the distribution. Escanciano 2006 uses bootstrap.
+
+I don't remember what I looked at, I didn't read these two papers:
+
+Escanciano, J. Carlos. 2006. “A Consistent Diagnostic Test for Regression Models Using Projections.” Econometric Theory 22 (06): 1030–1051. doi:10.1017/S0266466606060506.
+
+Bierens, Herman J., and Li Wang. 2012. “Integrated Conditional Moment Tests for Parametric Conditional Distributions.” Econometric Theory 28 (02): 328–362. doi:10.1017/S0266466611000168.
+
+GOF against Specific Alternatives
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Most or all of the tests above are omnibus tests that are consistent against all alternatives. Instead, in many applications we are interested in a specific distribution as alternative. For example in lifetime estimation, weibull against exponential (?) or Poisson versus Negative-Binomial for count data models.
+
+Tests for Shape of the distribution
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+examples: tests for symmetry, test for increasing or decreasing hazard rate, ...
+
+
+Implementation
+--------------
+
+specific functions
+
+TableDist
+
+GOF Class
+
+Monte Carlo p-values
+
+Bootstrap
+
+Smoothed non-parametric distribution for the distribution of the test statistic and p-values
+
+
+References
+----------
+
+D’Agostino, Ralph B., and Michael A. Stephens. 1986. Goodness-Of-Fit Techniques. M. Dekker.
+
+Stephens, M. A. 1970. “Use of the Kolmogorov-Smirnov, Cramer-Von Mises and Related Statistics Without Extensive Tables.” Journal of the Royal Statistical Society. Series B (Methodological) 32 (1) (January 1): 115–122.
+
+Stephens, M. A. 1974. “EDF Statistics for Goodness of Fit and Some Comparisons.” Journal of the American Statistical Association 69 (347): 730–737. doi:10.2307/2286009.
+
+Stephens, M.A. 1986: Tests based on EDF statistics. In: D'Agostino, R.B. and Stephens, M.A., eds.: Goodness-of-Fit Techniques. Marcel Dekker, New York, page 97-193
 
