@@ -148,6 +148,18 @@ Bootstrap
 
 Smoothed non-parametric distribution for the distribution of the test statistic and p-values
 
+Open Issues
+-----------
+
+**serial dependence of data:** 
+
+almost all tests above assume i.i.d. sampling. This might not be a problem when we look at residuals or innovations, but will be in other cases with dependent data. 
+
+Paper for conditional Kolmogorov-Smirnov test with bootstrap p-values (which ?)
+
+**estimation of distributions:**
+
+still a shaky in scipy, I will get some special cases from Stephens' papers
 
 References
 ----------
