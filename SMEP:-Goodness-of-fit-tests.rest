@@ -1,0 +1,116 @@
+SMEP: Goodness of fit tests
+===========================
+
+**Status:** partially implemented, largely planning
+
+Continuous Distributions
+------------------------
+
+ * binning, sup and square integral based tests
+ * special cases, for example many tests for normality
+ * empirical characteristic function - nothing yet
+ * graphical, visual "tests", qqplot
+
+Case: Known distribution
+~~~~~~~~~~~~~~~~~~~~~~~~
+
+Kolmogorov-Smirnov test
+^^^^^^^^^^^^^^^^^^^^^^^
+
+scipy, statsmodels
+
+Anderson-Darling
+^^^^^^^^^^^^^^^^
+
+kuiper (Anne) but no license
+
+General Class
+^^^^^^^^^^^^^
+
+Stephens' papers, based on tables of critical values
+for D+, D-, D, V, W2, U2, A2
+
+case: Location-Scale Distributions and nuisance parameter free asymptotic distributions
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+If location and scale are estimated, but there are no shape parameters to be estimated, then the distribution of the test statistic does not depend on the true parameters. In this case, we can use tables for the distributions or exact or approximate formulas.
+
+special case: Normal
+^^^^^^^^^^^^^^^^^^^^
+tests with estimated location and scale, i.e. mean and standard deviation.
+
+various tests in scipy and statsmodels: shapiro, omnibus, skew, kurtosis, ...
+
+*Anderson-Darling* statsmodels.stats
+*Kolmogorov-Smirnov* Lilliefors in statsmodels.stats
+
+special case: Exponential
+^^^^^^^^^^^^^^^^^^^^^^^^^
+
+part of GOF class - Stephens, 
+
+special cases - Stephens'
+^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Stephens 1986: chapter 4 in D'Agostini and Stephens
+see also SAS manual (?)
+
+distributions:
+
+ * normal distribution
+ * exponential distribution
+ * extreme value distribution
+ * Weibull distribution
+ * Gamma distribution (approximate)
+ * Logistic distribution
+ * Cauchy distribution
+ * VonMises distribution
+
+Stephens 1986 and other Stephens papers have tables of critical values if no, one or two parameters are estimated.
+
+case: Distributions with estimated shape parameters
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+In this case the asymptotic distribution is not nuisance parameter free. 
+P-values or critical values can be obtained through Monte Carlo simulation, and maybe parametric bootstrap.
+
+Tests based on binned data
+^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+chisquare test: 
+
+   But, parameters are supposed to be estimated by MLE with the binned data in order 
+   for the chis-square distribution to be the correct distribution of the test statistic.
+
+
+
+
+
+
+
+Discrete Distributions
+----------------------
+
+Chisquare Test
+~~~~~~~~~~~~~~
+standard for discrete distribution.
+
+Main question is binning. For chisquare test to be a good approximation for the distribution of the test statistic, the expected bin size should be 5 observations. There is also a rule that a percentage of bins should have enough observations.
+
+Special case: multinomial distribution in contingency table, implemented in scipy.stats (Warren)
+
+*Status* implemented
+
+Power Discrepancy
+~~~~~~~~~~~~~~~~~
+A general class of discrete tests with asymptotic chi-square distributions that include chisquare test and likelihood ratio tests as special cases.
+
+*Status* test implemented, but assumes binned and expected number of observations
+
+Other Cases
+-----------
+
+Copulas
+~~~~~~~
+for multivariate case.
+
