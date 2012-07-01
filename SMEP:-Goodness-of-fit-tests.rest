@@ -8,8 +8,10 @@ SMEP: Goodness of fit tests
 Continuous Distributions
 ------------------------
 
- * binning, sup and square integral based tests
+ * binning, 
+ * sup and square integral based tests
  * special cases, for example many tests for normality
+ * smooth tests (Neyman, series expansion)
  * empirical characteristic function - nothing yet
  * graphical, visual "tests", qqplot
 
