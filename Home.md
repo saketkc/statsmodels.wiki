@@ -2,7 +2,7 @@ Welcome to the statsmodels wiki!
 
 ## Examples
 
-On this page you will find a collection of user-contributed usage examples for `statsmodels`. Please include your own!
+On [the examples page](https://github.com/statsmodels/statsmodels/wiki/Examples:-user-contributions) you will find a collection of user-contributed usage examples for `statsmodels`. Please include your own!
 
 [Statsmodels user-contributed examples page](https://github.com/statsmodels/statsmodels/wiki/Examples:-user-contributions)
 
