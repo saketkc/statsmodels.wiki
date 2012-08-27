@@ -1,6 +1,6 @@
 **Welcome to the statsmodels wiki!**
 
-[Examples](Examples:-user-contributions)
+[Examples](https://github.com/statsmodels/statsmodels/wiki/Examples:-user-contributions)
 
 see Pages for the content
 
