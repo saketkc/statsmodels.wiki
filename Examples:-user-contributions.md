@@ -15,9 +15,6 @@ http://nbviewer.ipython.org/3484337)
 + Getting started
     - [IPython Notebook](https://gist.github.com/3485014)
     - [HTML view](http://nbviewer.ipython.org/3485014)
-+ Ordinary least squares regression
-    - [IPython Notebook](https://gist.github.com/3484337)
-    - [HTML view](http://nbviewer.ipython.org/3484337)
 + Autoregressive Moving Average (ARMA) Model
     - [IPython Notebook](https://gist.github.com/3484395)
     - [HTML view](http://nbviewer.ipython.org/3484395)
@@ -33,6 +30,9 @@ http://nbviewer.ipython.org/3484337)
 + Generic Maximum Likelihood Model
     - [IPython Notebook](https://gist.github.com/3484300)
     - [HTML view](http://nbviewer.ipython.org/3484300)
++ Ordinary least squares regression
+    - [IPython Notebook](https://gist.github.com/3484337)
+    - [HTML view](http://nbviewer.ipython.org/3484337)
 + Out of sample prediction
     - [IPython Notebook](https://gist.github.com/3484340)
     - [HTML view](http://nbviewer.ipython.org/3484340)
