@@ -18,7 +18,7 @@ On [the examples page](https://github.com/statsmodels/statsmodels/wiki/Examples:
 
 other ideas and projects:
 
-+ [Gsoc-Ideas](https://github.com/statsmodels/statsmodels/wiki/Gsoc-ideas)
++ [Ideas for Enhancement Projects](https://github.com/statsmodels/statsmodels/wiki/Ideas-for-Enhancement-Projects)
 + [SMEP D: Blacklisting Results](https://github.com/statsmodels/statsmodels/wiki/SMEP-D:-Blacklisting-Results)
 + [SMEP D: Data Structures for Input to Models](https://github.com/statsmodels/statsmodels/wiki/SMEP-D:-Data-Structures-for-Input-to-Models)
 + [SMEP: Goodness-of-fit-tests](https://github.com/statsmodels/statsmodels/wiki/SMEP:-Goodness-of-fit-tests)
