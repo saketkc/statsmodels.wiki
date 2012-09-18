@@ -1,10 +1,7 @@
-Gsoc-Ideas
-==========
+Ideas for Enhancement Projects
+==============================
 
-For general information see `here <https://github.com/statsmodels/statsmodels/wiki/Google-Summer-of-Code-2012>`_
-
-Ideas for Google Summer of Code 2012 Projects
----------------------------------------------
+*editorial comment*: This is an updated version of *Ideas for Google Summer of Code 2012 Projects*
 
 The area where the coverage in statsmodels is lacking is still pretty
 wide. So, if a student has a strong preference, then it should be or
@@ -21,8 +18,14 @@ of a mentor with sufficient expertise to advice.
 The following are some ideas. If you are interested in one of the
 topics, we can also help with additional information.
 
+Current or Recent Projects
+--------------------------
+
 Support for formulas and categorical data
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Status: implemented and will be release in statsmodels 0.5
+Author: Skipper Seabold based on ``patsy``, Nathaniel Smith's formula package
+
 Convenient support for categorical explanatory variables is still 
 largely lacking in statsmodels. This can follow up on the existing 
 formula implementation of Jonathan and of Nathaniel, and the start of
@@ -32,11 +35,35 @@ familiar with the formula framework in R.
 
 Extend linear models to non-linear models
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Status: was a GSOC 2012 project, partially finished, Pull Request
+
 Linear_model, robust_linear_model and generalized_linear_model could all 
 take a given non-linear function y = f(x, parameters) instead of the
 current linear version y = X*beta. Technically this can follow mostly
 the pattern of the current linear versions, but requires that one gets
 familiar with all three models.
+
+System of Equations
+~~~~~~~~~~~~~~~~~~~
+Status: GSOC 2012 project, Pull Request to be merged
+multivariate models, seemingly unrelated regression, simultaneous equation models
+
+Empirical Likelihood
+~~~~~~~~~~~~~~~~~~~~
+Status: GSOC 2012 project, first part merged, will be released in statsmodels 0.5
+
+Nonparametrics - Kernel Methods
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Status: GSOC 2012 project, Pull Request
+
+Tobit - Censored or Truncated Regression
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Status: Pull Request
+
+
+
+Ideas and Open Projects
+-----------------------
 
 Instrumental Variables and GMM
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -58,6 +85,12 @@ similar ideas but different implementation from a statistics or an
 econometrics viewpoint.
 Estimation and inference based on moment conditions or estimating
 equations based on a panel or longitudinal structure of the data.
+
+Mixed Effects Models for Non-Normal Distributions
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Review for Generalized Linear Mixed Models:
+Dean, C. B., and Jason D. Nielsen. 2007. “Generalized Linear Mixed Models: a Review and Some Extensions.” Lifetime Data Analysis 13 (November 14): 497–512. doi:10.1007/s10985-007-9065-x.
+
 
 Time Series Analysis: non-linear models
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -87,6 +120,7 @@ needs cleanup, enhancements and verification.
 
 Expand graphics support with matplotlib
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Status: slowly increasing, pandas had a GSOC 2012 project
 statsmodels has some plots with matplotlib included, but compared to
 other statistical packages there are still gaps. An idea would be
 to implement graphics with a coverage similar to other statistical
@@ -98,10 +132,6 @@ Other (fill in the details)
 survival, duration
 
 two stage models (e.g. Heckman sample selection)
-
-system of equations
-
-multivariate models (several endogenous/response variables)
 
 extension to discrete models
 
