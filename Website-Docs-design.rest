@@ -24,3 +24,25 @@ Logo
 ----
 
 In addition to static versions in the appropriate directory, we host the banner logo in vector format at ``statsmodels_hybi_banner.svg``. This is the reference implementation, and most banners and icons should be derived form it. The background of this image should be set to the same color as the background-color of ``div.headerwrap``, ``div.related``, and header backgrounds in ``sphinxsidebar``. 
+
+Expand/Collapse the Table of Contents
+-----------------------------
+
+To expand and collapse the table of contents, we use `mktree <http://www.javascripttoolbox.com/lib/mktree/>`_ (MIT license). This requires inclusion of the following files in the ``static`` folder: 
+
++ mktree.js
++ mktree.css
++ bullet.gif
++ plus.gif
++ minus.gif
+
+The current solution is not really Sphinx-compliant, but it is very simple and works quite well: 
+
+1. Build your docs as usual, using a toctree directive to generate a TOC
+2. use the ``tools/fold_toc.py`` helper script to insert links to ``mktree.js`` and ``mktree.css`` in the ``<head>`` of ``index.html``
+3. use ``fold_toc.py`` to replace the toctree sphinx classes to ``mktree``-compatible entries. 
+4. Automate the process by executing ``fold_toc.py`` from ``docs/Makefile``. 
+
+One problem with this workflow is that ``fold_toc.py`` is barebones and only uses `re.sub()` to replace the toctree element to mktree element. In doing so, it gives the same unique identifier to each table of content included on a given single html page. The consequence of this is that calls to mktree's "Collapse All" and "Expand All" will not work if there are multiple Sphinx TOCs per page (though the folding/expanding itself will still work). 
+
+In the future, ``fold_toc.py`` should be improved to detect how many TOCs are present on a page, and to give them each a unique identifier. 
