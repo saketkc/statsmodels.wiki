@@ -42,7 +42,3 @@ The current solution is not really Sphinx-compliant, but it is very simple and w
 2. use the ``tools/fold_toc.py`` helper script to insert links to ``mktree.js`` and ``mktree.css`` in the ``<head>`` of ``index.html``
 3. use ``fold_toc.py`` to replace the toctree sphinx classes to ``mktree``-compatible entries. 
 4. Automate the process by executing ``fold_toc.py`` from ``docs/Makefile``. 
-
-One problem with this workflow is that ``fold_toc.py`` is barebones and only uses `re.sub()` to replace the toctree element to mktree element. In doing so, it gives the same unique identifier to each table of content included on a given single html page. The consequence of this is that calls to mktree's "Collapse All" and "Expand All" will not work if there are multiple Sphinx TOCs per page (though the folding/expanding itself will still work). 
-
-In the future, ``fold_toc.py`` should be improved to detect how many TOCs are present on a page, and to give them each a unique identifier. 
