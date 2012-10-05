@@ -77,4 +77,4 @@ Please post your contributions below!
 
 ## User-contributed examples
 
-Getting started This is [HTML View](http://nbviewer.ipython.org/3485014)  [IPython Notebook](http://gist.github.com/3484395)
+Getting started: [HTML View](http://nbviewer.ipython.org/3485014),   [IPython Notebook](http://gist.github.com/3484395)
