@@ -39,43 +39,32 @@ http://nbviewer.ipython.org/3484337)
 </tr>
 <tr>
     <td>Generic Maximum Likelihood Model</td>
-    <td><a href='http://nbviewer.ipython.org/3485014'> HTML View</a></td>
-    <td><a href='https://gist.github.com/3485014'> IPython Notebook</a></td>
+    <td><a href='http://nbviewer.ipython.org/3484300'> HTML View</a></td>
+    <td><a href='https://gist.github.com/3484300'> IPython Notebook</a></td>
 </tr>
-
+<tr>
+    <td>Ordinary Least Squares Regression</td>
+    <td><a href='http://nbviewer.ipython.org/3484337'> HTML View</a></td>
+    <td><a href='https://gist.github.com/3484337'> IPython Notebook</a></td>
+</tr>
+<tr>
+    <td>Out of Sample Prediction</td>
+    <td><a href='http://nbviewer.ipython.org/3484340'> HTML View</a></td>
+    <td><a href='https://gist.github.com/3484340'> IPython Notebook</a></td>
+</tr>
+<tr>
+    <td>Robust Linear Models</td>
+    <td><a href='http://nbviewer.ipython.org/3484343'> HTML View</a></td>
+    <td><a href='https://gist.github.com/3484343'> IPython Notebook</a></td>
+</tr>
+<tr>
+    <td>Using Dates With Timeseries Models</td>
+    <td><a href='http://nbviewer.ipython.org/3484398'> HTML View</a></td>
+    <td><a href='https://gist.github.com/3484398'> IPython Notebook</a></td>
+</tr>
+<tr>
+    <td>Weighted Least Squares</td>
+    <td><a href='http://nbviewer.ipython.org/3484300'> HTML View</a></td>
+    <td><a href='https://gist.github.com/3484300'> IPython Notebook</a></td>
+</tr>
 </table>
-
-## The Examples
-+ Getting started
-    - [IPython Notebook](https://gist.github.com/3485014)
-    - [HTML view](http://nbviewer.ipython.org/3485014)
-+ Autoregressive Moving Average (ARMA) Model
-    - [IPython Notebook](https://gist.github.com/3484395)
-    - [HTML view](http://nbviewer.ipython.org/3484395)
-+ Discrete data models
-    - [IPython Notebook](https://gist.github.com/3484274)
-    - [HTML view](http://nbviewer.ipython.org/3484274)
-+ Interactions and ANOVA
-    - [IPython Notebook](https://gist.github.com/3484305)
-    - [HTML view](http://nbviewer.ipython.org/3484305)
-+ Generalized Linear Models
-    - [IPython Notebook](https://gist.github.com/3484294)
-    - [HTML view](http://nbviewer.ipython.org/3484294)
-+ Generic Maximum Likelihood Model
-    - [IPython Notebook](https://gist.github.com/3484300)
-    - [HTML view](http://nbviewer.ipython.org/3484300)
-+ Ordinary least squares regression
-    - [IPython Notebook](https://gist.github.com/3484337)
-    - [HTML view](http://nbviewer.ipython.org/3484337)
-+ Out of sample prediction
-    - [IPython Notebook](https://gist.github.com/3484340)
-    - [HTML view](http://nbviewer.ipython.org/3484340)
-+ Robust Linear Models 
-    - [IPython Notebook](https://gist.github.com/3484343)
-    - [HTML view](http://nbviewer.ipython.org/3484343)
-+ Using dates with timeseries models
-    - [IPython Notebook](https://gist.github.com/3484398)
-    - [HTML view](http://nbviewer.ipython.org/3484398)
-+ Weighted Least Squares
-    - [IPython Notebook](https://gist.github.com/3484388)
-    - [HTML view](http://nbviewer.ipython.org/3484388)
