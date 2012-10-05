@@ -1,15 +1,8 @@
-This wiki page aims to assemble a collection user-contributed examples, tutorials and recipes for `statsmodels`. 
+This wiki page assembles a collection "official" user-contributed examples, tutorials and recipes for `statsmodels`. 
 
-## User contributions
+## Official examples
 
-If you have an interesting example, or if you can write a quick tutorial describing one of `statsmodels`' features, please consider posting it here. We would be *delighted*!
-
-Feel free to post your example file in any of the common formats (e.g. .py, .rst, .html) and to use any hosting service you like. One very slick, free, and convenient alternative is to:
-
-1. Write-up your example in an [IPython notebook](http://ipython.org/ipython-doc/dev/interactive/htmlnotebook.html)
-2. Save the content of the `.ipynb` file in a [Gist](https://gist.github.com)
-3. Use [nbviewer](http://nbviewer.ipython.org/) to display the notebook in html format on the web. This step simply involves swapping the domain name in the Gist URL (e.g. https://gist.github.com/3484337 ->
-http://nbviewer.ipython.org/3484337)
+The following table includes a list of examples that have been accept for distribution in the official statsmodels repository: 
 
 <table>
 <tr>
@@ -68,3 +61,20 @@ http://nbviewer.ipython.org/3484337)
     <td><a href='https://gist.github.com/3484300'> IPython Notebook</a></td>
 </tr>
 </table>
+
+## User contributions
+
+If you have an interesting example, or if you can write a quick tutorial describing one of `statsmodels`' features, please consider posting it here. We would be *delighted*!
+
+Feel free to post your example file in any of the common formats (e.g. .py, .rst, .html) and to use any hosting service you like. One very slick, free, and convenient alternative is to:
+
+1. Write-up your example in an [IPython notebook](http://ipython.org/ipython-doc/dev/interactive/htmlnotebook.html)
+2. Save the content of the `.ipynb` file in a [Gist](https://gist.github.com)
+3. Use [nbviewer](http://nbviewer.ipython.org/) to display the notebook in html format on the web. This step simply involves swapping the domain name in the Gist URL (e.g. https://gist.github.com/3484337 ->
+http://nbviewer.ipython.org/3484337)
+
+Please post your contributions below!
+
+## User-contributed examples
+
+Getting started This is [HTML View](http://nbviewer.ipython.org/3485014)  [IPython Notebook](http://gist.github.com/3484395)
