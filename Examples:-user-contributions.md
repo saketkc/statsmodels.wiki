@@ -11,6 +11,40 @@ Feel free to post your example file in any of the common formats (e.g. .py, .rst
 3. Use [nbviewer](http://nbviewer.ipython.org/) to display the notebook in html format on the web. This step simply involves swapping the domain name in the Gist URL (e.g. https://gist.github.com/3484337 ->
 http://nbviewer.ipython.org/3484337)
 
+<table>
+<tr>
+    <td>Getting started</td>
+    <td><a href='http://nbviewer.ipython.org/3485014'> HTML View</a></td>
+    <td><a href='https://gist.github.com/3484395'> IPython Notebook</a></td>
+</tr>
+<tr>
+    <td>Autoregressive Moving Average (ARMA) Model</td>
+    <td><a href='http://nbviewer.ipython.org/3484395'> HTML View</a></td>
+    <td><a href='https://gist.github.com/3484395'> IPython Notebook</a></td>
+</tr>
+<tr>
+    <td>Discrete data models</td>
+    <td><a href='http://nbviewer.ipython.org/3484274'> HTML View</a></td>
+    <td><a href='https://gist.github.com/3484274'> IPython Notebook</a></td>
+</tr>
+<tr>
+    <td>Interactions and ANOVA</td>
+    <td><a href='http://nbviewer.ipython.org/3484305'> HTML View</a></td>
+    <td><a href='https://https://gist.github.com/3484305'> IPython Notebook</a></td>
+</tr>
+<tr>
+    <td>Generalized Linear Models</td>
+    <td><a href='http://nbviewer.ipython.org/3484294'> HTML View</a></td>
+    <td><a href='https://gist.github.com/3484294'> IPython Notebook</a></td>
+</tr>
+<tr>
+    <td>Generic Maximum Likelihood Model</td>
+    <td><a href='http://nbviewer.ipython.org/3485014'> HTML View</a></td>
+    <td><a href='https://gist.github.com/3485014'> IPython Notebook</a></td>
+</tr>
+
+</table>
+
 ## The Examples
 + Getting started
     - [IPython Notebook](https://gist.github.com/3485014)
