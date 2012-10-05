@@ -1,4 +1,4 @@
-This wiki page assembles a collection "official" user-contributed examples, tutorials and recipes for `statsmodels`. 
+This wiki page assembles a collection "official" and user-contributed examples, tutorials and recipes for `statsmodels`. 
 
 ## Official examples
 
