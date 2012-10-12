@@ -4,12 +4,15 @@ Permutation Tests
 Underlying assumptions or When do they work
 -------------------------------------------
 
-example: Wilcoxon–Mann–Whitney Test
+example: comparing means, Wilcoxon–Mann–Whitney Test
 
 Romano, Joseph P. 1990. “On the Behavior of Randomization Tests Without a Group Invariance Assumption.” Journal of the American Statistical Association 85 (411): 686–692. doi:10.2307/2290003.
 
 Modarres, Reza, Joseph L Gastwirth, and Warren Ewens. 2005. “A Cautionary Note on the Use of Non‐parametric Tests in the Analysis of Environmental Data.” Environmetrics 16 (4) (June 1): 319–326. doi:10.1002/env.695. 
 
+Aickin, Mikel. 2010. “Invalid Permutation Tests.” International Journal of Mathematics and Mathematical Sciences 2010: 1–10. doi:10.1155/2010/769780.
+
+Huang, Yifan, Haiyan Xu, Violeta Calian, and Jason C. Hsu. 2006. “To Permute or Not to Permute.” Bioinformatics 22 (18) (September 15): 2244–2248. doi:10.1093/bioinformatics/btl383.
 Fagerland, Morten W., and Leiv Sandvik. 2009. “The Wilcoxon–Mann–Whitney Test Under Scrutiny.” Statistics in Medicine 28 (10): 1487–1497. doi:10.1002/sim.3561.
 
 Fay, Michael P. 2010. “Wilcoxon-Mann-Whitney or T-test? On Assumptions for Hypothesis Tests and Multiple Interpretations of Decision Rules.” Statistics Surveys 4: 1–39. doi:10.1214/09-SS051.
@@ -27,3 +30,4 @@ Mewhort, D., Matthew Kelly, and Brendan Johns. 2009. “Randomization Tests and 
 Ruxton, Graeme D. 2006. “The Unequal Variance T-test Is an Underused Alternative to Student’s T-test and the Mann–Whitney U Test.” Behavioral Ecology 17 (4) (July 1): 688–690. doi:10.1093/beheco/ark016.
 
 Zimmerman, Donald W. 1987. “Comparative Power of Student T Test and Mann-Whitney U Test for Unequal Sample Sizes and Variances.” The Journal of Experimental Education 55 (3) (April 1): 171–174.
+
