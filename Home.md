@@ -2,9 +2,9 @@ Welcome to the statsmodels wiki!
 
 ## Examples
 
-On [the examples page](https://github.com/statsmodels/statsmodels/wiki/Examples:-user-contributions) you will find a collection of user-contributed examples, tutorials, and recipes for `statsmodels`. Please post your own!
+On [the examples page](https://github.com/statsmodels/statsmodels/wiki/Examples) you will find a collection of user-contributed examples, tutorials, and recipes for `statsmodels`. Please post your own!
 
-[Statsmodels user-contributed examples page](https://github.com/statsmodels/statsmodels/wiki/Examples:-user-contributions)
+[Statsmodels user-contributed examples page](https://github.com/statsmodels/statsmodels/wiki/Examples)
 
 ## Google Summer of Code
 
