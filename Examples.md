@@ -8,7 +8,7 @@ The following table includes a list of examples that have been accept for distri
 <tr>
     <td>Getting started</td>
     <td><a href='http://nbviewer.ipython.org/3485014'> HTML View</a></td>
-    <td><a href='https://gist.github.com/3484395'> IPython Notebook</a></td>
+    <td><a href='https://gist.github.com/3485014'> IPython Notebook</a></td>
 </tr>
 <tr>
     <td>Autoregressive Moving Average (ARMA) Model</td>
