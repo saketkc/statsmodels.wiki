@@ -4,7 +4,8 @@ SMEP: stats - interrater reliability and agreement
 References
 ----------
 various articles, ???
-(I haven't looked at any.)
+
+see also http://stats.stackexchange.com/questions/3539/inter-rater-reliability-for-ordinal-or-interval-data
 
 Formula Reference
 -----------------
@@ -19,6 +20,7 @@ Code References
 R: package ``irr`` for writing tests and to see what should be available
 
 ICC is also in one of the nipy packages if I remember correctly
+nipype see https://github.com/statsmodels/statsmodels/issues/684
 
 matlab - file-exchange
 BSD-licensed
