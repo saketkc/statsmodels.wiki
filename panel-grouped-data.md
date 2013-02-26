@@ -12,7 +12,7 @@ This page collects thoughts on data management and processing for panel or group
 
 A typical user call:
 
-    sandwich(array, unit, time)
+    panel_operation(array, unit, time)
 
 where
 
