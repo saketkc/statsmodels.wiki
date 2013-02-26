@@ -20,6 +20,8 @@ where
 * unit is a list/np.array/pd.Series of len(array.shape[0])
 * time is a list/np.array/pd.Series of len(array.shape[0])
 
+If a results instance is passed, we can check if the original data is a DF whose index we can use instead of building one from scratch.
+
 Under the hood:
 
     idx = make_pandas_index(unit, time)
