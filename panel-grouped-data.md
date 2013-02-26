@@ -23,7 +23,7 @@ where
 Under the hood:
 
     idx = make_pandas_index(unit, time)
-    sanity = check_index(idx) # e.g. duplicates, sorting
+    sanity = check_index(idx) # e.g. duplicates, sorting, with useful error messages for user
     df = pd.DataFrame(array, index=idx)
 
 Notes: 
