@@ -3,6 +3,8 @@ Ideas for Enhancement Projects
 
 *editorial comment*: This is an updated version of *Ideas for Google Summer of Code 2012 Projects*
 
+Under `Pages <https://github.com/statsmodels/statsmodels/wiki/_pages>`_ there are additional drafts for statsmodels enhancement proposals SMEPs.
+
 The area where the coverage in statsmodels is lacking is still pretty
 wide. So, if a student has a strong preference, then it should be or
 might be possible to cover it. 
@@ -54,13 +56,15 @@ Status: GSOC 2012 project, first part merged, will be released in statsmodels 0.
 
 Nonparametrics - Kernel Methods
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Status: GSOC 2012 project, Pull Request
+Status: GSOC 2012 project, merged, will be released in statsmodels 0.5, some parts in sandbox 
 
 Tobit - Censored or Truncated Regression
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Status: Pull Request
 
-
+Survival Models
+---------------
+Status: work in progress Pull Request, under refactoring by Skipper
 
 Ideas and Open Projects
 -----------------------
@@ -78,6 +82,8 @@ Panel data and mixed effects models
 These are models with an additional random component that can be either
 implemented from a statistics or an econometrics viewpoint. The topic 
 is large so some selection has to be taken.
+
+Vincent has a pull request for the basic panel data model (within, between, and one-random-factor models)
 
 Panel data and GMM, or mixed effects models and GEE
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -118,6 +124,11 @@ Time Series Analysis: GARCH
 large parts for univariate GARCH are written and in the sandbox, but
 needs cleanup, enhancements and verification.
 
+Bootstrap
+~~~~~~~~~
+Statsmodels is missing a systematic framework for bootstrap and other resampling approaches. Some bootstrap is included in several models and parts of statsmodels. A basic framework needs to make the tools (iterators) available, and tie it in with various models, or add them to statistical tests.
+(Might require more familiarity with the model structure in statsmodels.)
+
 Expand graphics support with matplotlib
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Status: slowly increasing, pandas had a GSOC 2012 project
@@ -129,13 +140,11 @@ packages in a user friendly way.
 Other (fill in the details)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-survival, duration
-
 two stage models (e.g. Heckman sample selection)
 
 extension to discrete models
 
-non-parametric estimation
+non-parametric estimation, extension to kernel regression
 
 `....`
 
