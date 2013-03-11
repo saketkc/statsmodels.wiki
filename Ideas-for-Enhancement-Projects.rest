@@ -137,6 +137,18 @@ other statistical packages there are still gaps. An idea would be
 to implement graphics with a coverage similar to other statistical
 packages in a user friendly way.
 
+Matching: Multivariate and Propensity Score Matching with Balance Optimization
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Other software packages promise: "Provides functions for multivariate and propensity score matching and for finding optimal balance based on a genetic search algorithm. A variety of univariate and multivariate metrics to determine if balance has been obtained are also provided."
+
+For example: 
+
+* http://cran.r-project.org/web/packages/Matching/index.html
+* http://cran.r-project.org/web/packages/MatchIt/index.html
+* http://cran.r-project.org/web/packages/optmatch/index.html
+* http://cran.r-project.org/web/packages/cem/index.html
+
 Other (fill in the details)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -147,4 +159,3 @@ extension to discrete models
 non-parametric estimation, extension to kernel regression
 
 `....`
-
