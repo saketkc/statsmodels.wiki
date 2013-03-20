@@ -1,7 +1,7 @@
 SMEP: Power for Statistical Tests
 =================================
 
-I made a start for t-tests, now I need chisquare test
+**Status:** partially implemented (part of PR #711)
 
 auxiliary code: Effect Sizes
 
@@ -44,3 +44,10 @@ TOST:
     requires a "special" integral, see SAS documentation
 chisquare (gof)
     ???
+
+References
+----------
+
+ - SAS Manual
+ - R ``pwr``: used as benchmark for tests
+ - GPower
