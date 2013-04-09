@@ -1,0 +1,12 @@
+SMEP: Rename endog and exog
+===========================
+
+Status: Proposal
+
+for discussion see https://github.com/statsmodels/statsmodels/issues/395
+
+For a more specific proposal we need the list of all current variable names that contain endog and exog and have alternative names. 
+
+The minimal renaming would be just to change the names in the signature, but that still leaves users that access the endog and exog attributes with confusing names.
+
+If or when we implement the name change it will affect all models, and we need a plan for the the transition and the breaks in backwards compatibility.
