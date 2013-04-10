@@ -9,4 +9,17 @@ For a more specific proposal we need the list of all current variable names that
 
 The minimal renaming would be just to change the names in the signature, but that still leaves users that access the endog and exog attributes with confusing names.
 
-If or when we implement the name change it will affect all models, and we need a plan for the the transition and the breaks in backwards compatibility.
+If or when we implement the name change, it will affect all models, and we need a plan for the the transition and the breaks in backwards compatibility. Searching for the words in the ``statsmodels/statsmodels`` source tree (in my working branch that includes several uncommitted files), finds about 3800 occurrences of ``exog`` and 2600 occurences of ``endog``. A large number of these occurrences are in the tests, the big model modules have around 50 to 100 occurrences each. The sandbox contains about 500 of those ``endog`` and 900 of the ``exog``.
+
+If we do a large scale renaming, then all branches that have not been merged and do not work only on a new module are expected to have considerable merge conflicts.
+
+Additional variable names that contain ``endog`` and ``exog`` :
+
+regression
+
+linear_model : 
+    wexog, pinv_wexog, exog_Q, exog_R, stochastic_exog (el_test)
+feasible_gls : 
+    exog_var
+
+
