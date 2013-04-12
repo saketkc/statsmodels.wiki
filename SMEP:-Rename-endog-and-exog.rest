@@ -13,13 +13,72 @@ If or when we implement the name change, it will affect all models, and we need 
 
 If we do a large scale renaming, then all branches that have not been merged and do not work only on a new module are expected to have considerable merge conflicts.
 
-Additional variable names that contain ``endog`` and ``exog`` :
+Proposed renamings
+==================
 
-regression
+conventions
+-----------
+* 1d LHS -> y
+* 2d LHS -> Y
+* RHS -> X
 
-linear_model : 
-    wexog, pinv_wexog, exog_Q, exog_R, stochastic_exog (el_test)
-feasible_gls : 
-    exog_var
+Transition
+----------
+* Change arguments to y/Y and X for 0.5.0.
+* Make endog and exog properties that raise a warning for users to move to y and X. Remove endog and exog completely in 0.6.0.
 
+data objects
+------------
+* endog -> y
+* exog -> X
+* orig_endog -> orig_y
+* orig_exog -> orig_X
+* endog_names -> y_names
+* exog_names -> X_names
+
+
+linear_model
+------------
+* endog -> y
+* exog -> X
+* wendog -> whitened_y
+* wxexog -> whitened_X
+* pinv_wexog -> pinv_whitened_X
+* exog_Q -> X_Q_decomp
+* exog_R -> X_R_decomp
+* stochastic_exog -> stochastic_X
+
+discrete_model
+--------------
+* endog -> y (also Y for MNLogit)
+* exog -> X
+* atexog -> atX
+
+robust_model
+------------
+* endog -> y
+* exog -> X
+
+generalized_linear_model
+------------------------
+* endog -> y
+* exog -> X
+
+arima_model
+-----------
+* endog -> y
+* exog -> X (exog contains lagged y and exogenous variables)
+
+ar_model
+--------
+* endog -> y
+* exog -> X (lagged y, no ARX model here)
+(Already using y and X, need Y -> y, because 1d)
+
+(s)var_model
+-------------
+* y/endog -> Y (already has self.y but should by Y for 2d)
+* z -> X (lagged Y, no VARX available yet, but should be handled like ARMAX)
+        z is never attached, so users never see this.
+* ys_lagged/endog_lagged -> X
 
