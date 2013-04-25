@@ -1,0 +1,32 @@
+SMEP: Multi Comparisons
+=======================
+
+Status: work in progress and wishlist
+
+Background
+----------
+
+After working on multiple testing p-value corrections, I started to work on multiple comparisons. However, I stopped working on this partway through writing the basic versions. TukeyHSD is the only statistical test that has unit tests and is exposed in the documentation and API.
+
+For a background on the current version see http://jpktd.blogspot.com/2013/03/multiple-comparison-and-tukey-hsd-or_25.html for the multiple comparisons and 
+http://jpktd.blogspot.com/2013/04/multiple-testing-p-value-corrections-in.html for the p-value corrections.
+
+- Interface : results, data format
+- which comparisons : Tukey, Dunnet, all versus best, all versus mean, ...
+- which statistic : mean, proportion, ranks (for nonparametric), ...
+- alternative : one-sided, two-sided, equivalence, non-inferiority, ...
+- which multiple testing procedure : p-value correction, and test statistic comparison (single step, step-wise), resampling/permutation tests
+
+References
+----------
+
+Monte Carlo for step-wise comparisons
+Horn Dunnet 2004, 
+...
+
+stepwise methods overview
+Tamhane Dunnet 1999
+Bofinger and Bofinger 1995
+
+generic also for linear regression
+book multiple comparison in R, and articles by same authors
