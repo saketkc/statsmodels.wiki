@@ -63,7 +63,7 @@ Tobit - Censored or Truncated Regression
 Status: Pull Request
 
 Survival Models
----------------
+~~~~~~~~~~~~~~~
 Status: work in progress Pull Request, under refactoring by Skipper
 
 Ideas and Open Projects
