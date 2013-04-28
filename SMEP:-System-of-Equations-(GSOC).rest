@@ -1,7 +1,8 @@
-SMEP: System of Equations
-=========================
+SMEP: System of Equations (GSOC)
+================================
 
-Alexandre Crayssac (Josef Perktold)
+Alexandre Crayssac (Josef Perktold) GSOC 2012
+status : Pull request, basics finished, needs review and merging (possibly more results methods, statistics)
 
 Objective
 ---------
