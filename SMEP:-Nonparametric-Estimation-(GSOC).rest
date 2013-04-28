@@ -1,7 +1,9 @@
-SMEP: Nonparametric Estimation
-==============================
+SMEP: Nonparametric Estimation (GSOC)
+=====================================
 
-George Panterov (Ralf Gommers)
+George Panterov (Ralf Gommers) GSOC 2012
+
+status: merged, kernel regression partially unfinished in sandbox 
 
 Objective
 ---------
