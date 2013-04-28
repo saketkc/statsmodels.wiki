@@ -1,7 +1,9 @@
-SMEP: Non Linear Models
-=======================
+SMEP: Nonlinear Models
+======================
 
-Divyanshu Bandil (Josef Perktold)
+Divyanshu Bandil (Josef Perktold) GSOC 2012
+
+Status: unfinished, not merged, nonlinear least squares needs mainly cleanup
 
 Project Abstract
 ----------------
