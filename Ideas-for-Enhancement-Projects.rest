@@ -66,6 +66,11 @@ Survival Models
 ~~~~~~~~~~~~~~~
 Status: work in progress Pull Request, under refactoring by Skipper
 
+Extensions to Robust Regression
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+LTS, ELTS, MM-Estimators
+Status: WIP Pull Request (#452) by Josef , additional work by Virgile
+
 Ideas and Open Projects
 -----------------------
 
