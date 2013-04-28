@@ -16,13 +16,12 @@ On [the examples page](https://github.com/statsmodels/statsmodels/wiki/Examples)
 + [SMEP: System of Equations](https://github.com/statsmodels/statsmodels/wiki/System-of-Equations)
 + [SMEP: Non Linear Models](https://github.com/statsmodels/statsmodels/wiki/Nonlinear-Models)
 
-other ideas and projects:
+The main page for a list of ideas and some ongoing projects is :
 
 + [Ideas for Enhancement Projects](https://github.com/statsmodels/statsmodels/wiki/Ideas-for-Enhancement-Projects)
-+ [SMEP D: Blacklisting Results](https://github.com/statsmodels/statsmodels/wiki/SMEP-D:-Blacklisting-Results)
-+ [SMEP D: Data Structures for Input to Models](https://github.com/statsmodels/statsmodels/wiki/SMEP-D:-Data-Structures-for-Input-to-Models)
-+ [SMEP: Goodness-of-fit-tests](https://github.com/statsmodels/statsmodels/wiki/SMEP:-Goodness-of-fit-tests)
-+ [SMEP: Panel Data I Repeated Measures](https://github.com/statsmodels/statsmodels/wiki/SMEP:-Panel-Data-I---Repeated-Measures)
+
+The list of pages, shows additional SMEPs, that are either just ideas and wishlists by topic or work in progress
++ [Pages](https://github.com/statsmodels/statsmodels/wiki/_pages) 
 
 ## Other stuff
 
