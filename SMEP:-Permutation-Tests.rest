@@ -1,5 +1,10 @@
-Permutation Tests
-=================
+SMEP: Permutation Tests
+=======================
+
+needs more info
+
+specific to statistical tests, 
+this should be related to general resampling, bootstrap, cross-validation support and to application for specific models
 
 Underlying assumptions or When do they work
 -------------------------------------------
