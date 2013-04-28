@@ -1,5 +1,5 @@
-SMEP: Nonlinear Models
-======================
+SMEP: Nonlinear Models (GSOC)
+=============================
 
 Divyanshu Bandil (Josef Perktold) GSOC 2012
 
