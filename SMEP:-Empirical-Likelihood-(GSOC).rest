@@ -1,6 +1,9 @@
-SMEP: Empirical Likelihood
-==========================
-Justin Grana (Skipper Seabold)
+SMEP: Empirical Likelihood (GSOC)
+=================================
+
+Justin Grana (Skipper Seabold) GSOC 2012
+
+Status : merged, needs more review and advertising
 
 Objective
 ---------
