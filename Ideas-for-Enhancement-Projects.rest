@@ -68,8 +68,18 @@ Status: work in progress Pull Request, under refactoring by Skipper
 
 Extensions to Robust Regression
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-LTS, ELTS, MM-Estimators
 Status: WIP Pull Request (#452) by Josef , additional work by Virgile
+
+LTS, ELTS, MM-Estimators
+
+Statistical Tests
+~~~~~~~~~~~~~~~~~
+Status: partially implemented, some in WIP, others missing
+
+The coverage of statistical hypothesis tests is increasing. There are still tests that are missing in statsmodels or scipy.stats, or that have only limited options. Also ``Results`` classes for the outcome of statistical tests are currently mostly missing, and need also supporting methods (plot, summary, confidence intervals, ...)
+
+Additional support for power and sample size calculations and for effect sizes calculations just got started.
+
 
 Ideas and Open Projects
 -----------------------
