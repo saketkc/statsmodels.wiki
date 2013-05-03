@@ -57,8 +57,8 @@ The following table includes a list of examples that have been accept for distri
 </tr>
 <tr>
     <td>Weighted Least Squares</td>
-    <td><a href='http://nbviewer.ipython.org/3484300'> HTML View</a></td>
-    <td><a href='https://gist.github.com/3484300'> IPython Notebook</a></td>
+    <td><a href='http://nbviewer.ipython.org/3484388'> HTML View</a></td>
+    <td><a href='https://gist.github.com/3484388'> IPython Notebook</a></td>
 </tr>
 </table>
 
