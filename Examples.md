@@ -23,7 +23,7 @@ The following table includes a list of examples that have been accept for distri
 <tr>
     <td>Interactions and ANOVA</td>
     <td><a href='http://nbviewer.ipython.org/3484305'> HTML View</a></td>
-    <td><a href='https://https://gist.github.com/3484305'> IPython Notebook</a></td>
+    <td><a href='https://gist.github.com/3484305'> IPython Notebook</a></td>
 </tr>
 <tr>
     <td>Generalized Linear Models</td>
