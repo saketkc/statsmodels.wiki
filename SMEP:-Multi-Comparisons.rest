@@ -42,6 +42,15 @@ example :
 
 critical values and p-values : tabulated, TukeyHSD is available from Roger Lew, only coarse table of critical values for Dunnet, any other structures might need explicit integration as in "General Parametric Models"
 
+Non-homogeneous groups
+~~~~~~~~~~~~~~~~~~~~~~
+
+Assumptions : groups are independent or paired, variances and sample size differs across groups
+
+Some articles recommend using Welsh t-test in this case. e.g. Keselman 1998 for repeated measures
+
+(This should work already calling pairwise on t_test.)
+
 General Parametric Models
 ~~~~~~~~~~~~~~~~~~~~~~~~~
 
