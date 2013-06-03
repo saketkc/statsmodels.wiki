@@ -1,0 +1,15 @@
+SMEP: Robust Estimation
+=======================
+
+just a stub
+see also SMEP: Robust Statistics
+
+robust.RLM
+
+LTS and similar in WIP pull request
+
+
+References
+----------
+
+Finger, Robert. 2010. “Review of ‘Robustbase’ Software for R.” Journal of Applied Econometrics 25 (7): 1205–1210. doi:10.1002/jae.1194.
