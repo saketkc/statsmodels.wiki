@@ -1,0 +1,24 @@
+SMEP: Robust Statistics
+=======================
+
+Descriptive Statistics
+----------------------
+
+univariate
+~~~~~~~~~~
+
+location, scale, skew, kurtosis
+
+multivariate
+~~~~~~~~~~~~
+
+http://cran.r-project.org/web/packages/rrcov/index.html
+robust covariance matrices are in scikit-learn
+
+Robust Hypothesis Testing
+-------------------------
+
+see also nonparametric tests
+
+trimmed t-test, ...
+use RLM for testing (ANCOVA) ?
