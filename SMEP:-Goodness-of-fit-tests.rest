@@ -126,6 +126,19 @@ Escanciano, J. Carlos. 2006. “A Consistent Diagnostic Test for Regression Mode
 
 Bierens, Herman J., and Li Wang. 2012. “Integrated Conditional Moment Tests for Parametric Conditional Distributions.” Econometric Theory 28 (02): 328–362. doi:10.1017/S0266466611000168.
 
+**GOF for generalized linear model, discrete models, single index models**
+
+STUTE, W. and ZHU, L.-X. (2002), Model Checks for Generalized Linear Models. Scandinavian Journal of Statistics, 29: 535–545. doi: 10.1111/1467-9469.00304
+http://onlinelibrary.wiley.com/doi/10.1111/1467-9469.00304/abstract
+
+and cited by
+http://scholar.google.ca/scholar?cites=15004922531789515297&as_sdt=2005&sciodt=0,5&hl=en
+
+another example
+
+Konstantinos Fokianos and Michael H. Neumann (2013), A goodness-of-fit test for Poisson count processes. Electron. J. Statist. Volume 7 (2013), 793-819. 
+http://projecteuclid.org/DPubS?service=UI&version=1.0&verb=Display&handle=euclid.ejs/1364220671
+
 GOF against Specific Alternatives
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
