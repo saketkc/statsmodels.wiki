@@ -38,6 +38,8 @@ Unfortunately the tsDyn.setar model has not yet reproduced the results I'm getti
 
 - Is Hansen's implementation be fast enough? For how high a SETAR order? How many obs? Is my implementation of Hansen fast enough?
 
+- Results Class : Most likely the results will be a combination of RegressionResults and ARResults. ARResults has several methods specific to the implementation in the AR model. One possibility would be to pull this out into another intermediate results class. The AR model is maximum likelihood based, while the SETAR, TAR will be least squares based. However, that mainly means that there is less in common in the Model class, large parts will still be the same in the Results class.
+
 ### Extensions TODO
 
 #### Generalize to TAR
