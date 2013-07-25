@@ -10,16 +10,20 @@ On the other hand, Hansen only covers in detail 2 and 3 order models. 4th order 
 
 Practically, it doesn't seem to me that there is much demand for 4th order or greater SETAR models, but perhaps that's not a good reason for waiving them away.
 
+##### Hansen's Approach
+
+**7/25/13**: I've used Hansen's approach and was able to figure out how he generalizes the SETAR(2) objective function to any SETAR(j) model. This implementation allows any SETAR(j) model as well as allowing estimation of the hyperparameters.
+
 ### Unit testing
 
 Unfortunately the tsDyn.setar model has not yet reproduced the results I'm getting. It may be that I will need to test against another package somewhere (perhaps Hansen's code?).
 
 ### Econometrics TODO
 
-- Implement grid search for delay and thresholds hyperparameters
+- <strike>Implement grid search for delay and thresholds hyperparameters</strike>
 - Add test statistic calculation, and bootstrapping framework
 - Add model selection, SETAR(j), test (just application of doing to bootstrapping to compute the p-value of the test stat)
-- Apply white's correction to the standard errors
+- <strike>Apply white's correction to the standard errors</strike>
 - Add prediction/forecasting
 - Consider adding the heteroskedasticity case, have to be careful about assumptions on functional form of conditional variance
 
@@ -38,7 +42,17 @@ Unfortunately the tsDyn.setar model has not yet reproduced the results I'm getti
 
 - Is Hansen's implementation be fast enough? For how high a SETAR order? How many obs? Is my implementation of Hansen fast enough?
 
+**7/25/13**: The order of hyperparameter selection algorithm is (max_delay * grid_threshold_size + (order-2) ^2* grid_threshold_size). In practice, on my MacBook Air, it takes ~0.25 ms to do one iteration or about 277 ms for a 2-regime AR(11) model with a grid size of 100, or ~0.40 ms to do one iteration or about 474 ms for a 3-regime AR(11) model with a grid size of 100 (higher per-iteration costs as SETAR order increase because of iterative threshold calculations).
+
 - Results Class : Most likely the results will be a combination of RegressionResults and ARResults. ARResults has several methods specific to the implementation in the AR model. One possibility would be to pull this out into another intermediate results class. The AR model is maximum likelihood based, while the SETAR, TAR will be least squares based. However, that mainly means that there is less in common in the Model class, large parts will still be the same in the Results class.
+
+- Directed search:
+
+**7/25/13**: I spent a while trying directed search, but with my limited knowledge of directed searches I wasn't able to make it even feasible, much less speedy. The problem is twofold:
+
+1. **Large flat spaces**: the objective function has large flat spaces across the delay and threshold parameters. Obviously since the delay is discrete, w.r.t delay the objective function is flat except across across the discrete changes. Since the threshold parameter only matters insofar as it cuts between observations, w.r.t threshold the objective function is flat except across observations' values.
+
+2. **Eratic**: the objective function is essentially the SSR from the various estimated models across the possible delays and thresholds. Observationally, this has many local minima and maxima, and the global max or min may only be marginally higher or lower than another very different specification (see e.g. the differences between TestSunspotsSETAR2 and TestSunspotsSETAR2Search in test_setar.py, which are the same except for the size of the threshold grid).
 
 ### Extensions TODO
 
