@@ -46,7 +46,7 @@ Unfortunately the tsDyn.setar model has not yet reproduced the results I'm getti
 
 - Results Class : Most likely the results will be a combination of RegressionResults and ARResults. ARResults has several methods specific to the implementation in the AR model. One possibility would be to pull this out into another intermediate results class. The AR model is maximum likelihood based, while the SETAR, TAR will be least squares based. However, that mainly means that there is less in common in the Model class, large parts will still be the same in the Results class.
 
-- Directed search:
+Directed search:
 
 **7/25/13**: I spent a while trying directed search, but with my limited knowledge of directed searches I wasn't able to make it even feasible, much less speedy. The problem is twofold:
 
