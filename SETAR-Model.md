@@ -75,3 +75,9 @@ Possibly some kind of wrapper class, that centralized all the nonlinear testing 
 #### Integrate with supLR
 
 Test statistic is actually a supLR statistic. It would be good to make the supLR test general enough to cover this case.
+
+#### Objective Function (Sunspot Model)
+
+![3D Plot of Objective Function](https://f.cloud.github.com/assets/280864/863563/6ad6b996-f60c-11e2-9fb0-45cb666de2bd.png)
+
+![Individual Plots of Objective Function](https://googledrive.com/host/0B06iFGCnKlIgR0hJYVpPU1hHSFU/setar_sunspot_objective_all.png)
