@@ -10,6 +10,10 @@ Blog Updates: http://gsocstatsmodels.blogspot.com.es/
 
 We are working on Multinomial Logit Model which variables could vary over alternatives (also called Conditional Logit Model).  See: https://github.com/AnaMP/statsmodels/compare/clogit
 
+You can see an example of use here: http://nbviewer.ipython.org/6564526
+
+If you try it, please, let me know any comment.
+
 Is planned to work on the nested logit and mixed logit algorithms.
 
 
