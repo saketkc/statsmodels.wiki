@@ -79,6 +79,6 @@ Please post your contributions below!
 
 + Getting started: [HTML View](http://nbviewer.ipython.org/3485014),   [IPython Notebook](http://gist.github.com/3484395)
 
-+ Generalized Estimating Equations analysis of longitudinal CD4 counts (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/zyl08wsmxwoh6ts70v4o.ipynb)
++ Generalized Estimating Equations analysis of longitudinal CD4 counts [IPython Notebook](http://nbviewer.ipython.org/urls/umich.box.com/shared/static/zyl08wsmxwoh6ts70v4o.ipynb)
 
-+ Generalized Estimating Equations Poisson model for repeated measures of epileptic seizure counts (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/ir0bnkup9rywmqd54zvm.ipynb)
++ Generalized Estimating Equations Poisson model for repeated measures of epileptic seizure counts [IPython Notebook](http://nbviewer.ipython.org/urls/umich.box.com/shared/static/ir0bnkup9rywmqd54zvm.ipynb)
