@@ -83,5 +83,5 @@ Please post your contributions below!
 
 + Generalized Estimating Equations Poisson model for repeated measures of epileptic seizure counts [IPython Notebook](http://nbviewer.ipython.org/urls/umich.box.com/shared/static/zyl08wsmxwoh6ts70v4o.ipynb)
 
-+ Generalized Estimating Equations Gaussian and Poisson models for repeated measures of disease incidence in herds of cattle [IPython Notebook](https://umich.box.com/shared/static/zyajjg1dxf2nmamztheg.ipynb),
++ Generalized Estimating Equations Gaussian and Poisson models for repeated measures of disease incidence in herds of cattle [IPython Notebook](http://nbviewer.ipython.org/urls/umich.box.com/shared/static/zyajjg1dxf2nmamztheg.ipynb?create=1),
 [data set](https://umich.box.com/shared/static/sjbisw92zmljjfxkp8fp.csv)
