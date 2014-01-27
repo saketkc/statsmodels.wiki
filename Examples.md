@@ -88,3 +88,6 @@ Please post your contributions below!
 
 + Generalized Estimating Equations for clustered discrete ordinal data [IPython Notebook]
 (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/y1fw0iameuixrq9zt02d.ipynb?create=1)
+
++ Generalized Estimating Equations score test simulation study [IPython Notebook] 
+(http://nbviewer.ipython.org/urls/umich.box.com/shared/static/mlc77aixvwl43xe9vvjf.ipynb?create=1)
