@@ -91,3 +91,6 @@ Please post your contributions below!
 
 + Generalized Estimating Equations score test simulation study [IPython Notebook] 
 (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/mlc77aixvwl43xe9vvjf.ipynb?create=1)
+
++ Generalized Estimating Equations nested dependence [IPython Notebook] 
+(https://umich.box.com/shared/static/wt4jlup9nwbt2d69xvm6.ipynb)
