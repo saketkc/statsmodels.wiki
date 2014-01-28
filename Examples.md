@@ -94,3 +94,6 @@ Please post your contributions below!
 
 + Generalized Estimating Equations for data with nested dependence [IPython Notebook] 
 (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/wt4jlup9nwbt2d69xvm6.ipynb?create=1)
+
++ Generalized Estimating Equations simulation study for data with nested dependence [IPython Notebook] 
+(http://nbviewer.ipython.org/urls/umich.box.com/shared/static/7dmmgmaekk2gh9h6ztcw.ipynb?create=1)
