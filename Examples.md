@@ -81,9 +81,9 @@ Please post your contributions below!
 
 + Generalized Estimating Equations analysis of longitudinal CD4 counts [IPython Notebook](http://nbviewer.ipython.org/urls/umich.box.com/shared/static/zyl08wsmxwoh6ts70v4o.ipynb)
 
-+ Generalized Estimating Equations Poisson model for repeated measures of epileptic seizure counts [IPython Notebook](http://nbviewer.ipython.org/urls/umich.box.com/shared/static/ir0bnkup9rywmqd54zvm.ipynb?create=1)
++ Generalized Estimating Equations Poisson model for repeated measures of epileptic seizure counts [IPython Notebook](https://umich.box.com/shared/static/ir0bnkup9rywmqd54zvm.ipynb)
 
-+ Generalized Estimating Equations Gaussian and Poisson models for repeated measures of disease incidence in herds of cattle [IPython Notebook](http://nbviewer.ipython.org/urls/umich.box.com/shared/static/zyajjg1dxf2nmamztheg.ipynb?create=1),
++ Generalized Estimating Equations Gaussian and Poisson models for repeated measures of disease incidence in herds of cattle [IPython Notebook](https://umich.box.com/shared/static/zyajjg1dxf2nmamztheg.ipynb),
 [data set](https://umich.box.com/shared/static/sjbisw92zmljjfxkp8fp.csv)
 
 + Generalized Estimating Equations for clustered discrete ordinal data [IPython Notebook]
