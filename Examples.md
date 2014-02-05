@@ -79,21 +79,23 @@ Please post your contributions below!
 
 + Getting started: [HTML View](http://nbviewer.ipython.org/3485014),   [IPython Notebook](http://gist.github.com/3484395)
 
-+ Generalized Estimating Equations analysis of longitudinal CD4 counts [IPython Notebook](http://nbviewer.ipython.org/urls/umich.box.com/shared/static/zyl08wsmxwoh6ts70v4o.ipynb)
+Generalized Estimating Equations (GEE) examples
 
-+ Generalized Estimating Equations Poisson model for repeated measures of epileptic seizure counts [IPython Notebook](http://nbviewer.ipython.org/urls/umich.box.com/shared/static/ir0bnkup9rywmqd54zvm.ipynb?create=1)
++ GEE analysis of longitudinal CD4 counts [IPython Notebook](http://nbviewer.ipython.org/urls/umich.box.com/shared/static/zyl08wsmxwoh6ts70v4o.ipynb)
 
-+ Generalized Estimating Equations Gaussian and Poisson models for repeated measures of disease incidence in herds of cattle [IPython Notebook](http://nbviewer.ipython.org/urls/umich.box.com/shared/static/zyajjg1dxf2nmamztheg.ipynb?create=1),
++ GEE Poisson model for repeated measures of epileptic seizure counts [IPython Notebook](http://nbviewer.ipython.org/urls/umich.box.com/shared/static/ir0bnkup9rywmqd54zvm.ipynb?create=1)
+
++ GEE Gaussian and Poisson models for repeated measures of disease incidence in herds of cattle [IPython Notebook](http://nbviewer.ipython.org/urls/umich.box.com/shared/static/zyajjg1dxf2nmamztheg.ipynb?create=1),
 [data set](https://umich.box.com/shared/static/sjbisw92zmljjfxkp8fp.csv)
 
-+ Generalized Estimating Equations for discrete ordinal test score data with cluster sampling [IPython Notebook]
++ GEE for discrete ordinal test score data with cluster sampling [IPython Notebook]
 (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/y1fw0iameuixrq9zt02d.ipynb?create=1)
 
-+ Generalized Estimating Equations score test simulation study [IPython Notebook] 
++ GEE score test simulation study [IPython Notebook] 
 (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/mlc77aixvwl43xe9vvjf.ipynb?create=1)
 
-+ Generalized Estimating Equations analyses of test score data with nested dependence [IPython Notebook] 
++ GEE analyses of test score data with nested dependence [IPython Notebook] 
 (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/wt4jlup9nwbt2d69xvm6.ipynb?create=1)
 
-+ Generalized Estimating Equations simulation study for data with nested dependence [IPython Notebook] 
++ GEE simulation study for data with nested dependence [IPython Notebook] 
 (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/7dmmgmaekk2gh9h6ztcw.ipynb?create=1)
