@@ -86,13 +86,13 @@ Please post your contributions below!
 + Generalized Estimating Equations Gaussian and Poisson models for repeated measures of disease incidence in herds of cattle [IPython Notebook](http://nbviewer.ipython.org/urls/umich.box.com/shared/static/zyajjg1dxf2nmamztheg.ipynb?create=1),
 [data set](https://umich.box.com/shared/static/sjbisw92zmljjfxkp8fp.csv)
 
-+ Generalized Estimating Equations for clustered discrete ordinal data [IPython Notebook]
++ Generalized Estimating Equations for discrete ordinal test score data with cluster sampling [IPython Notebook]
 (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/y1fw0iameuixrq9zt02d.ipynb?create=1)
 
 + Generalized Estimating Equations score test simulation study [IPython Notebook] 
 (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/mlc77aixvwl43xe9vvjf.ipynb?create=1)
 
-+ Generalized Estimating Equations for data with nested dependence [IPython Notebook] 
++ Generalized Estimating Equations analyses of test score data with nested dependence [IPython Notebook] 
 (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/wt4jlup9nwbt2d69xvm6.ipynb?create=1)
 
 + Generalized Estimating Equations simulation study for data with nested dependence [IPython Notebook] 
