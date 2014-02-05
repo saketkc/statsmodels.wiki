@@ -81,21 +81,24 @@ Please post your contributions below!
 
 Generalized Estimating Equations (GEE) examples
 
-+ GEE analysis of longitudinal CD4 counts [IPython Notebook](http://nbviewer.ipython.org/urls/umich.box.com/shared/static/zyl08wsmxwoh6ts70v4o.ipynb)
++ GEE analysis of longitudinal CD4 counts [HTML view](http://nbviewer.ipython.org/urls/umich.box.com/shared/static/zyl08wsmxwoh6ts70v4o.ipynb)
 
-+ GEE Poisson model for repeated measures of epileptic seizure counts [IPython Notebook](http://nbviewer.ipython.org/urls/umich.box.com/shared/static/ir0bnkup9rywmqd54zvm.ipynb?create=1)
++ GEE Poisson model for repeated measures of epileptic seizure counts [HTML view](http://nbviewer.ipython.org/urls/umich.box.com/shared/static/ir0bnkup9rywmqd54zvm.ipynb?create=1)
 
-+ GEE Gaussian and Poisson models for repeated measures of disease incidence in herds of cattle [IPython Notebook](http://nbviewer.ipython.org/urls/umich.box.com/shared/static/zyajjg1dxf2nmamztheg.ipynb?create=1),
++ GEE Gaussian and Poisson models for repeated measures of disease incidence in herds of cattle [HTML view](http://nbviewer.ipython.org/urls/umich.box.com/shared/static/zyajjg1dxf2nmamztheg.ipynb?create=1),
 [data set](https://umich.box.com/shared/static/sjbisw92zmljjfxkp8fp.csv)
 
-+ GEE for discrete ordinal test score data with cluster sampling [IPython Notebook]
++ GEE for discrete ordinal test score data with cluster sampling [HTML view]
 (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/y1fw0iameuixrq9zt02d.ipynb?create=1)
 
-+ GEE score test simulation study [IPython Notebook] 
++ GEE score test simulation study [HTML view] 
 (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/mlc77aixvwl43xe9vvjf.ipynb?create=1)
 
-+ GEE analyses of test score data with nested dependence [IPython Notebook] 
++ GEE analyses of test score data with nested dependence [HTML view] 
 (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/wt4jlup9nwbt2d69xvm6.ipynb?create=1)
 
-+ GEE simulation study for data with nested dependence [IPython Notebook] 
++ GEE simulation study for data with nested dependence [HTML view] 
 (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/7dmmgmaekk2gh9h6ztcw.ipynb?create=1)
+
++ GEE simulation study for Poisson regression with overdispersion [HTML view]
+(http://nbviewer.ipython.org/urls/umich.box.com/shared/static/y20u25cxot26kg0mbfys.ipynb?create=1)
