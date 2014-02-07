@@ -79,6 +79,10 @@ Please post your contributions below!
 
 + Getting started: [HTML View](http://nbviewer.ipython.org/3485014),   [IPython Notebook](http://gist.github.com/3484395)
 
+Multiple testing and False Discovery Rates
+
++ Differential expression analysis of gene expression data [HTML View] (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/7kh8amlez7bx3qlqa6aa.ipynb?create=1)
+
 Generalized Estimating Equations (GEE) examples
 
 + GEE analysis of longitudinal CD4 counts [HTML view](http://nbviewer.ipython.org/urls/umich.box.com/shared/static/zyl08wsmxwoh6ts70v4o.ipynb)
