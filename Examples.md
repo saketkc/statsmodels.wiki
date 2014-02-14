@@ -86,7 +86,9 @@ Multiple testing and False Discovery Rates
 + Simulation study of FDR methods [HTML View]
 (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/wtmzw5hmpe1pbb2cug6x.ipynb?create=1)
 
-Generalized Estimating Equations (GEE) examples
+Covariance matrix estimation [HTML View] (https://umich.box.com/shared/static/34c0ntt6darq0hn2fua5.ipynb)
+
+Generalized Estimating Equations (GEE)
 
 + GEE analysis of longitudinal CD4 counts [HTML view](http://nbviewer.ipython.org/urls/umich.box.com/shared/static/zyl08wsmxwoh6ts70v4o.ipynb)
 
