@@ -87,7 +87,8 @@ Multiple testing and False Discovery Rates
 (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/wtmzw5hmpe1pbb2cug6x.ipynb?create=1)
 
 Covariance matrix estimation [HTML View] 
-(http://nbviewer.ipython.org/urls/umich.box.com/shared/static/34c0ntt6darq0hn2fua5.ipynb?create=1)
+
++ Simulation study using "corr_nearest" (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/34c0ntt6darq0hn2fua5.ipynb?create=1)
 
 Generalized Estimating Equations (GEE)
 
