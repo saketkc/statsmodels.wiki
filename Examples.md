@@ -79,7 +79,7 @@ Please post your contributions below!
 
 + Getting started: [HTML View](http://nbviewer.ipython.org/3485014),   [IPython Notebook](http://gist.github.com/3484395)
 
-Multiple testing and False Discovery Rates
+__Multiple testing and False Discovery Rates__
 
 + Differential expression analysis of gene expression data [HTML View] (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/7kh8amlez7bx3qlqa6aa.ipynb?create=1)
 
@@ -90,11 +90,11 @@ __Scatterplot smoothing (lowess)__
 
 + Cross sectional smoothing of NHANES data [HTML View](http://nbviewer.ipython.org/urls/umich.box.com/shared/static/uu936njshiti7ymdh0dp.ipynb?create=1)
 
-Covariance matrix estimation 
+__Covariance matrix estimation__
 
 + Simulation study using "corr_nearest" [HTML View](http://nbviewer.ipython.org/urls/umich.box.com/shared/static/34c0ntt6darq0hn2fua5.ipynb?create=1)
 
-Generalized Estimating Equations (GEE)
+__Generalized Estimating Equations (GEE)__
 
 + GEE analysis of longitudinal CD4 counts [HTML view](http://nbviewer.ipython.org/urls/umich.box.com/shared/static/zyl08wsmxwoh6ts70v4o.ipynb)
 
