@@ -86,7 +86,7 @@ Multiple testing and False Discovery Rates
 + Simulation study of FDR methods [HTML View]
 (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/wtmzw5hmpe1pbb2cug6x.ipynb?create=1)
 
-_Scatterplot smoothing (lowess)_ 
+__Scatterplot smoothing (lowess)__
 
 + Cross sectional smoothing of NHANES data [HTML View](http://nbviewer.ipython.org/urls/umich.box.com/shared/static/uu936njshiti7ymdh0dp.ipynb?create=1)
 
