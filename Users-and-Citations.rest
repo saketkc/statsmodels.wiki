@@ -6,15 +6,23 @@ The following is a collection of references that mention statsmodels, in most ca
 Journal articles
 ----------------
 
-- Dabdoub, S. M., A. A. Tsigarida, and P. S. Kumar. 2013. "Patient-Specific Analysis of Periodontal and Peri-Implant Microbiomes." Journal of Dental Research 92 (12 suppl): 168S-175S. doi:10.1177/0022034513504950.
+2014
+~~~~
 
-  Quote: "Single and multiple comparisons of distributions were carried out with the statistical facilities provided by JMP (SAS Institute Inc.), as well as the Python libraries SciPy, pandas, and statsmodels."
+- Kubilius, Jonas. 2014. “A Framework for Streamlining Research Workflow in Neuroscience and Psychology.”    Frontiers in Neuroinformatics 7. doi:10.3389/fninf.2013.00052.   http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3894454/.
 
+  Quote: "In recent years, Python and its scientific packages emerged as a promising platform for researchers in neuroscience and psychology, including PsychoPy for running experiments (Peirce, 2007, 2009), pandas 1 and statsmodels 2 for data analysis, PyMVPA (Hanke et al., 2009) and scikit-learn (Pedregosa et al., 2011) for machine learning data analyses, and NeuroDebian (Halchenko and Hanke, 2012) as an overarching platform providing an easy deployment of these tools."
 
-- Gonzalez-Perez, Abel, Christian Perez-Llamas, Jordi Deu-Pons, David Tamborero, Michael P. Schroeder, Alba Jene-Sanz, Alberto Santos, and Nuria Lopez-Bigas. 2013. "IntOGen-Mutations Identifies Cancer Drivers across Tumor Types." Nature Methods 10 (11): 1081-82. doi:10.1038/nmeth.2642. http://www.nature.com/nmeth/journal/v10/n11/full/nmeth.2642.html
+  comment: nothing specific to statsmodels, as far as I can see, but points out the platform packages for python in science, specifically neuroscience and psychology.
 
-  Quote: "In addition to third-party (and in-house) software and data, IntOGen-mutations pipeline installation requires some Python libraries. The most important of these are the numpy and scipy scientific computing libraries and the statsmodels Python statistical library."
+2013
+~~~~
 
+- Amsterdamer, Yael, Yael Grossman, Tova Milo, and Pierre Senellart. 2013. “Crowd Mining.” In Proceedings of the 2013 ACM SIGMOD International Conference on Management of Data, 241–52. SIGMOD ’13. New York, NY, USA: ACM. doi:10.1145/2463676.2465318. http://doi.acm.org/10.1145/2463676.2465318.
+
+Quote: "External libraries used were StatsModels4, containing an implementation of multivariate Gaussian integration through MC sampling [14], and the Orange data mining library [9]."
+
+Comment: Reference [14] in the quote is for Genz who wrote the underlying implementation used through scipy
 
 - Bucci, L., R. Ostan, E. Giampieri, E. Cevenini, E. Pini, M. Scurti, R.
   Vescovini, et al. 2014. "Immune Parameters Identify Italian
@@ -27,15 +35,21 @@ Journal articles
   statistical libraries (statsmodels, pandas and scipy packages) and
   SPSS 19.0 for windows (SPSS Inc., Chicago, IL, USA)."
 
+
+- Dabdoub, S. M., A. A. Tsigarida, and P. S. Kumar. 2013. "Patient-Specific Analysis of Periodontal and Peri-Implant Microbiomes." Journal of Dental Research 92 (12 suppl): 168S-175S. doi:10.1177/0022034513504950.
+
+  Quote: "Single and multiple comparisons of distributions were carried out with the statistical facilities provided by JMP (SAS Institute Inc.), as well as the Python libraries SciPy, pandas, and statsmodels."
+
+
 - Fritsch, Virgile, Gaël Varoquaux, Benjamin Thyreau, Jean-Baptiste Poline, and Bertrand Thirion. 2012. “Detecting Outliers in High-Dimensional Neuroimaging Datasets with Robust Covariance Estimators.” Medical Image Analysis 16 (7): 1359–70. doi:10.1016/j.media.2012.05.002.
 
   Quote: "We removed the effect of gender, handedness and acquisition center by using a robust regression based on Mestimators (Huber, 2005), using the scikit.statsmodels Python package (Seabold and Perktold, 2010) implementation."
 
-- Kubilius, Jonas. 2014. “A Framework for Streamlining Research Workflow in Neuroscience and Psychology.”    Frontiers in Neuroinformatics 7. doi:10.3389/fninf.2013.00052.   http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3894454/.
 
-  Quote: "In recent years, Python and its scientific packages emerged as a promising platform for researchers in neuroscience and psychology, including PsychoPy for running experiments (Peirce, 2007, 2009), pandas1 and statsmodels2 for data analysis, PyMVPA (Hanke et al., 2009) and scikit-learn (Pedregosa et al., 2011) for machine learning data analyses, and NeuroDebian (Halchenko and Hanke, 2012) as an overarching platform providing an easy deployment of these tools."
+- Gonzalez-Perez, Abel, Christian Perez-Llamas, Jordi Deu-Pons, David Tamborero, Michael P. Schroeder, Alba Jene-Sanz, Alberto Santos, and Nuria Lopez-Bigas. 2013. "IntOGen-Mutations Identifies Cancer Drivers across Tumor Types." Nature Methods 10 (11): 1081-82. doi:10.1038/nmeth.2642. http://www.nature.com/nmeth/journal/v10/n11/full/nmeth.2642.html
 
-  comment: nothing specific to statsmodels, as far as I can see.
+  Quote: "In addition to third-party (and in-house) software and data, IntOGen-mutations pipeline installation requires some Python libraries. The most important of these are the numpy and scipy scientific computing libraries and the statsmodels Python statistical library."
+
 
 Conference Articles
 -------------------
