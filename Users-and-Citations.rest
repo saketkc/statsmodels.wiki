@@ -95,3 +95,17 @@ Thesis
 
 - Fritsch, V. (2013). High-dimensional statistical methods for inter-subject studies in neuroimaging (Doctoral dissertation, Université Paris Sud-Paris XI).
   http://tel.archives-ouvertes.fr/docs/00/93/46/95/PDF/VD2_FRITSCH_VIRGILE_18122013.pdf
+
+
+Working Papers
+--------------
+
+The following is a list of a few working papers that are interesting because of the field where statsmodels is used, or to illustrate which parts of statsmodels are used in different areas.
+
+- Agar, J. R. R., and P. Barmby. 2013. “M31 Globular Cluster Structures and the Presence of X-Ray Binaries.” arXiv:1308.6748 [astro-Ph]. http://arxiv.org/abs/1308.6748.
+
+  Quote: "We used maximum likelihood estimation as implemented in the Python statsmodels
+package to model the probability of a cluster containing an LMXB; the results of the logistic
+regression analysis are given in Table 5."
+
+
