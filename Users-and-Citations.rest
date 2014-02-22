@@ -1,7 +1,7 @@
 References using statsmodels
 ============================
 
-The following is a collection of references that mention statsmodels, in most cases statsmodels was used as part of the analysis.
+The following is a collection of references that mention statsmodels, in most cases statsmodels was used for part of the analysis.
 
 Journal articles
 ----------------
