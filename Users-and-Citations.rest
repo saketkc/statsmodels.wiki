@@ -27,6 +27,10 @@ Journal articles
   statistical libraries (statsmodels, pandas and scipy packages) and
   SPSS 19.0 for windows (SPSS Inc., Chicago, IL, USA)."
 
+- Fritsch, Virgile, Gaël Varoquaux, Benjamin Thyreau, Jean-Baptiste Poline, and Bertrand Thirion. 2012. “Detecting Outliers in High-Dimensional Neuroimaging Datasets with Robust Covariance Estimators.” Medical Image Analysis 16 (7): 1359–70. doi:10.1016/j.media.2012.05.002.
+
+  Quote: "We removed the effect of gender, handedness and acquisition center by using a robust regression based on Mestimators (Huber, 2005), using the scikit.statsmodels Python package (Seabold and Perktold, 2010) implementation."
+
 - Kubilius, Jonas. 2014. “A Framework for Streamlining Research Workflow in Neuroscience and Psychology.”    Frontiers in Neuroinformatics 7. doi:10.3389/fninf.2013.00052.   http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3894454/.
 
   Quote: "In recent years, Python and its scientific packages emerged as a promising platform for researchers in neuroscience and psychology, including PsychoPy for running experiments (Peirce, 2007, 2009), pandas1 and statsmodels2 for data analysis, PyMVPA (Hanke et al., 2009) and scikit-learn (Pedregosa et al., 2011) for machine learning data analyses, and NeuroDebian (Halchenko and Hanke, 2012) as an overarching platform providing an easy deployment of these tools."
@@ -43,6 +47,8 @@ Conference Articles
 - Fritsch, V., B. Da Mota, G. Varoquaux, V. Frouin, E. Loth, J.-B. Poline, and B. Thirion. 2013. “Robust Group-Level Inference in Neuroimaging Genetic Studies.” In 2013 International Workshop on Pattern Recognition in Neuroimaging (PRNI), 21–24. doi:10.1109/PRNI.2013.15.
 
   Quote: "We use a Python implementation of robust regression available in the statsmodels 1 library, which we optimized for our application."
+
+
 
 Thesis
 ------
