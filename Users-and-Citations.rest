@@ -58,6 +58,15 @@ Journal articles
 
   Quote: "FDR correction is performed by the Benjamini-Hochberg method implemented in the StatsModels package (Skipper Seabold, Josef Perktold, http://statsmodels.sourceforge.net/).
 
+2012
+~~~~
+
+- Bilina, Roseline, and Steve Lawford. 2012. “Python for Unified Research in Econometrics and Statistics.” Econometric Reviews 31 (5): 558–91. doi:10.1080/07474938.2011.553573.
+
+  Quote: "Also useful are the ‘Sage’ mathematics system (www.sagemath.org), the statsmodels Python statistics package (statsmodels.sourceforge.net), and the ‘SciPy Stats Project,’ a blog that developed out of the ‘Google Summer of Code 2009’ (www.scipystats.blogspot.com)."
+
+  Comment: Overview of Python for econometrics, written mostly before 2010 (when statsmodels was still young)
+
 
 Conference Articles
 -------------------
