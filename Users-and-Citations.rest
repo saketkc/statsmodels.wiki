@@ -99,8 +99,7 @@ Thesis
 - Peterson, Erik J. 2012. “Rewards Are Categories.” http://digitool.library.colostate.edu/R/5RBYF8NLFRRNJP2EQC5X8CHPFUB53FLJL3NRVUNJME3G22RY2H-05792?func=results-jump-full&set_entry=000001&set_number=001793&base=GEN01&pid=186538.
   Ph.D. in Psychology
 
-  Quote: "So a region of interest focused fMRI analysis tool was created in Python (v2.7.1) to meet those two needs. This module, simply named \roi", has since been released under the BSD license and is available for download at https://github.com/andsoandso/roi. It relies on the nibabel library to read the niti-1 les (v1.2.0; http://nipy.org/nibabel), nitime for time-series analysis, (v0.4; http://nipy.sourceforge.
-net/nitime/) Numpy for generic numerical work (v1.6.1; http://numpy.scipy.org/), with the GLS function from the scikits.statsmodels module handling the regressions (v0.40; http://statsmodels.sourceforge.net/)."
+  Quote: "So a region of interest focused fMRI analysis tool was created in Python (v2.7.1) to meet those two needs. This module, simply named \roi", has since been released under the BSD license and is available for download at https://github.com/andsoandso/roi. It relies on the nibabel library to read the niti-1 les (v1.2.0; http://nipy.org/nibabel), nitime for time-series analysis, (v0.4; http://nipy.sourceforge.net/nitime/) Numpy for generic numerical work (v1.6.1; http://numpy.scipy.org/), with the GLS function from the scikits.statsmodels module handling the regressions (v0.40; http://statsmodels.sourceforge.net/)."
 
 
 Working Papers
