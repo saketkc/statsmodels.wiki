@@ -6,10 +6,6 @@ The following is a collection of references that mention statsmodels, in most ca
 Journal articles
 ----------------
 
-- Fritsch, V., B. Da Mota, G. Varoquaux, V. Frouin, E. Loth, J.-B. Poline, and B. Thirion. 2013. “Robust Group-Level Inference in Neuroimaging Genetic Studies.” In 2013 International Workshop on Pattern Recognition in Neuroimaging (PRNI), 21–24. doi:10.1109/PRNI.2013.15.
-
-  Quote: "We use a Python implementation of robust regression available in the statsmodels 1 library, which we optimized for our application."
-
 - Dabdoub, S. M., A. A. Tsigarida, and P. S. Kumar. 2013. "Patient-Specific Analysis of Periodontal and Peri-Implant Microbiomes." Journal of Dental Research 92 (12 suppl): 168S-175S. doi:10.1177/0022034513504950.
 
   Quote: "Single and multiple comparisons of distributions were carried out with the statistical facilities provided by JMP (SAS Institute Inc.), as well as the Python libraries SciPy, pandas, and statsmodels."
@@ -44,6 +40,10 @@ Conference Articles
 
   Quote: "ARPE also contains a python script that uses the statsmodels python library to provide  multivariate linear regression model OLS and statistics for the data."
 
+- Fritsch, V., B. Da Mota, G. Varoquaux, V. Frouin, E. Loth, J.-B. Poline, and B. Thirion. 2013. “Robust Group-Level Inference in Neuroimaging Genetic Studies.” In 2013 International Workshop on Pattern Recognition in Neuroimaging (PRNI), 21–24. doi:10.1109/PRNI.2013.15.
+
+  Quote: "We use a Python implementation of robust regression available in the statsmodels 1 library, which we optimized for our application."
+
 Thesis
 ------
 
@@ -51,4 +51,5 @@ Thesis
 
   comment: uses scikits.statsmodels.OLS for regression
 
-
+- Fritsch, V. (2013). High-dimensional statistical methods for inter-subject studies in neuroimaging (Doctoral dissertation, Université Paris Sud-Paris XI).
+http://tel.archives-ouvertes.fr/docs/00/93/46/95/PDF/VD2_FRITSCH_VIRGILE_18122013.pdf
