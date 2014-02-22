@@ -114,3 +114,8 @@ The following is a selective list of working papers that are interesting because
 
   Quote: "We used maximum likelihood estimation as implemented in the Python statsmodels package to model the probability of a cluster containing an LMXB; the results of the logistic regression analysis are given in Table 5."
 
+- Scheffel, Eric Michael. 2012. “Political Uncertainty in a Data-Rich Environment”. MPRA Paper. March 13. http://mpra.ub.uni-muenchen.de/37353/.
+
+  Quote: "To check that we have not made any obvious mistakes, wherever possible we have always made sure that our results are exactly identical to those obtained from the mature Python library Statsmodels which contains a VAR procedure."
+
+  Comment: using statsmodels as reference implementation. statsmodels is still missing several of their methods, e.g. FAVAR.
