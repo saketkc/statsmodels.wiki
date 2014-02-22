@@ -54,6 +54,11 @@ Journal articles
 
   Quote: "We estimated the Huber robust mean and s.d. (Huber’s proposal 2, implemented in python package statsmodels) and transformed each observation into s.d. from the mean ([observation-mean]\/stdev)."
 
+- Sturgill, David, John H. Malone, Xia Sun, Harold E. Smith, Leonard Rabinow, Marie-Laure Samson, and Brian Oliver. 2013. “Design of RNA Splicing Analysis Null Models for Post Hoc Filtering of Drosophila Head RNA-Seq Data with the Splicing Analysis Kit (Spanki).” BMC Bioinformatics 14 (1): 320. doi:10.1186/1471-2105-14-320.
+
+ Quote: "FDR correction is performed by the Benjamini-Hochberg method implemented
+in the StatsModels package (Skipper Seabold, Josef Perktold, http://statsmodels.sourceforge.net/).
+
 
 Conference Articles
 -------------------
