@@ -76,14 +76,19 @@ Journal articles
 Conference Articles
 -------------------
 
-- Maggio, Martina, and Henry Hoffmann. "ARPE: A Tool To Build Equation Models of Computing Systems}."  Presented as part of the 8th International Workshop on Feedback Computing}. USENIX}.
+- Buschmeier, Hendrik, and Marcin Wlodarczak. 2013. “TextGridTools: A TextGrid Processing and Analysis Toolkit for Python.” In Tagungsband Der 24. Konferenz Zur Elektronischen Sprachsignalverarbeitung (ESSV 2013). http://pub.uni-bielefeld.de/publication/2561620.
 
-  Quote: "ARPE also contains a python script that uses the statsmodels python library to provide  multivariate linear regression model OLS and statistics for the data."
+  Quote: "In recent years a wide range of data analysis libraries have evolved and matured in the Python ecosystem [4]. They include, among others, tools for data analysis (pandas), numerical (NumPy) and scientific (SciPy) computing, data visualisation (Matplotlib), statistical modelling (Statsmodels) and natural language processing (NLTK)."
+
+  Comment: This mentions the python ecosystem, but does not use statsmodels. They have their own implementation of agreement measures, like Cohen's, Fleiss' kappa.
 
 - Fritsch, V., B. Da Mota, G. Varoquaux, V. Frouin, E. Loth, J.-B. Poline, and B. Thirion. 2013. “Robust Group-Level Inference in Neuroimaging Genetic Studies.” In 2013 International Workshop on Pattern Recognition in Neuroimaging (PRNI), 21–24. doi:10.1109/PRNI.2013.15.
 
   Quote: "We use a Python implementation of robust regression available in the statsmodels 1 library, which we optimized for our application."
 
+- Maggio, Martina, and Henry Hoffmann. "ARPE: A Tool To Build Equation Models of Computing Systems}."  Presented as part of the 8th International Workshop on Feedback Computing}. USENIX}.
+
+  Quote: "ARPE also contains a python script that uses the statsmodels python library to provide  multivariate linear regression model OLS and statistics for the data."
 
 
 Thesis
