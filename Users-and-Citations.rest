@@ -100,7 +100,7 @@ Thesis
 Working Papers
 --------------
 
-The following is a list of a few working papers that are interesting because of the field where statsmodels is used, or to illustrate which parts of statsmodels are used in different areas.
+The following is a selective list of working papers that are interesting because of the field where statsmodels is used, or to illustrate which parts of statsmodels are used in different areas.
 
 - Agar, J. R. R., and P. Barmby. 2013. “M31 Globular Cluster Structures and the Presence of X-Ray Binaries.” arXiv:1308.6748 [astro-Ph]. http://arxiv.org/abs/1308.6748.
 
