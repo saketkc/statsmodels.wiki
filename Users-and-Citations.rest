@@ -43,7 +43,7 @@ Journal articles
 
 - Doba, Karyn, Laurent Pezard, Guillaume Berna, Jean Vignau, and Jean-Louis Nandrino. 2013. “Affiliative Behaviour and Conflictual Communication during Brief Family Therapy of Patients with Anorexia Nervosa.” PLoS ONE 8 (8): e70389. doi:10.1371/journal.pone.0070389.
 
-  Quote: under "Acknowledgments" "Most of the computation of this article was done using free software and we are indebted to the developers and Debian maintainers of the following packages: TeX Live, vim, python, pgf/tikz, python-numpy, pandas, scikits.statsmodels, joblib to mention only a few."
+  Quote: under "Acknowledgments" "Most of the computation of this article was done using free software and we are indebted to the developers and Debian maintainers of the following packages: TeX Live, vim, python, pgf\/tikz, python-numpy, pandas, scikits.statsmodels, joblib to mention only a few."
 
 
 - Fritsch, Virgile, Gaël Varoquaux, Benjamin Thyreau, Jean-Baptiste Poline, and Bertrand Thirion. 2012. “Detecting Outliers in High-Dimensional Neuroimaging Datasets with Robust Covariance Estimators.” Medical Image Analysis 16 (7): 1359–70. doi:10.1016/j.media.2012.05.002.
