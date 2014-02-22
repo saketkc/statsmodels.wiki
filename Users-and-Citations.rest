@@ -99,7 +99,7 @@ Thesis
   Comment: uses scikits.statsmodels.OLS for regression
 
 
-- Boehme, Christoph. 2011. “The Selective Attention for Action Model (SAAM). An Exploration of Affordances in a Computational and Experimental Study”. D_ph, University of Birmingham. http://etheses.bham.ac.uk/1634/ .
+- Boehme, Christoph. 2011. “The Selective Attention for Action Model (SAAM). An Exploration of Affordances in a Computational and Experimental Study”. D_ph, University of Birmingham. http://etheses.bham.ac.uk/1634/ 
 
   Quote: "Logistic regression analysis of width-to-height ratio and grasp orientation. The analysis was conducted with SciPy 0.8.0 and statsmodels 0.2.0."
 
