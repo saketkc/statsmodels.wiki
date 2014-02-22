@@ -124,3 +124,13 @@ The following is a selective list of working papers that are interesting because
   Quote: "To check that we have not made any obvious mistakes, wherever possible we have always made sure that our results are exactly identical to those obtained from the mature Python library Statsmodels which contains a VAR procedure."
 
   Comment: using statsmodels as reference implementation. statsmodels is still missing several of their methods, e.g. FAVAR.
+
+
+Other
+-----
+
+- Guerrero, Gina B., and Andrew Duchowski. 2013. “Animating Eyes” Digital Production Arts, Clemson University, CPSC 412/612 Eye Tracking Methodology and Applications http://andrewd.ces.clemson.edu/courses/cpsc412/fall13/teams/reports/group1.pdf
+
+  Quote: "To determine if the two sets of data per eye were statistically equivalent, two one-sided tests (TOST) were done on the velocity data. <...> We used Python’s statsmodels module, which already has a function available for TOST: ttost ind()."
+
+  Comment: This is a project report by a student and professor. It is interesting because it uses TOST in a, for me, unexpected field and application.
