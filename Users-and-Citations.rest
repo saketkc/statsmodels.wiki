@@ -52,7 +52,7 @@ Journal articles
 
 - Picelli, Simone, Åsa K. Björklund, Omid R. Faridani, Sven Sagasser, Gösta Winberg, and Rickard Sandberg. 2013. “Smart-seq2 for Sensitive Full-Length Transcriptome Profiling in Single Cells.” Nature Methods 10 (11): 1096–98. doi:10.1038/nmeth.2639.
 
-  Quote: "We estimated the Huber robust mean and s.d. (Huber’s proposal 2, implemented in python package statsmodels) and transformed each observation into s.d. from the mean ([observation-mean]/stdev)."
+  Quote: "We estimated the Huber robust mean and s.d. (Huber’s proposal 2, implemented in python package statsmodels) and transformed each observation into s.d. from the mean ([observation-mean]\/stdev)."
 
 
 Conference Articles
