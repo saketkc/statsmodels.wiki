@@ -29,7 +29,7 @@ Journal articles
   Centenarians with a Longer Five-Year Survival Independent of Their
   Health and Functional Status." Experimental Gerontology.
   doi:10.1016/j.exger.2014.01.023.
-  http://www.sciencedirect.com/science/article/pii/S0531556514000357 .
+  [[http://www.sciencedirect.com/science/article/pii/S0531556514000357]] .
 
   Quote: "All analyses were executed using R software, Python
   statistical libraries (statsmodels, pandas and scipy packages) and
@@ -51,7 +51,7 @@ Journal articles
   Quote: "We removed the effect of gender, handedness and acquisition center by using a robust regression based on Mestimators (Huber, 2005), using the scikit.statsmodels Python package (Seabold and Perktold, 2010) implementation."
 
 
-- Gonzalez-Perez, Abel, Christian Perez-Llamas, Jordi Deu-Pons, David Tamborero, Michael P. Schroeder, Alba Jene-Sanz, Alberto Santos, and Nuria Lopez-Bigas. 2013. "IntOGen-Mutations Identifies Cancer Drivers across Tumor Types." Nature Methods 10 (11): 1081-82. doi:10.1038/nmeth.2642. http://www.nature.com/nmeth/journal/v10/n11/full/nmeth.2642.html
+- Gonzalez-Perez, Abel, Christian Perez-Llamas, Jordi Deu-Pons, David Tamborero, Michael P. Schroeder, Alba Jene-Sanz, Alberto Santos, and Nuria Lopez-Bigas. 2013. "IntOGen-Mutations Identifies Cancer Drivers across Tumor Types." Nature Methods 10 (11): 1081-82. doi:10.1038/nmeth.2642. [[http://www.nature.com/nmeth/journal/v10/n11/full/nmeth.2642.html]]
 
   Quote: "In addition to third-party (and in-house) software and data, IntOGen-mutations pipeline installation requires some Python libraries. The most important of these are the numpy and scipy scientific computing libraries and the statsmodels Python statistical library."
 
@@ -76,7 +76,7 @@ Journal articles
 Conference Articles
 -------------------
 
-- Buschmeier, Hendrik, and Marcin Wlodarczak. 2013. “TextGridTools: A TextGrid Processing and Analysis Toolkit for Python.” In Tagungsband Der 24. Konferenz Zur Elektronischen Sprachsignalverarbeitung (ESSV 2013). http://pub.uni-bielefeld.de/publication/2561620.
+- Buschmeier, Hendrik, and Marcin Wlodarczak. 2013. “TextGridTools: A TextGrid Processing and Analysis Toolkit for Python.” In Tagungsband Der 24. Konferenz Zur Elektronischen Sprachsignalverarbeitung (ESSV 2013). [[http://pub.uni-bielefeld.de/publication/2561620]].
 
   Quote: "In recent years a wide range of data analysis libraries have evolved and matured in the Python ecosystem [4]. They include, among others, tools for data analysis (pandas), numerical (NumPy) and scientific (SciPy) computing, data visualisation (Matplotlib), statistical modelling (Statsmodels) and natural language processing (NLTK)."
 
@@ -127,7 +127,7 @@ Working Papers
 
 The following is a selective list of working papers that are interesting because of the field where statsmodels is used, or to illustrate which parts of statsmodels are used in different areas.
 
-- Agar, J. R. R., and P. Barmby. 2013. “M31 Globular Cluster Structures and the Presence of X-Ray Binaries.” arXiv:1308.6748 [astro-Ph]. http://arxiv.org/abs/1308.6748.
+- Agar, J. R. R., and P. Barmby. 2013. “M31 Globular Cluster Structures and the Presence of X-Ray Binaries.” arXiv:1308.6748 [astro-Ph]. [[http://arxiv.org/abs/1308.6748]].
 
   Quote: "We used maximum likelihood estimation as implemented in the Python statsmodels package to model the probability of a cluster containing an LMXB; the results of the logistic regression analysis are given in Table 5."
 
