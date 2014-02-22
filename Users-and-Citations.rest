@@ -18,7 +18,7 @@ Journal articles
 2013
 ~~~~
 
-- Amsterdamer, Yael, Yael Grossman, Tova Milo, and Pierre Senellart. 2013. “Crowd Mining.” In Proceedings of the 2013 ACM SIGMOD International Conference on Management of Data, 241–52. SIGMOD ’13. New York, NY, USA: ACM. doi:10.1145/2463676.2465318. http://doi.acm.org/10.1145/2463676.2465318 .
+- Amsterdamer, Yael, Yael Grossman, Tova Milo, and Pierre Senellart. 2013. “Crowd Mining.” In Proceedings of the 2013 ACM SIGMOD International Conference on Management of Data, 241–52. SIGMOD ’13. New York, NY, USA: ACM. doi:10.1145\/2463676.2465318. http://doi.acm.org/10.1145/2463676.2465318 .
 
   Quote: "External libraries used were StatsModels4, containing an implementation of multivariate Gaussian integration through MC sampling [14], and the Orange data mining library [9]."
 
