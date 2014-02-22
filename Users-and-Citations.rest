@@ -1,0 +1,52 @@
+References using statsmodels
+============================
+
+Journal articles
+----------------
+Dabdoub, S. M., A. A. Tsigarida, and P. S. Kumar. 2013.
+"Patient-Specific Analysis of Periodontal and Peri-Implant
+Microbiomes." Journal of Dental Research 92 (12 suppl): 168S-175S.
+doi:10.1177/0022034513504950.
+
+Quote:"Single and multiple comparisons of distributions were carried
+out with the statistical facilities provided by JMP (SAS Institute
+Inc.), as well as the Python libraries SciPy, pandas, and
+statsmodels."
+
+
+Gonzalez-Perez, Abel, Christian Perez-Llamas, Jordi Deu-Pons, David
+Tamborero, Michael P. Schroeder, Alba Jene-Sanz, Alberto Santos, and
+Nuria Lopez-Bigas. 2013. "IntOGen-Mutations Identifies Cancer Drivers
+across Tumor Types." Nature Methods 10 (11): 1081-82.
+doi:10.1038/nmeth.2642.
+http://www.nature.com/nmeth/journal/v10/n11/full/nmeth.2642.html
+
+Quote: "In addition to third-party (and in-house) software and data,
+IntOGen-mutations pipeline installation requires some Python
+libraries. The most important of these are the numpy and scipy
+scientific computing libraries and the statsmodels Python statistical
+library."
+
+
+Bucci, L., R. Ostan, E. Giampieri, E. Cevenini, E. Pini, M. Scurti, R.
+Vescovini, et al. 2014. "Immune Parameters Identify Italian
+Centenarians with a Longer Five-Year Survival Independent of Their
+Health and Functional Status." Experimental Gerontology.
+doi:10.1016/j.exger.2014.01.023.
+http://www.sciencedirect.com/science/article/pii/S0531556514000357.
+
+Quote: "All analyses were executed using R software, Python
+statistical libraries (statsmodels, pandas and scipy packages) and
+SPSS 19.0 for windows (SPSS Inc., Chicago, IL, USA)."
+
+
+Conference Articles
+-------------------
+
+Maggio, Martina, and Henry Hoffmann. "ARPE: A Tool To Build Equation
+Models of Computing Systems}." Presented as part of the 8th
+International Workshop on Feedback Computing}. USENIX}.
+Quote: "ARPE also contains a python script that uses the statsmodels
+python library to provide multivariate linear regression model OLS and
+statistics for the data."
+
