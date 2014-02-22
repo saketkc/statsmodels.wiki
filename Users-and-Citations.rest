@@ -1,52 +1,54 @@
 References using statsmodels
 ============================
 
+The following is a collection of references that mention statsmodels, in most cases statsmodels was used as part of the analysis.
+
 Journal articles
 ----------------
-Dabdoub, S. M., A. A. Tsigarida, and P. S. Kumar. 2013.
-"Patient-Specific Analysis of Periodontal and Peri-Implant
-Microbiomes." Journal of Dental Research 92 (12 suppl): 168S-175S.
-doi:10.1177/0022034513504950.
 
-Quote:"Single and multiple comparisons of distributions were carried
-out with the statistical facilities provided by JMP (SAS Institute
-Inc.), as well as the Python libraries SciPy, pandas, and
-statsmodels."
+- Fritsch, V., B. Da Mota, G. Varoquaux, V. Frouin, E. Loth, J.-B. Poline, and B. Thirion. 2013. “Robust Group-Level Inference in Neuroimaging Genetic Studies.” In 2013 International Workshop on Pattern Recognition in Neuroimaging (PRNI), 21–24. doi:10.1109/PRNI.2013.15.
 
+  Quote: "We use a Python implementation of robust regression available in the statsmodels 1 library, which we optimized for our application."
 
-Gonzalez-Perez, Abel, Christian Perez-Llamas, Jordi Deu-Pons, David
-Tamborero, Michael P. Schroeder, Alba Jene-Sanz, Alberto Santos, and
-Nuria Lopez-Bigas. 2013. "IntOGen-Mutations Identifies Cancer Drivers
-across Tumor Types." Nature Methods 10 (11): 1081-82.
-doi:10.1038/nmeth.2642.
-http://www.nature.com/nmeth/journal/v10/n11/full/nmeth.2642.html
+- Dabdoub, S. M., A. A. Tsigarida, and P. S. Kumar. 2013. "Patient-Specific Analysis of Periodontal and Peri-Implant Microbiomes." Journal of Dental Research 92 (12 suppl): 168S-175S. doi:10.1177/0022034513504950.
 
-Quote: "In addition to third-party (and in-house) software and data,
-IntOGen-mutations pipeline installation requires some Python
-libraries. The most important of these are the numpy and scipy
-scientific computing libraries and the statsmodels Python statistical
-library."
+  Quote: "Single and multiple comparisons of distributions were carried out with the statistical facilities provided by JMP (SAS Institute Inc.), as well as the Python libraries SciPy, pandas, and statsmodels."
 
 
-Bucci, L., R. Ostan, E. Giampieri, E. Cevenini, E. Pini, M. Scurti, R.
-Vescovini, et al. 2014. "Immune Parameters Identify Italian
-Centenarians with a Longer Five-Year Survival Independent of Their
-Health and Functional Status." Experimental Gerontology.
-doi:10.1016/j.exger.2014.01.023.
-http://www.sciencedirect.com/science/article/pii/S0531556514000357.
+- Gonzalez-Perez, Abel, Christian Perez-Llamas, Jordi Deu-Pons, David Tamborero, Michael P. Schroeder, Alba Jene-Sanz, Alberto Santos, and Nuria Lopez-Bigas. 2013. "IntOGen-Mutations Identifies Cancer Drivers across Tumor Types." Nature Methods 10 (11): 1081-82. doi:10.1038/nmeth.2642. http://www.nature.com/nmeth/journal/v10/n11/full/nmeth.2642.html
 
-Quote: "All analyses were executed using R software, Python
-statistical libraries (statsmodels, pandas and scipy packages) and
-SPSS 19.0 for windows (SPSS Inc., Chicago, IL, USA)."
+  Quote: "In addition to third-party (and in-house) software and data, IntOGen-mutations pipeline installation requires some Python libraries. The most important of these are the numpy and scipy scientific computing libraries and the statsmodels Python statistical library."
 
+
+- Bucci, L., R. Ostan, E. Giampieri, E. Cevenini, E. Pini, M. Scurti, R.
+  Vescovini, et al. 2014. "Immune Parameters Identify Italian
+  Centenarians with a Longer Five-Year Survival Independent of Their
+  Health and Functional Status." Experimental Gerontology.
+  doi:10.1016/j.exger.2014.01.023.
+  http://www.sciencedirect.com/science/article/pii/S0531556514000357.
+
+  Quote: "All analyses were executed using R software, Python
+  statistical libraries (statsmodels, pandas and scipy packages) and
+  SPSS 19.0 for windows (SPSS Inc., Chicago, IL, USA)."
+
+- Kubilius, Jonas. 2014. “A Framework for Streamlining Research Workflow in Neuroscience and Psychology.”    Frontiers in Neuroinformatics 7. doi:10.3389/fninf.2013.00052.   http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3894454/.
+
+  Quote: "In recent years, Python and its scientific packages emerged as a promising platform for researchers in neuroscience and psychology, including PsychoPy for running experiments (Peirce, 2007, 2009), pandas1 and statsmodels2 for data analysis, PyMVPA (Hanke et al., 2009) and scikit-learn (Pedregosa et al., 2011) for machine learning data analyses, and NeuroDebian (Halchenko and Hanke, 2012) as an overarching platform providing an easy deployment of these tools."
+
+  comment: nothing specific to statsmodels, as far as I can see.
 
 Conference Articles
 -------------------
 
-Maggio, Martina, and Henry Hoffmann. "ARPE: A Tool To Build Equation
-Models of Computing Systems}." Presented as part of the 8th
-International Workshop on Feedback Computing}. USENIX}.
-Quote: "ARPE also contains a python script that uses the statsmodels
-python library to provide multivariate linear regression model OLS and
-statistics for the data."
+- Maggio, Martina, and Henry Hoffmann. "ARPE: A Tool To Build Equation Models of Computing Systems}."  Presented as part of the 8th International Workshop on Feedback Computing}. USENIX}.
+
+  Quote: "ARPE also contains a python script that uses the statsmodels python library to provide  multivariate linear regression model OLS and statistics for the data."
+
+Thesis
+------
+
+- Brega, Moorea. (2011). An Analysis of the Distribution of Genotypes for a Recent Model in Population Genetics. UC Berkeley: Statistics. Retrieved from: http://escholarship.org/uc/item/23w4s1jc
+
+  comment: uses scikits.statsmodels.OLS for regression
+
 
