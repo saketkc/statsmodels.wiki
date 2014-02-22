@@ -13,16 +13,16 @@ Journal articles
 
   Quote: "In recent years, Python and its scientific packages emerged as a promising platform for researchers in neuroscience and psychology, including PsychoPy for running experiments (Peirce, 2007, 2009), pandas 1 and statsmodels 2 for data analysis, PyMVPA (Hanke et al., 2009) and scikit-learn (Pedregosa et al., 2011) for machine learning data analyses, and NeuroDebian (Halchenko and Hanke, 2012) as an overarching platform providing an easy deployment of these tools."
 
-  comment: nothing specific to statsmodels, as far as I can see, but points out the platform packages for python in science, specifically neuroscience and psychology.
+  Comment: nothing specific to statsmodels, as far as I can see, but points out the platform packages for python in science, specifically neuroscience and psychology.
 
 2013
 ~~~~
 
 - Amsterdamer, Yael, Yael Grossman, Tova Milo, and Pierre Senellart. 2013. “Crowd Mining.” In Proceedings of the 2013 ACM SIGMOD International Conference on Management of Data, 241–52. SIGMOD ’13. New York, NY, USA: ACM. doi:10.1145/2463676.2465318. http://doi.acm.org/10.1145/2463676.2465318.
 
-Quote: "External libraries used were StatsModels4, containing an implementation of multivariate Gaussian integration through MC sampling [14], and the Orange data mining library [9]."
+  Quote: "External libraries used were StatsModels4, containing an implementation of multivariate Gaussian integration through MC sampling [14], and the Orange data mining library [9]."
 
-Comment: Reference [14] in the quote is for Genz who wrote the underlying implementation used through scipy
+  Comment: Reference [14] in the quote is for Genz who wrote the underlying implementation used through scipy
 
 - Bucci, L., R. Ostan, E. Giampieri, E. Cevenini, E. Pini, M. Scurti, R.
   Vescovini, et al. 2014. "Immune Parameters Identify Italian
@@ -72,4 +72,4 @@ Thesis
   comment: uses scikits.statsmodels.OLS for regression
 
 - Fritsch, V. (2013). High-dimensional statistical methods for inter-subject studies in neuroimaging (Doctoral dissertation, Université Paris Sud-Paris XI).
-http://tel.archives-ouvertes.fr/docs/00/93/46/95/PDF/VD2_FRITSCH_VIRGILE_18122013.pdf
+  http://tel.archives-ouvertes.fr/docs/00/93/46/95/PDF/VD2_FRITSCH_VIRGILE_18122013.pdf
