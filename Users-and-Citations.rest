@@ -156,4 +156,4 @@ Books with some examples using statsmodels
 
 - Idris, Ivan. 2012. NumPy Cookbook. Packt Publishing Ltd.
 
-- McKinney, Wes. 2012. Python for Data Analysis: Data Wrangling with Pandas, NumPy, and IPython. O’Reilly Media, Inc.
+- McKinney, Wes. 2012. Python for Data Analysis: Data Wrangling with Pandas, NumPy, and IPython. O\’Reilly Media, Inc.
