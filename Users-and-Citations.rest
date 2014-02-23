@@ -24,6 +24,10 @@ Journal articles
 
   Comment: Reference [14] in the quote is for Genz who wrote the underlying implementation used through scipy
 
+- Beltrame, Luca, Luca Bianco, Paolo Fontana, and Duccio Cavalieri. 2013. “Pathway Processor 2.0: A Web Resource for Pathway-Based Analysis of High-Throughput Data.” Bioinformatics 29 (14): 1825–26. doi:10.1093/bioinformatics/btt292.
+
+  Comment: They mention that they use FDR from statsmodels in the supplementary material. The main article says that they use Python and R as backend.
+
 - Bucci, L., R. Ostan, E. Giampieri, E. Cevenini, E. Pini, M. Scurti, R.
   Vescovini, et al. 2014. "Immune Parameters Identify Italian
   Centenarians with a Longer Five-Year Survival Independent of Their
