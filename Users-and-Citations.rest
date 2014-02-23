@@ -146,3 +146,14 @@ Other
   Quote: "To determine if the two sets of data per eye were statistically equivalent, two one-sided tests (TOST) were done on the velocity data. <...> We used Python’s statsmodels module, which already has a function available for TOST: ttost ind()."
 
   Comment: This is a project report by a student and professor. It is interesting because it uses TOST in a, for me, unexpected field and application.
+
+Books
+-----
+
+Books with some examples using statsmodels
+
+- Hauck, Trent. 2013. Instant Data Intensive Apps with Pandas How-To. Packt Publishing Ltd.
+
+- Idris, Ivan. 2012. NumPy Cookbook. Packt Publishing Ltd.
+
+- McKinney, Wes. 2012. Python for Data Analysis: Data Wrangling with Pandas, NumPy, and IPython. O’Reilly Media, Inc.
