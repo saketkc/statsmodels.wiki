@@ -8,13 +8,14 @@ On [the examples page](https://github.com/statsmodels/statsmodels/wiki/Examples)
 
 ## Google Summer of Code
 
-`statsmodels` has acted as a mentoring organization for a number of students in the Google Summer of Code program. Not all of the ideas described below have been realized, so these links may provide ideas for useful extensions to `statsmodels`: 
+`statsmodels` participated for five years in the Google Summer of Code program under the umbrella of the Python Software foundation, mentoring nine students. 
 
-+ [Google Summer of Code 2012](https://github.com/statsmodels/statsmodels/wiki/Google-Summer-of-Code-2012)
-+ [SMEP: Empirical Likelihood](https://github.com/statsmodels/statsmodels/wiki/gsoc:-Empirical-Likelihood)
-+ [SMEP: Nonparametric Estimation](https://github.com/statsmodels/statsmodels/wiki/gsoc:-Nonparametric-Estimation)
-+ [SMEP: System of Equations](https://github.com/statsmodels/statsmodels/wiki/System-of-Equations)
-+ [SMEP: Non Linear Models](https://github.com/statsmodels/statsmodels/wiki/Nonlinear-Models)
+see [Google Summer of Code 2014](https://github.com/statsmodels/statsmodels/wiki/Google-Summer-of-Code-2014) for information and ideas for the current year. In 2014 we want to focus on improving our existing code and and finish and merge our work in progress.
+
+
+## Ideas, Proposals
+
+If you are looking for ideas about what to contribute to statsmodels, or ideas for missing extensions, then there are older proposals and a collection of SMEPS available.
 
 The main page for a list of ideas and some ongoing projects is :
 
