@@ -29,30 +29,32 @@ Start on your proposal early, post a draft to the mailing list and iterate based
 Ideas
 -----
 
-The general objective is to increase unit test coverage, bring pull requests and higher priority code in the sandbox into a condition so they can be merged. Additional improvements and enhancements can also be added to the current core code.
+The general objective is to increase unit test coverage, bring pull requests and higher priority code in the sandbox into a condition so they can be merged. Additional improvements and enhancements can also be added to the current core code. There are many improvements that will not require a large amount of time, below are a non-exhaustive list of ideas, that are mostly larger in terms of the required time.
 The issues on github will provide a starting point for most cases.
 
 Examples:
 
-Close gaps in unit test coverage and fix bugs if necessary: Almost all core code has good functional coverage (verifying correctness) but less common code paths and unusual user inputs are insufficiently tested. Some code on the "fringes" has insufficient test coverage. Some functions need updating for the full integration with and support of pandas data structures.
+Close gaps in **unit test coverage** and fix bugs if necessary: Almost all core code has good functional coverage (verifying correctness) but less common code paths and unusual user inputs are insufficiently tested. Some code on the "fringes" has insufficient test coverage. Some functions need updating for the full integration with and support of pandas data structures.
 
-nonparametric: kernel density estimation and kernel regression: part of it needs additional improvements, part of kernel regression is in the sandbox and needs unit test, bug fixes and some missing pieces.
+**nonparametric**: kernel density estimation and kernel regression: part of it needs additional improvements, part of kernel regression is in the sandbox and needs unit test, bug fixes and some missing pieces.
 
-system of equations, simultaneous equations: a previous GSOC project that needs to be updated to the current 
+**system of equations, simultaneous equations**: a previous GSOC project that needs to be updated to the current 
 statsmodels code base, plus missing test coverage, and possibly additional results.
 
-repeated measures anova: rewrite code in pull request to integrate with pandas and conform to statsmodels code structure.
+**repeated measures anova**: rewrite code in pull request to integrate with pandas and conform to statsmodels code structure.
 
-other Pull Requests: ...
+**other Pull Requests**: ...
 
-Migrate Pandas.stats to statsmodels: see https://github.com/pydata/pandas/issues/6077
+Migrate **Pandas.stats** to statsmodels: see https://github.com/pydata/pandas/issues/6077
 
 stats
-Power and effect size: Currently power and sample size calculation provide mainly a low level interface. We need additional effect size calculations and additional functions that make power and sample size calculations easier to use.
+**Power and effect size**: Currently power and sample size calculation provide mainly a low level interface. We need additional effect size calculations and additional functions that make power and sample size calculations easier to use.
+
+**Bootstrap**, resampling methods: we have bootstrap methods incorporated in several modesl, and there are additional examples and scripts inside and outside of statsmodels. statsmodels is still missing a consistent framework, helper functions and integration of it with existing models.
 
 ...
 
-and there are many more areas (see our github Issues) 
+and there are many more areas (see our github Issues, and some SMEPs have related comments) 
 
 ---
 
