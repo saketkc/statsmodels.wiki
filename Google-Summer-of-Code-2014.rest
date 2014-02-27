@@ -21,7 +21,7 @@ The most important requirement that we expect from students is a sufficient back
 Advice
 ------
 
-Potential candidates should to take a look at the guidelines on how to contribute to statsmodels. Making a small enhancement/bugfix/documentation fix/etc (does not need to be related to your proposal) to statsmodels already before applying for the GSoC is a requirement from the PSF; it can help you get some idea how things would work during the GSoC.
+Potential candidates should to take a look at the guidelines on how to contribute to statsmodels. Making a small enhancement\/bugfix\/documentation fix\/etc (does not need to be related to your proposal) to statsmodels already before applying for the GSoC is a requirement from the PSF; it can help you get some idea how things would work during the GSoC.
 
 Start on your proposal early, post a draft to the mailing list and iterate based on the feedback you receive. This will not only improve the quality of your proposal, but also help you find a suitable mentor.
 
