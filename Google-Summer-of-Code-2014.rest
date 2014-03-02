@@ -32,6 +32,8 @@ Ideas
 The general objective is to increase unit test coverage, bring pull requests and higher priority code in the sandbox into a condition so they can be merged. Additional improvements and enhancements can also be added to the current core code. There are many improvements that will not require a large amount of time, below are a non-exhaustive list of ideas, that are mostly larger in terms of the required time.
 The issues on github will provide a starting point for most cases.
 
+A second set of possible projects is in areas of statistics where statsmodels currently still has major gaps.
+
 Examples:
 
 Close gaps in **unit test coverage** and fix bugs if necessary: Almost all core code has good functional coverage (verifying correctness) but less common code paths and unusual user inputs are insufficiently tested. Some code on the "fringes" has insufficient test coverage. Some functions need updating for the full integration with and support of pandas data structures.
@@ -55,6 +57,23 @@ stats
 ...
 
 and there are many more areas (see our github Issues, and some SMEPs have related comments) 
+
+---
+
+In Statistics, some examples for possible projects are
+
+**classical multivariate analysis:**
+pca, factor analysis and canonical correlation analysis
+There are algorithm for some of this in other python packages, but they either don't provide the full statistical model or don't have the associated statistical results for it.
+
+**penalization or regularization approaches for generalized linear or maximum likelihood models** 
+Currently the only model with penalized estimation is L1-penalization for discrete models. We don't want to duplicate the excellent facilities of scikit-learn, but there is a large range of use cases and models
+
+**loglinear models**
+Both scipy.stats and statsmodels have hypothesis tests for qualitative data and contingency tables, however there is no systematic approach yet to support this.
+
+**multiple imputation**
+The only missing value handling that is currently available is to drop observations or cases.  
 
 ---
 
