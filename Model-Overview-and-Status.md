@@ -8,7 +8,7 @@ This page contains an overview of models models available _and_ missing in Stats
 1. Cross-Section
     * OLS, GLS, WLS - **Ready**
     * Feasible GLS, GLSAR, GLSHet - **Incomplete**
-    * 2SLS, IV GMM, LIML - ??
+    * 2SLS, IV GMM, LIML - **Ready** **Incomplete**
     * Quantile Regression - **Ready**
     * Generalized Linear Models (GLM) - **Ready**
     * Robust Limear Models - **Ready**
@@ -23,30 +23,30 @@ This page contains an overview of models models available _and_ missing in Stats
         * Phillips Perron - **Not started**
         * DF GLS  - **Not started**
     * VAR
-        * Granger Causality Testing  - **Not started**
-        * Impulse Responses  - **Not started**
+        * Granger Causality Testing  - **Ready**
+        * Impulse Responses  - **Ready**
         * factor models - **Not started**
         * Factor Augmented VAR  - **Not started**
     * Cointegration Testing
-        * Engle granger - **Not started**
+        * Engle granger - ??
         * DOLS, FM-OLS - **Not started**
-        * Joint Estimation of VECM - **WIP**
+        * Joint Estimation of VECM - **WIP** ??
     * Univariate ARCH Models - **Not started**
     * Multivariate ARCH Models - **Not started**
 3. Panel - **WIP**
+    * Generalized Estimating Equations (GEE) - **Ready**
     * Mixed effects models - **WIP** 
     * dynamic panel data (LIML or system GMM)  - **Missing** 
 4. Systems of Equations
     * SUR, Simultaneous Equations, 3SLS - **WIP**
 5. Microeconometrics (Other)
     * Nonparametric Estimation (Micro-type)
-        * Kernel regression - **??**
-        * Partial linear models - **??**
-        * Generalized additive models - **Incomplete**
+        * Kernel regression - **Incomplete**
+        * Partial linear models - **Incomplete**
+        * Generalized additive models - **Incomplete** ??
     * Propensity score matching  - **??** 
-    * Regression discontinuity 
+    * Regression discontinuity - **Not started**
 5. Scaffolding - _These are not exactly models.  Scaffolding contains more general components that can be used to create other models.  For example, Non-linear Least Squares (NLLS), would be useful in creating a Box-Cox regression model._
     * NLLS - **WIP** 
     * GMM - **WIP**
-    * Generalized Estimating Equations (GEE) - **Ready**
     * Bootstrapping 
