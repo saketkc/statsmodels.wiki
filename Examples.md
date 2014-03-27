@@ -93,7 +93,7 @@ __Predictive modeling__
 
 __Regularized model fitting__
 
-+ L1 regularized logistic regression simulation study [HTML View]
++ L1 regularized logistic regression example with simulated data [HTML View]
 (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/ck0n67gt1sxaiwj9bp2c.ipynb)
 
 __Generalized Linear Models__
