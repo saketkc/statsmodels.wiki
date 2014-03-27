@@ -91,6 +91,11 @@ __Predictive modeling__
 + Cross validation and ROC curves for predicting diabetes status [HTML View]
 (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/aouhn2mci77opm3v89vc.ipynb)
 
+__Regularized model fitting__
+
++ L1 regularized logistic regression simulation study [HTML View]
+(http://nbviewer.ipython.org/urls/umich.box.com/shared/static/ck0n67gt1sxaiwj9bp2c.ipynb)
+
 __Generalized Linear Models__
 
 + Logistic regression power analysis using simulation [HTML View] (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/ttstmmi3ushthhkl0g33.ipynb)
