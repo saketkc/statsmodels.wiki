@@ -89,7 +89,7 @@ __Multiple testing and False Discovery Rates__
 __Predictive modeling__
 
 + Cross validation and ROC curves for predicting diabetes status [HTML View]
-(http://nbviewer.ipython.org/urls/umich.box.com/shared/static/ttstmmi3ushthhkl0g33.ipynb)
+(http://nbviewer.ipython.org/urls/umich.box.com/shared/static/aouhn2mci77opm3v89vc.ipynb)
 
 __Regularized model fitting__
 
