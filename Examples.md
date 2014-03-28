@@ -97,7 +97,7 @@ __Regularized model fitting__
 (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/ck0n67gt1sxaiwj9bp2c.ipynb)
 
 + L1 regularized logistic regression with data from medical utilization studies [HTML View]
-(https://umich.box.com/shared/static/az63gav7ly7y7jbxe9zd.ipynb)
+(http://nbviewer.ipython.org/urls/umich.box.com/shared/static/az63gav7ly7y7jbxe9zd.ipynb)
  
 __Generalized Linear Models__
 
