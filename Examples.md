@@ -96,6 +96,9 @@ __Regularized model fitting__
 + L1 regularized logistic regression example with simulated data [HTML View]
 (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/ck0n67gt1sxaiwj9bp2c.ipynb)
 
++ L1 regularized logistic regression with data from medical utilization studies [HTML View]
+(https://umich.box.com/shared/static/az63gav7ly7y7jbxe9zd.ipynb)
+ 
 __Generalized Linear Models__
 
 + Logistic regression power analysis using simulation [HTML View] (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/ttstmmi3ushthhkl0g33.ipynb)
