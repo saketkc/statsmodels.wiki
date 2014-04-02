@@ -115,7 +115,7 @@ __Generalized Estimating Equations (GEE)__
 
 + GEE analysis of longitudinal CD4 counts [HTML view](http://nbviewer.ipython.org/urls/umich.box.com/shared/static/zyl08wsmxwoh6ts70v4o.ipynb)
 
-+ GEE Poisson model for repeated measures of epileptic seizure counts [HTML view](http://nbviewer.ipython.org/urls/umich.box.com/shared/static/ir0bnkup9rywmqd54zvm.ipynb?create=1)
++ GEE Poisson model for repeated measures of epileptic seizure counts [HTML view](http://nbviewer.ipython.org/urls/umich.box.com/shared/static/ir0bnkup9rywmqd54zvm.ipynb)
 
 + GEE Gaussian and Poisson models for repeated measures of disease incidence in herds of cattle [HTML view](http://nbviewer.ipython.org/urls/umich.box.com/shared/static/zyajjg1dxf2nmamztheg.ipynb?create=1),
 [data set](https://umich.box.com/shared/static/sjbisw92zmljjfxkp8fp.csv)
