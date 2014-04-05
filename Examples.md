@@ -91,6 +91,11 @@ __Predictive modeling__
 + Cross validation and ROC curves for predicting diabetes status [HTML View]
 (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/aouhn2mci77opm3v89vc.ipynb)
 
+__Principal Component Analysis__
+
++ PCA of fertility rates by country [HTML View]
+(http://nbviewer.ipython.org/urls/umich.box.com/shared/static/6m7f4lw9bdog241kqcmb.ipynb)
+
 __Regularized model fitting__
 
 + L1 regularized logistic regression example with simulated data [HTML View]
