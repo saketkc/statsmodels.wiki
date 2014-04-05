@@ -94,7 +94,8 @@ __Predictive modeling__
 __Principal Component Analysis__
 
 + PCA of fertility rates by country [HTML View]
-(http://nbviewer.ipython.org/urls/umich.box.com/shared/static/6m7f4lw9bdog241kqcmb.ipynb)
+(http://nbviewer.ipython.org/urls/umich.box.com/shared/static/6m7f4lw9bdog241kqcmb.ipynb), [data]
+(https://umich.box.com/shared/static/ar1kabejhyrhy1oxlxan.csv)
 
 __Regularized model fitting__
 
