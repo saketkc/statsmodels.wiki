@@ -97,6 +97,8 @@ __Dotplots (forest plots)__
 (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/oxsz9tlg19clhzi422i4.ipynb), [data]
 (https://umich.box.com/shared/static/uxpesc1pix3gedyecggp.csv)
 
++ Gas prices [HTML View](http://nbviewer.ipython.org/urls/umich.box.com/static/oh717lkxczhseep71lao.ipynb)
+
 __Principal Component Analysis__
 
 + PCA of fertility rates by country [HTML View]
