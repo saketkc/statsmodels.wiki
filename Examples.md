@@ -91,6 +91,12 @@ __Predictive modeling__
 + Cross validation and ROC curves for predicting diabetes status [HTML View]
 (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/aouhn2mci77opm3v89vc.ipynb)
 
+__Dotplots (forest plots)__
+
++ GDP by country [HTML View]
+(http://nbviewer.ipython.org/urls/umich.box.com/shared/static/oxsz9tlg19clhzi422i4.ipynb), [data]
+(https://umich.box.com/shared/static/uxpesc1pix3gedyecggp.csv)
+
 __Principal Component Analysis__
 
 + PCA of fertility rates by country [HTML View]
