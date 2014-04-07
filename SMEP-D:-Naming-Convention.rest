@@ -1,5 +1,5 @@
-Naming Convention
-=================
+SMEP D: Naming Convention
+=========================
 
 some preliminary notes on naming convention
 
