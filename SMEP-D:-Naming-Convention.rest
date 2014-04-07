@@ -1,0 +1,94 @@
+Naming Convention
+=================
+
+some preliminary notes on naming convention
+
+general rules
+-------------
+
+- qualifiers are post-fix: important for alphabetical lists as in code completion, and help
+
+
+current rules
+-------------
+
+- nobs, n_xxx, k_vars, k_xxx
+
+open issues
+-----------
+
+Not standardized yet across models. In several cases we should standardize the meaning and we already have identical names.
+
+params
+~~~~~~
+
+`params` are the parameters that are used in optimization, and for which post-estimation inference (`bse`, `cov_params`, tests on parameters) is directly available. Traditionally, these were coefficients in the linear part of the model.
+In several models we have now extra parameters besides the linear coefficients. 
+Do we a use specific name for the linear coefficients, `beta`, `mean_params`, `params_mean`, ... ?
+Also the names of the extra parameters are model specific.
+
+`tsa` model have params with several components but they are model specific, `ar`, `ma`, `trend`, `exog`.
+
+fittedvalues, resid
+~~~~~~~~~~~~~~~~~~~
+
+see https://github.com/statsmodels/statsmodels/issues/411  and maybe others
+
+My (JP) view 
+
+- `fittedvalues` = E[y | X]
+- `resid` = y - E[y | X]
+should be in all models where it applies, 
+tsa might have conditional `E[y_t | X_t, past data]` instead (?)
+`resid` might not always have a useful statistical interpretation and we removed it or left it undefined in several models, but it's also useful as intermediate variable.
+
+- `resid_pearson` `(y - E[y | X]) / E(sigma | X)`
+   maybe unclear does `E(sigma | X)` include scale, relevant for WLS, overdispersed Poisson
+
+Note: if we want to deprecate fitted_values without breaking backwards compatibility, then I'd like to use `fitted_values` as new name. (don't be stingy on undeline)
+
+other `resid_xxx` are model specific.
+
+
+
+robust covariance estimation
+----------------------------
+
+`cov_type`, ...
+currently inconsistent and still missing in several models
+
+
+
+Graphics
+--------
+
+We have a strict convention on how to create plot (`ax` argument and returning `fig`) but details for argument list and names are still inconsistent.
+
+see https://github.com/statsmodels/statsmodels/issues/487#issuecomment-39671549 for function and method names.
+
+
+Others
+------
+
+- `optim_poptions`: move optimization keyword arguments into a dict ?
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
