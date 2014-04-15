@@ -58,6 +58,19 @@ robust covariance estimation
 currently inconsistent and still missing in several models
 
 
+Fixed Parameters
+----------------
+
+e.g. https://github.com/statsmodels/statsmodels/pull/1398/files#r11633744
+
+Two cases:
+
+- Hardcoded choice
+  A parameter can be either fixed or not fixed, but users cannot freely choose which parameter to fix during estimation. This is partially an internal tool. examples scale in RLM,  df in TModel, shape parameters in GLM (not implemented, example negative binomial. Related GLSAR can estimate with fixed AR(1) coefficient or estimate it, but it uses currently different methods.
+
+- Arbitrary fixed parameters
+  Any of the params can be fixed at a specific value by users. Essentially, we need a mask or index plus the values of the fixed parameters. No consistent pattern yet.
+
 
 Graphics
 --------
