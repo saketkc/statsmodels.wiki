@@ -78,6 +78,28 @@ Two cases:
   Any of the params can be fixed at a specific value by users. Essentially, we need a mask or index plus the values of the fixed parameters. No consistent pattern yet.
 
 
+Linear Constraints
+------------------
+
+(from post to mailing list)
+We never got good names for the matrix and vector in the constraint.
+
+The general form in econometrics notation is R \beta = r
+
+in t_test and f_test methods we use r_matrix and q_matrix (R params = q to avoid capitalized variables)
+RLS in the sandbox uses constraint and param
+GEE in master uses lhs and rhs
+my stochastic restriction in TheilGLS also use r_matrix and q_matrix
+
+I'm not really a fan of lhs and rhs, because I sometimes write it reversed and it's formal or positional instead of descriptive.
+But I'm not a big fan of single letter names either, r_matrix and q_matrix are just single letters made verbose.
+
+I would like something descriptive like `constraint_matrix`, `constraint_value`, but I don't mange to come up with anything better or shorter.
+
+Stata and statsmodels formula users won't care much, because it's (supposed to be) supported as algebraic formula string "x1 + x2 = 1"
+
+Stata uses "Cns  constraints matrix" to store the matrix, Cns is the variable name. It doesn't seem to store the q_matrix in an accessible way.
+
 Graphics
 --------
 
