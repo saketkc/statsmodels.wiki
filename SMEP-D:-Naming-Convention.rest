@@ -100,6 +100,15 @@ Stata and statsmodels formula users won't care much, because it's (supposed to b
 
 Stata uses "Cns  constraints matrix" to store the matrix, Cns is the variable name. It doesn't seem to store the q_matrix in an accessible way.
 
+It's all Greek to me
+--------------------
+
+things I can never keep apart, even if I looked it up already 10 times:
+mu versus eta in GLM
+psi and rho in RLM
+alpha versus lambda in penalized, fit_regularized
+alpha for significance level sounds ok, but could also change
+
 Graphics
 --------
 
