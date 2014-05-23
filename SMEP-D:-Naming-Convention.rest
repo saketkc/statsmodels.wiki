@@ -1,7 +1,6 @@
 SMEP D: Naming Convention
 =========================
 
-[[_TOC_]]
 
 some preliminary notes on naming convention
 
@@ -106,10 +105,11 @@ It's all Greek to me
 --------------------
 
 things I can never keep apart, even if I looked it up already 10 times:
-mu versus eta in GLM
-psi and rho in RLM
-alpha versus lambda in penalized, fit_regularized
-alpha for significance level sounds ok, but could also change
+
+- mu versus eta in GLM
+- psi and rho in RLM
+- alpha versus lambda in penalized, fit_regularized
+- alpha for significance level sounds ok, but could also change
 
 Graphics
 --------
