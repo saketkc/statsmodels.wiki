@@ -1,6 +1,8 @@
 SMEP D: Naming Convention
 =========================
 
+[[_TOC_]]
+
 some preliminary notes on naming convention
 
 general rules
