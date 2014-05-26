@@ -148,3 +148,6 @@ __Generalized Estimating Equations (GEE)__
 
 + GEE simulation study for Poisson regression with overdispersion [HTML view]
 (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/y20u25cxot26kg0mbfys.ipynb)
+
++ GEE simulation study for regression with ordinal data [HTML view]
+(http://nbviewer.ipython.org/urls/umich.box.com/shared/static/wwwlg3z8as0layod22lx.ipynb)
