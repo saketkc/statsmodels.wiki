@@ -117,6 +117,8 @@ __Generalized Linear Models__
 
 + Logistic regression power analysis using simulation [HTML View] (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/ttstmmi3ushthhkl0g33.ipynb)
 
++ Relative risk logistic regression [HTML View] (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/60n20u2i871xzd7q21gl.ipynb)
+
 __Scatterplot smoothing (lowess)__
 
 + Cross sectional smoothing of NHANES data [HTML View](http://nbviewer.ipython.org/urls/umich.box.com/shared/static/uu936njshiti7ymdh0dp.ipynb?create=1)
