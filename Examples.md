@@ -123,6 +123,14 @@ __Scatterplot smoothing (lowess)__
 
 + Cross sectional smoothing of NHANES data [HTML View](http://nbviewer.ipython.org/urls/umich.box.com/shared/static/uu936njshiti7ymdh0dp.ipynb?create=1)
 
+__Survival analysis__
+
++ Basic proportional hazards regression in Statamodels, R, and Stata [HTML View]
+(http://nbviewer.ipython.org/urls/umich.box.com/shared/static/epie6pcdk1rgb10zcd5v.ipynb)
+
++ Simulated data example for dependent events [HTML View]
+(http://nbviewer.ipython.org/urls/umich.box.com/shared/static/1187gaws4aip9o5d2o3k.ipynb)
+
 __Covariance matrix estimation__
 
 + Simulation study using "corr_nearest" [HTML View](http://nbviewer.ipython.org/urls/umich.box.com/shared/static/34c0ntt6darq0hn2fua5.ipynb?create=1)
