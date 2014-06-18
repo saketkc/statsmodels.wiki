@@ -2,65 +2,7 @@ This wiki page assembles a collection "official" and user-contributed examples, 
 
 ## Official examples
 
-The following table includes a list of examples that have been accept for distribution in the official statsmodels repository: 
-
-<table>
-<tr>
-    <td>Getting started</td>
-    <td><a href='http://nbviewer.ipython.org/3485014'> HTML View</a></td>
-    <td><a href='https://gist.github.com/3485014'> IPython Notebook</a></td>
-</tr>
-<tr>
-    <td>Autoregressive Moving Average (ARMA) Model</td>
-    <td><a href='http://nbviewer.ipython.org/3484395'> HTML View</a></td>
-    <td><a href='https://gist.github.com/3484395'> IPython Notebook</a></td>
-</tr>
-<tr>
-    <td>Discrete data models</td>
-    <td><a href='http://nbviewer.ipython.org/3484274'> HTML View</a></td>
-    <td><a href='https://gist.github.com/3484274'> IPython Notebook</a></td>
-</tr>
-<tr>
-    <td>Interactions and ANOVA</td>
-    <td><a href='http://nbviewer.ipython.org/3484305'> HTML View</a></td>
-    <td><a href='https://gist.github.com/3484305'> IPython Notebook</a></td>
-</tr>
-<tr>
-    <td>Generalized Linear Models</td>
-    <td><a href='http://nbviewer.ipython.org/3484294'> HTML View</a></td>
-    <td><a href='https://gist.github.com/3484294'> IPython Notebook</a></td>
-</tr>
-<tr>
-    <td>Generic Maximum Likelihood Model</td>
-    <td><a href='http://nbviewer.ipython.org/3484300'> HTML View</a></td>
-    <td><a href='https://gist.github.com/3484300'> IPython Notebook</a></td>
-</tr>
-<tr>
-    <td>Ordinary Least Squares Regression</td>
-    <td><a href='http://nbviewer.ipython.org/3484337'> HTML View</a></td>
-    <td><a href='https://gist.github.com/3484337'> IPython Notebook</a></td>
-</tr>
-<tr>
-    <td>Out of Sample Prediction</td>
-    <td><a href='http://nbviewer.ipython.org/3484340'> HTML View</a></td>
-    <td><a href='https://gist.github.com/3484340'> IPython Notebook</a></td>
-</tr>
-<tr>
-    <td>Robust Linear Models</td>
-    <td><a href='http://nbviewer.ipython.org/3484343'> HTML View</a></td>
-    <td><a href='https://gist.github.com/3484343'> IPython Notebook</a></td>
-</tr>
-<tr>
-    <td>Using Dates With Timeseries Models</td>
-    <td><a href='http://nbviewer.ipython.org/3484398'> HTML View</a></td>
-    <td><a href='https://gist.github.com/3484398'> IPython Notebook</a></td>
-</tr>
-<tr>
-    <td>Weighted Least Squares</td>
-    <td><a href='http://nbviewer.ipython.org/3484388'> HTML View</a></td>
-    <td><a href='https://gist.github.com/3484388'> IPython Notebook</a></td>
-</tr>
-</table>
+A set of <a href='http://statsmodels.sourceforge.net/stable/examples/index.html#notebook-examples'>notebook examples</a> are provided as part of the official Statsmodels documentation.
 
 ## User contributions
 
