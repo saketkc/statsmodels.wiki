@@ -70,6 +70,9 @@ __Survival analysis__
 + Basic proportional hazards regression in Statamodels, R, and Stata [HTML View]
 (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/epie6pcdk1rgb10zcd5v.ipynb)
 
++ Diagnostics for proportional hazards regression models [HTML View]
+(http://nbviewer.ipython.org/urls/umich.box.com/shared/static/hyw87uy0cgc1bi9epg0t.ipynb)
+
 + Simulated data example for dependent events [HTML View]
 (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/1187gaws4aip9o5d2o3k.ipynb)
 
