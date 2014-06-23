@@ -76,6 +76,9 @@ __Survival analysis__
 + Simulated data example for dependent events [HTML View]
 (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/1187gaws4aip9o5d2o3k.ipynb)
 
++ Prediction in proportional hazards models [HTML View]
+(http://nbviewer.ipython.org/urls/umich.box.com/shared/static/r7sz17s96cwvemwfix7b.ipynb)
+
 __Covariance matrix estimation__
 
 + Simulation study using "corr_nearest" [HTML View](http://nbviewer.ipython.org/urls/umich.box.com/shared/static/34c0ntt6darq0hn2fua5.ipynb?create=1)
