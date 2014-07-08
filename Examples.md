@@ -83,7 +83,7 @@ __Covariance matrix estimation__
 
 + Simulation study using "corr_nearest" [HTML View](http://nbviewer.ipython.org/urls/umich.box.com/shared/static/34c0ntt6darq0hn2fua5.ipynb?create=1)
 
-__Linear Mixed Models__
+#### Linear Mixed Models
 
 + Two examples using both R (LME4) and Statsmodels [HTML View]
 (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/mmgp8ztqnt1kvhmw1kd9.ipynb)
@@ -91,7 +91,7 @@ __Linear Mixed Models__
 + Regression analysis of healthcare spending in Vietnam, using mixed models and GEE.  Stata results provided for comparison. [HTML View]
 (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/lc6uf6dmabmitjbup3yt.ipynb)
 
-### __Generalized Estimating Equations (GEE)__
+#### Generalized Estimating Equations (GEE)
 
 + GEE analysis of longitudinal CD4 counts [HTML view](http://nbviewer.ipython.org/urls/umich.box.com/shared/static/zyl08wsmxwoh6ts70v4o.ipynb)
 
