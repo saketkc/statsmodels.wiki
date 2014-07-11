@@ -21,19 +21,19 @@ Please post your contributions below!
 
 + Getting started: [HTML View](http://nbviewer.ipython.org/3485014),   [IPython Notebook](http://gist.github.com/3484395)
 
-__Multiple testing and False Discovery Rates__
+#### Multiple testing and False Discovery Rates
 
 + Differential expression analysis of gene expression data [HTML View] (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/7kh8amlez7bx3qlqa6aa.ipynb?create=1)
 
 + Simulation study of FDR methods [HTML View]
 (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/wtmzw5hmpe1pbb2cug6x.ipynb)
 
-__Predictive modeling__
+#### Predictive modeling
 
 + Cross validation and ROC curves for predicting diabetes status [HTML View]
 (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/aouhn2mci77opm3v89vc.ipynb)
 
-__Dotplots (forest plots)__
+#### Dotplots (forest plots)
 
 + GDP by country [HTML View]
 (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/oxsz9tlg19clhzi422i4.ipynb), [data]
@@ -41,13 +41,13 @@ __Dotplots (forest plots)__
 
 + Gas prices [HTML View](http://nbviewer.ipython.org/urls/umich.box.com/shared/static/oh717lkxczhseep71lao.ipynb)
 
-__Principal Component Analysis__
+#### Principal Component Analysis
 
 + PCA of fertility rates by country [HTML View]
 (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/6m7f4lw9bdog241kqcmb.ipynb), [data]
 (https://umich.box.com/shared/static/ar1kabejhyrhy1oxlxan.csv)
 
-__Regularized model fitting__
+#### Regularized model fitting
 
 + L1 regularized logistic regression example with simulated data [HTML View]
 (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/ck0n67gt1sxaiwj9bp2c.ipynb)
@@ -55,17 +55,17 @@ __Regularized model fitting__
 + L1 regularized logistic regression with data from medical utilization studies [HTML View]
 (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/az63gav7ly7y7jbxe9zd.ipynb)
  
-__Generalized Linear Models__
+#### Generalized Linear Models
 
 + Logistic regression power analysis using simulation [HTML View] (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/ttstmmi3ushthhkl0g33.ipynb)
 
 + Relative risk logistic regression [HTML View] (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/60n20u2i871xzd7q21gl.ipynb)
 
-__Scatterplot smoothing (lowess)__
+#### Scatterplot smoothing (lowess)
 
 + Cross sectional smoothing of NHANES data [HTML View](http://nbviewer.ipython.org/urls/umich.box.com/shared/static/uu936njshiti7ymdh0dp.ipynb?create=1)
 
-__Survival analysis__
+#### Survival analysis
 
 + Basic proportional hazards regression in Statamodels, R, and Stata [HTML View]
 (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/epie6pcdk1rgb10zcd5v.ipynb)
@@ -79,7 +79,7 @@ __Survival analysis__
 + Prediction in proportional hazards models [HTML View]
 (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/r7sz17s96cwvemwfix7b.ipynb)
 
-__Covariance matrix estimation__
+#### Covariance matrix estimation
 
 + Simulation study using "corr_nearest" [HTML View](http://nbviewer.ipython.org/urls/umich.box.com/shared/static/34c0ntt6darq0hn2fua5.ipynb?create=1)
 
