@@ -67,7 +67,7 @@ Please post your contributions below!
 
 #### Survival analysis
 
-+ Basic proportional hazards regression in Statamodels, R, and Stata [HTML View]
++ Basic proportional hazards regression in Statsmodels, R, and Stata [HTML View]
 (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/epie6pcdk1rgb10zcd5v.ipynb)
 
 + Diagnostics for proportional hazards regression models [HTML View]
