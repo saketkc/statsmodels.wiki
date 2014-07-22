@@ -115,5 +115,5 @@ Please post your contributions below!
 + GEE simulation study for Poisson regression with overdispersion [HTML view]
 (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/y20u25cxot26kg0mbfys.ipynb)
 
-+ GEE simulation study for regression with ordinal data [HTML view]
++ GEE simulation study for regression with nominal data [HTML view]
 (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/wwwlg3z8as0layod22lx.ipynb)
