@@ -36,7 +36,8 @@ Please post your contributions below!
 #### Dotplots (forest plots)
 
 + GDP by country [HTML View]
-(http://nbviewer.ipython.org/urls/umich.box.com/shared/static/oxsz9tlg19clhzi422i4.ipynb)
+(http://nbviewer.ipython.org/urls/umich.box.com/shared/static/oxsz9tlg19clhzi422i4.ipynb), [data]
+(https://umich.box.com/shared/static/uxpesc1pix3gedyecggp.csv)
 
 + Gas prices [HTML View](http://nbviewer.ipython.org/urls/umich.box.com/shared/static/oh717lkxczhseep71lao.ipynb)
 
