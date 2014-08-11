@@ -44,8 +44,7 @@ Please post your contributions below!
 #### Principal Component Analysis
 
 + PCA of fertility rates by country [HTML View]
-(http://nbviewer.ipython.org/urls/umich.box.com/shared/static/6m7f4lw9bdog241kqcmb.ipynb), [data]
-(https://umich.box.com/shared/static/ar1kabejhyrhy1oxlxan.csv)
+(http://nbviewer.ipython.org/urls/umich.box.com/shared/static/6m7f4lw9bdog241kqcmb.ipynb)
 
 #### Regularized model fitting
 
