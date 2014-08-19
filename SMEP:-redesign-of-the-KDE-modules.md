@@ -146,3 +146,26 @@ There are also some helpers:
   - ``_kernels.pyx`` contains a Cython implementation of the kernel functions, while ``_kernel_py.py`` has the pure-python implementation
   - ``cy_binning.pyx`` contains the Cython implementation of linear binning, adapted from the ``statsmodels`` code itself, while ``py_binning.py`` contains a simpler, pure-python, binning method.
   - ``math.pxd`` contains definitions of ``libc`` math functions that I needed and where not exported by default
+
+### Performance
+
+Here is a gist with a performance test: https://gist.github.com/PierreBdR/90e7f6dd72de13dcf9ee
+
+On my computer I obtain the following output:
+
+    n= 10000000.0 average time v1: 5.46428132057 seconds
+    n= 10000000.0 average time v2: 2.3874446551 seconds
+    n= 10000000.0 average time v3 (fft): 2.00666666031 seconds
+    n= 10000000.0 average time v4 (dct): 2.16459933917 seconds
+    bw1 = 0.0421814365282 -- bw2 = 0.0421814365282 -- bw3 = 0.0421814365282
+    x -> [-5.3790708367 ; 5.75612642225]
+    Absolute error iy1 -- y2 ~ 2.23230792331e-12
+    Relative error iy1 -- y2 ~ 4091.7609555
+    
+    Absolute error iy3 -- y2 ~ 1.98063444022e-13
+    Relative error iy3 -- y2 ~ 9.26272873809e-06
+    
+    Absolute error iy4 -- y2 ~ 6.52985430083e-15
+    Relative error iy4 -- y2 ~ 9.26148008014e-06
+
+As such, the implementation of ``pyqt_fit`` should be an improvement in term of speed, whether the FFT or CDT is used (unless I missed something).
