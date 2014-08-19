@@ -67,12 +67,15 @@ Of course, we should strive to get as efficient an implementation as possible. T
 __Note:__ I understand that the design I am suggested is heavily influenced by the one of ``pyqt_fit``. If you disagree with it, don't hesitate to discuss about it.
 
 The main ``KDE`` class is responsible for gathering all the data needed to perform the fitting. This means:
-  - The kernel to use
-  - The bandwidth estimation method or value
-  - Definition of the domain supporting the density (e.g. lower and upper bounds)
-  - The density estimation method
+
+1. Definition of the domain supporting the density (e.g. lower and upper bounds)
+2. The kernel to use
+3. The bandwidth estimation method or value
+4. The density estimation method
 
 Fitting the ``KDE`` object will provide a ``FittedKDE`` object that will forward the calls to the estimation method in order to provide a unified interface to the user and to the method. This means that users will be able to use flexible notations (i.e. single numbers, lists, numpy array, ...) but the method will be guaranteed to receive valid, indexable ``ndarray`` for everything.
+
+__Note:__ We have to be careful on how we define the fitting. For example, the bandwidth estimation may need to be done not on the original data, but on some transform of the data.
 
 ### Kernel definition
 
@@ -92,11 +95,50 @@ __Note:__ In other places in the ``statsmodels``, kernels also have their order 
 
 ### Bandwidth estimation
 
+The bandwidth estimation should be a simple object (or function) taking the data, the domain and the kernel.
+Of course the bandwidth estimator may have parameters on its own.
 
+__Note:__ I cannot think of anything else needed, but I don't have too much experience on these.
 
 ### Density estimation method
+
+This is where the magic really happen. To simplify code, the method can assume they will always be called through a proxy, and therefore always receive well-formed arrays. Other than that, they should implement at least the PDF method, the rest can be estimated numerically. I did some work to implement at least the same things as ``statsmodels`` and currently my methods offer:
+
+  - pdf
+  - cdf
+  - inverse cdf
+  - survival function
+  - inverse survival function
+  - hazard function
+  - cumulative hazard function
+
+All these methods exist in two flavours: by points or by grid. Also, the base class for estimation provides a numerical approximation for all these methods, so it is sufficient to implement point-wise estimation of the PDF to have all the other functions (although it may be slow).
 
 ## Caveat
 
 ## Existing code
 
+### ``statsmodels``
+
+In ``statsmodels``, the current version of the estimator is in the ``nonparametric`` module. In particular:
+
+  - the ``kde`` module contains the main ``UnivariateKDE`` object, acting both as interface and implementation of some functions. It also contains the estimation functions, in particular the point-wise and FFT-based one.
+  - the ``kernels`` module contains the various kernels. They are enumerated in the ``kde`` module in a dispatch table to match strings to object.
+  - the ``linbin`` module defines the linear binning method
+  - the ``kde_methods`` module defines a set of helpers
+  - the ``bandwidths`` module define bandwidth estimators, including a dispatch table to match strings to objects.
+
+### ``pyqt_fit``
+
+I am obviously more familiar with this package. Currently, the ``KDE`` object also work as proxy for the method. The organization is such that:
+
+  - the ``KDE1D`` object is in the ``kde`` module
+  - the kernels are in the ``kernels`` module
+  - the bandwidth selection methods are in the ``kde_bandwidth`` module
+  - the density estimation methods are in the ``kde_methods`` module
+
+There are also some helpers:
+
+  - ``_kernels.pyx`` contains a Cython implementation of the kernel functions, while ``_kernel_py.py`` has the pure-python implementation
+  - ``cy_binning.pyx`` contains the Cython implementation of linear binning, adapted from the ``statsmodels`` code itself, while ``py_binning.py`` contains a simpler, pure-python, binning method.
+  - ``math.pxd`` contains definitions of ``libc`` math functions that I needed and where not exported by default
