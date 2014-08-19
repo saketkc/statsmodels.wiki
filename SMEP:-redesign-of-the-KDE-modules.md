@@ -168,4 +168,4 @@ On my computer I obtain the following output:
     Absolute error iy4 -- y2 ~ 6.52985430083e-15
     Relative error iy4 -- y2 ~ 9.26148008014e-06
 
-As such, the implementation of ``pyqt_fit`` should be an improvement in term of speed, whether the FFT or CDT is used (unless I missed something).
+As such, the implementation of ``pyqt_fit`` should be an improvement in term of speed, whether the FFT or CDT is used (unless I missed something). It is worth noting that this performance has been achieved thanks to the efficient Cython binning I wrote based on the ``statsmodels`` implementation of @Padarn.
