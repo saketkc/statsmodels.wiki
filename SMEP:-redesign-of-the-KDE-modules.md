@@ -8,7 +8,7 @@ The current design of the KDE is not flexible enough to allow for inserting vari
 
 The purpose of this document is to provide a structure for the KDE module to allow for custom algorithms and easier experimentation later on. It should also allow the integration of the algorithms currently implemented in the ``kde`` module available on PyPI in the ``pyqt_fit`` package.
 
-The design should also allow for efficient implementation and should keep the current principles shared among the various fitting methods offered by ``statsmodels``.
+The design should also allow for efficient implementation and should keep the current principles shared among the various fitting methods offered by ``statsmodels``. In particular, it seems that ``statsmodels`` as a multi-process job mechanism, and it should be possible to use it.
 
 __To Discuss:__ In the current version of ``statsmodels`` the parametrization of algorithms using strings and dispatch tables is fairly ubiquitous. I would suggest to use a more pythonic approach and simply use objects with well defined API for all parts. To my mind, this has three advantages:
 
@@ -64,7 +64,37 @@ Of course, we should strive to get as efficient an implementation as possible. T
 
 ## Design of the modules
 
-Given the design goals, I suggest to have a single class en entry for all KDE, univariate or not. The choice or univariate algorithms (or the check in case the user specified the algorithm) can be done at fitting time.
+__Note:__ I understand that the design I am suggested is heavily influenced by the one of ``pyqt_fit``. If you disagree with it, don't hesitate to discuss about it.
+
+The main ``KDE`` class is responsible for gathering all the data needed to perform the fitting. This means:
+  - The kernel to use
+  - The bandwidth estimation method or value
+  - Definition of the domain supporting the density (e.g. lower and upper bounds)
+  - The density estimation method
+
+Fitting the ``KDE`` object will provide a ``FittedKDE`` object that will forward the calls to the estimation method in order to provide a unified interface to the user and to the method. This means that users will be able to use flexible notations (i.e. single numbers, lists, numpy array, ...) but the method will be guaranteed to receive valid, indexable ``ndarray`` for everything.
+
+### Kernel definition
+
+The kernels should provide simple kernels, of fixed variance and mean. I think we shouldn't be shy to add methods to the kernels as long as we can provide default numerical estimations based on the density itself. For example, in ``pyqt_fit``, the univariate kernels are only required to provide the PDF of the kernel, but may also provide:
+
+  - the upper and lower bound for the kernel
+  - an efficient cutting value for this kernel, i.e. a value ``c`` such that ``cdf(c) - cdf(-c) ~ 1``
+  - the cumulative distribution function
+  - the first partial moment
+  - the second partial moment
+  - the FFT of the kernel
+  - the DCT of the kernel
+
+But by inheriting the ``Kernel1D`` class, all of these methods but the bounds and cutting values are estimated from the PDF.
+
+__Note:__ In other places in the ``statsmodels``, kernels also have their order set.
+
+### Bandwidth estimation
+
+
+
+### Density estimation method
 
 ## Caveat
 
