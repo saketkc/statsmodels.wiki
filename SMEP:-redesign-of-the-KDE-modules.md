@@ -114,6 +114,10 @@ This is where the magic really happen. To simplify code, the method can assume t
 
 All these methods exist in two flavours: by points or by grid. Also, the base class for estimation provides a numerical approximation for all these methods, so it is sufficient to implement point-wise estimation of the PDF to have all the other functions (although it may be slow).
 
+__A word on grids and binning__
+
+The grid-based estimation methods can often make use of a good binning method. As such, it will be profitable to provide a separate binning class that can be accessed by the method when they need it. The class should take a series of points and weights, boundaries, and a number of bins, and whether the domain is simply bounded or cyclic. It should return a table of bins and for each bin the position of its centre.
+
 ## Caveat
 
 ## Existing code
