@@ -66,18 +66,18 @@ Of course, we should strive to get as efficient an implementation as possible. T
 
 __Note:__ I understand that the design I am suggested is heavily influenced by the one of ``pyqt_fit``. If you disagree with it, don't hesitate to discuss about it.
 
-The main ``KDE`` class is responsible for gathering all the data needed to perform the fitting. This means:
+The main module would still be ``nonparametric.kde``. It should contain the ``KDE`` class that is responsible for gathering all the data needed to perform the fitting. This means:
 
 1. Definition of the domain supporting the density (e.g. lower and upper bounds)
 2. The kernel to use
 3. The bandwidth estimation method or value
 4. The density estimation method
 
-Fitting the ``KDE`` object will provide a ``FittedKDE`` object that will forward the calls to the estimation method in order to provide a unified interface to the user and to the method. This means that users will be able to use flexible notations (i.e. single numbers, lists, numpy array, ...) but the method will be guaranteed to receive valid, indexable ``ndarray`` for everything.
+Fitting the ``KDE`` object will provide a ``FittedKDE`` object that will forward the calls to the estimation method in order to provide a unified interface to the user and to the method. This means that users will be able to use flexible notations (i.e. single numbers, lists, numpy array, ...) but the method will be guaranteed to receive valid, indexable ``ndarray`` for everything. There might be more than one ``FittedKDE`` class. For example, we might want to specialize the class for univariate estimation.
 
 __Note:__ We have to be careful on how we define the fitting. For example, the bandwidth estimation may need to be done not on the original data, but on some transform of the data.
 
-### Kernel definition
+### Kernel module: ``nonparametric.kernels``
 
 The kernels should provide simple kernels, of fixed variance and mean. I think we shouldn't be shy to add methods to the kernels as long as we can provide default numerical estimations based on the density itself. For example, in ``pyqt_fit``, the univariate kernels are only required to provide the PDF of the kernel, but may also provide:
 
@@ -93,14 +93,14 @@ But by inheriting the ``Kernel1D`` class, all of these methods but the bounds an
 
 __Note:__ In other places in the ``statsmodels``, kernels also have their order set.
 
-### Bandwidth estimation
+### Bandwidth estimation: ``nonparametric.bandwidths``
 
 The bandwidth estimation should be a simple object (or function) taking the data, the domain and the kernel.
 Of course the bandwidth estimator may have parameters on its own.
 
 __Note:__ I cannot think of anything else needed, but I don't have too much experience on these.
 
-### Density estimation method
+### Density estimation method: ``nonparametric.kde_methods``
 
 This is where the magic really happen. To simplify code, the method can assume they will always be called through a proxy, and therefore always receive well-formed arrays. Other than that, they should implement at least the PDF method, the rest can be estimated numerically. I did some work to implement at least the same things as ``statsmodels`` and currently my methods offer:
 
