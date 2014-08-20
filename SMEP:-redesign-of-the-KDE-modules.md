@@ -16,6 +16,11 @@ __To Discuss:__ In the current version of ``statsmodels`` the parametrization of
 2. this will make it easy for users to provide their own version of the algorithms if they want to
 3. IDE/shells can use objects more readily than strings for completion or for presenting help
 
+Comment (josef-pkt):
+We uses classes or instances as arguments heavily in other models, mainly RLM, GLM and GEE. In some cases for distributions, I (or we in scipy) use both where the user can either specify a string or a callable. (I just used again depatch based on string arguments in the covariance choices in the models, and didn't think about allowing functions or classes.)
+
+I don't see any problem using classes as arguments for the kernels, but I don't know whether, in the case of bandwidth choices the cross-validation, least squares and maximum likelihood methods are not too tightly integrated into the models to allow for bandwidth classes or functions that can be easily swapped.
+
 ## Main usage of the module
 
 As I see it, a simple session should look like this:
