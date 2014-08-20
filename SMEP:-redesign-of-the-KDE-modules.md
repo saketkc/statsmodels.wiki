@@ -43,6 +43,10 @@ If we want to specify some particular estimation method, for example assuming we
     >>> est = model.fit()
     >>> xs, ys = est.grid(2**20)  # The grid is likely to be non-uniform
 
+__Comment__
+(josef-pkt):
+In general we avoid setting attributes to influence the behavior. The main problem that we often have a hard time to avoid is "stale state". When an option has been changed, then we would need to keep track of which attributes will not be appropriate anymore. Our general solution was to put all options that influence the "state" of the models into the `__init__`, and if users want to change options, then they need a new instance which can hold a different "state".
+
 Fitted parameters can then be accessed as attributes:
 
     >>> print("Bandwidth = ", est.bandwidth)
@@ -80,6 +84,10 @@ The main module would still be ``nonparametric.kde``. It should contain the ``KD
 4. The density estimation method
 
 Fitting the ``KDE`` object will provide a ``FittedKDE`` object that will forward the calls to the estimation method in order to provide a unified interface to the user and to the method. This means that users will be able to use flexible notations (i.e. single numbers, lists, numpy array, ...) but the method will be guaranteed to receive valid, indexable ``ndarray`` for everything. There might be more than one ``FittedKDE`` class. For example, we might want to specialize the class for univariate estimation.
+
+__comment__
+josef-pkt:
+We stil have additionally the multivariate kde, with a different emphasis. So naming and structure should take this into account. Plus it would be possible to add a special 2d kde that could still efficiently use fft.
 
 __Note:__ We have to be careful on how we define the fitting. For example, the bandwidth estimation may need to be done not on the original data, but on some transform of the data.
 
