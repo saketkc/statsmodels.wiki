@@ -169,3 +169,10 @@ On my computer I obtain the following output:
     Relative error iy4 -- y2 ~ 9.26148008014e-06
 
 As such, the implementation of ``pyqt_fit`` should be an improvement in term of speed, whether the FFT or CDT is used (unless I missed something). It is worth noting that this performance has been achieved thanks to the efficient Cython binning I wrote based on the ``statsmodels`` implementation of @Padarn.
+
+## Documentation and tutorial
+
+The existing documentation in ``statsmodels`` is pretty minimal. I will offer to adapt the documentation and tutorial I wrote. The tutorial is here: http://pyqt-fit.readthedocs.org/en/latest/KDE_tut.html while the modules are there:
+  - http://pyqt-fit.readthedocs.org/en/latest/mod_kde.html
+  - http://pyqt-fit.readthedocs.org/en/latest/mod_kde_methods.html
+  - http://pyqt-fit.readthedocs.org/en/latest/mod_kernels.html
