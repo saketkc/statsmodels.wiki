@@ -6,11 +6,11 @@ __Status:__ Design
 
 The current design of the KDE is not flexible enough to allow for inserting various algorithms, for instance to allow for boundary correction.
 
-The purpose of this document is to provide a structure for the KDE module to allow for custom algorithms and easier experimentation later on. It should also allow the integration of the algorithms currently implemented in the ``kde`` module available on PyPI in the ``pyqt_fit`` package.
+The purpose of this document is to provide a structure for the KDE module to allow for custom algorithms and easier experimentation later on. It should also allow the integration of the algorithms currently implemented in the `kde` module available on PyPI in the `pyqt_fit` package.
 
-The design should also allow for efficient implementation and should keep the current principles shared among the various fitting methods offered by ``statsmodels``. In particular, it seems that ``statsmodels`` as a multi-process job mechanism, and it should be possible to use it.
+The design should also allow for efficient implementation and should keep the current principles shared among the various fitting methods offered by `statsmodels`. In particular, it seems that `statsmodels` as a multi-process job mechanism, and it should be possible to use it.
 
-__To Discuss:__ In the current version of ``statsmodels`` the parametrization of algorithms using strings and dispatch tables is fairly ubiquitous. I would suggest to use a more pythonic approach and simply use objects with well defined API for all parts. To my mind, this has three advantages:
+__To Discuss:__ In the current version of `statsmodels` the parametrization of algorithms using strings and dispatch tables is fairly ubiquitous. I would suggest to use a more pythonic approach and simply use objects with well defined API for all parts. To my mind, this has three advantages:
 
 1. this will force us to define and publish the interface, which is good for documentation
 2. this will make it easy for users to provide their own version of the algorithms if they want to
@@ -21,6 +21,10 @@ __Comments__
 We uses classes or instances as arguments heavily in other models, mainly RLM, GLM and GEE. In some cases for distributions, I (or we in scipy) use both where the user can either specify a string or a callable. (I just used again dispatch based on string arguments in the covariance choices in the models, and didn't think about allowing functions or classes.)
 
 I don't see any problem using classes as arguments for the kernels, but I don't know whether, in the case of bandwidth choices the cross-validation, least squares and maximum likelihood methods are not too tightly integrated into the models to allow for bandwidth classes or functions that can be easily swapped.
+
+__Comments__
+(PierreBdR):
+I will have a look at these methods. As I understand it (before examining the code itself), the cross-validation might need to fit the model, maybe more than once. But I don't see that as a real problem.
 
 ## Main usage of the module
 
@@ -46,6 +50,10 @@ If we want to specify some particular estimation method, for example assuming we
 __Comment__
 (josef-pkt):
 In general we avoid setting attributes to influence the behavior. The main problem that we often have a hard time to avoid is "stale state". When an option has been changed, then we would need to keep track of which attributes will not be appropriate anymore. Our general solution was to put all options that influence the "state" of the models into the `__init__`, and if users want to change options, then they need a new instance which can hold a different "state".
+
+__Comment__
+(PierreBdR):
+As I see it, the `KDE` class is nothing more than a place to set up carefully all the parameters you need. The `fit` method examines them all, and creates an appropriate estimator object. The estimator itself is read-only, so there is no options to corrupt the data. I like the attribute setting paradigm which avoid function calls with dozens of arguments, and also allows helper functions that would set parameters consistently for a given purpose.
 
 Fitted parameters can then be accessed as attributes:
 
