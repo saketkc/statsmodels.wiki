@@ -56,6 +56,10 @@ __Comment__
 (PierreBdR):
 As I see it, the `KDE` class is nothing more than a place to set up carefully all the parameters you need. The `fit` method examines them all, and creates an appropriate estimator object. The estimator itself is read-only, so there is no options to corrupt the data. I like the attribute setting paradigm which avoid function calls with dozens of arguments, and also allows helper functions that would set parameters consistently for a given purpose.
 
+__Comment__
+(josef-pkt)
+It depends on whether attribute setting can mess up the state. For example, in analogy to our other models, if the `FittedKDE` class holds on to the underlying `KDE` class and needs to get information from it, then a user that is setting an attribute after fit might cause incorrect 'state'. `FittedKDE` wouldn't access the information that was used in it's `fit` anymore but instead some arbitrarily changed information. Avoiding attribute setting makes it easier for users, because they don't have to learn which attributes can be set at which time, and which would make the results inconsistent. If the `FittedKDE` class does not hold on to the underlying `KDE` class, then there would be no 'state', attributes that could become inconsistent.
+(Aside: I spent many many hours hunting bugs based on some incorrectly changed or stale state, both in scipy.stats.distributions and statsmodels, so I'm very conservative and cautious in this. "defensive programming")
 Fitted parameters can then be accessed as attributes:
 
     >>> print("Bandwidth = ", est.bandwidth)
@@ -96,7 +100,7 @@ Fitting the ``KDE`` object will provide a ``FittedKDE`` object that will forward
 
 __comment__
 josef-pkt:
-We stil have additionally the multivariate kde, with a different emphasis. So naming and structure should take this into account. Plus it would be possible to add a special 2d kde that could still efficiently use fft.
+We still have additionally the multivariate kde, with a different emphasis. So naming and structure should take this into account. Plus it would be possible to add a special 2d kde that could still efficiently use fft.
 
 __Note:__ We have to be careful on how we define the fitting. For example, the bandwidth estimation may need to be done not on the original data, but on some transform of the data.
 
