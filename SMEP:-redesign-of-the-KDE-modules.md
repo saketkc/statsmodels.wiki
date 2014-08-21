@@ -38,7 +38,8 @@ As I see it, a simple session should look like this:
     >>> xs = np.r_[0:10:1024j]
     >>> ys = est(xs) # Estimate the KDE on a defined set of points
     >>> YS = est.cdf(xs) # Estimate the cumulative distribution function
-    >>> xs, ys = est.grid(2**20)  # Estimate the KDE on a grid so as to be as efficient as possible
+    >>> xs, ys = est.grid(2**20)  # Estimate the PDF on a grid so as to be as efficient as possible
+    >>> _, Ys = est.cdf_grid(2**20) # Estimate the CDF on a grid -- xs should be the same as for the PDF
 
 If we want to specify some particular estimation method, for example assuming we have an object ``log_transformed`` that would estimated the distribution in log-space:
 
