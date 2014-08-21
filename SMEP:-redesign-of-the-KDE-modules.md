@@ -145,7 +145,15 @@ __A word on grids and binning__
 
 The grid-based estimation methods can often make use of a good binning method. As such, it will be profitable to provide a separate binning class that can be accessed by the method when they need it. The class should take a series of points and weights, boundaries, and a number of bins, and whether the domain is simply bounded or cyclic. It should return a table of bins and for each bin the position of its centre.
 
-## Caveat
+## Caveats
+
+We need to be extra careful not to prevent future algorithms. In particular for the bandwidth calculation, and for fancy estimation methods that might transform the data, even before the bandwidth is estimated.
+
+In particular, we want to be able to implement:
+
+  - TransformKDE -- The KDE is computed in a different space
+  - Botev et al. 2010 [1] -- A different KDE, that in the end compute a bandwidth for each point: http://arxiv.org/pdf/1011.2602.pdf
+  - Cross-validation estimator, that needs the KDE estimator
 
 ## Existing code
 
@@ -203,3 +211,8 @@ The existing documentation in ``statsmodels`` is pretty minimal. I will offer to
   - http://pyqt-fit.readthedocs.org/en/latest/mod_kde.html
   - http://pyqt-fit.readthedocs.org/en/latest/mod_kde_methods.html
   - http://pyqt-fit.readthedocs.org/en/latest/mod_kernels.html
+
+## References
+
+[1] Z. I. Botev, J. F. Grotowski, and D. P. Kroese. Kernel density
+estimation via diffusion. The Annals of Statistics, 38(5):2916-2957, 2010.
