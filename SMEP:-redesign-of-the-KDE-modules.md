@@ -65,6 +65,12 @@ Fitted parameters can then be accessed as attributes:
     >>> print("Bandwidth = ", est.bandwidth)
     >>> print("method = ", est.method) # Method really used, may be different than the one selected!
 
+__Comment__
+(Padarn)
+I like PierreBdR's design concept, but I do think it depends on how users are planning on using the KDE classes. This way of setting up KDE objects makes a lot of sense if multiple instances are created, otherwise it seems somewhat unnecessary. 
+
+If we do it this way, we will want to be careful that simple changes to the kde (changing the bandwidth manually for example) are efficient, and the KDE class can use the previous solution stored in a FittedKDE.
+
 ## Functions that are needed
 
 Of course, we should at least offer the same functions as are available right now. This include:
