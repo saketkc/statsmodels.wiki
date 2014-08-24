@@ -108,6 +108,10 @@ __comment__
 josef-pkt:
 We still have additionally the multivariate kde, with a different emphasis. So naming and structure should take this into account. Plus it would be possible to add a special 2d kde that could still efficiently use fft.
 
+__Comment__
+(Padarn)
+With regards to the "density estimation methods", do you have some standard references? I've come across these transformation methods plenty, but only in scattered papers. I haven't got a good solid reference that collects them together.
+
 __Note:__ We have to be careful on how we define the fitting. For example, the bandwidth estimation may need to be done not on the original data, but on some transform of the data.
 
 ### Kernel module: ``nonparametric.kernels``
