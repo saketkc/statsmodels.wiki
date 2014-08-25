@@ -60,7 +60,7 @@ Please post your contributions below!
 
 + Relative risk logistic regression [HTML View] (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/60n20u2i871xzd7q21gl.ipynb)
 
-+ GLM simulation studies [HTML View] (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/n0nsh9d765t3snl907vc.ipynb)
++ Gamma GLM [HTML View] (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/n0nsh9d765t3snl907vc.ipynb)
 
 #### Scatterplot smoothing (lowess)
 
