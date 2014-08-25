@@ -71,6 +71,10 @@ I like PierreBdR's design concept, but I do think it depends on how users are pl
 
 If we do it this way, we will want to be careful that simple changes to the kde (changing the bandwidth manually for example) are efficient, and the KDE class can use the previous solution stored in a FittedKDE.
 
+__Comment__
+(PierreBdR)
+I think the `FittedKDE` object shouldn't hold a reference to the original `KDE` object, but rather a shallow copy of what it needs. This rises the question of deep'copy of the arguments at the level of the KDE, but we'll see that later. As for efficient modifications of the parameters, I will offer a first implementation in which the method gets to decide what can be efficiently changed. This might be dangerous, but what can be changed depends on what is pre-computed during fitting. SO I will try and we'll see if that's a good thing of not.
+
 ## Functions that are needed
 
 Of course, we should at least offer the same functions as are available right now. This include:
@@ -111,6 +115,10 @@ We still have additionally the multivariate kde, with a different emphasis. So n
 __Comment__
 (Padarn)
 With regards to the "density estimation methods", do you have some standard references? I've come across these transformation methods plenty, but only in scattered papers. I haven't got a good solid reference that collects them together.
+
+__Comment__
+(PierreBdR)
+No, I don't have a reference. But the maths behind aren't really complicated and they're all here: http://pyqt-fit.readthedocs.org/en/latest/mod_kde_methods.html#pyqt_fit.kde_methods.TransformKDE1DMethod
 
 __Note:__ We have to be careful on how we define the fitting. For example, the bandwidth estimation may need to be done not on the original data, but on some transform of the data.
 
@@ -164,6 +172,10 @@ In particular, we want to be able to implement:
   - TransformKDE -- The KDE is computed in a different space
   - Botev et al. 2010 [1] -- A different KDE, that in the end compute a bandwidth for each point: http://arxiv.org/pdf/1011.2602.pdf
   - Cross-validation estimator, that needs the KDE estimator
+
+### Copy of the data
+
+There is an important question about deep vs. shallow copy of the data. Obviously, shallow copy is much much more efficient. But deep copy is a lot safer. For now, I will use shallow copy whenever possible. I'll make sure copy is always explicit, so it can be changed later (e.g. using property setters).
 
 ## Existing code
 
