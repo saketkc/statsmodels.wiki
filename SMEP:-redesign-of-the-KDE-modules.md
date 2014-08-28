@@ -75,6 +75,10 @@ __Comment__
 (PierreBdR)
 I think the `FittedKDE` object shouldn't hold a reference to the original `KDE` object, but rather a shallow copy of what it needs. This rises the question of deep'copy of the arguments at the level of the KDE, but we'll see that later. As for efficient modifications of the parameters, I will offer a first implementation in which the method gets to decide what can be efficiently changed. This might be dangerous, but what can be changed depends on what is pre-computed during fitting. SO I will try and we'll see if that's a good thing of not.
 
+__Comment__
+(Padarn)
+I'm having a hard time envisioning a use case that makes this extra layer of complexity necessary personally.. but my use of the density estimates has been fairly basic to be honest. Will be interested to see how what you're describing look.s
+
 ## Functions that are needed
 
 Of course, we should at least offer the same functions as are available right now. This include:
