@@ -187,6 +187,13 @@ If the first dimension is the variable, this also has the advantage to allow for
 
     >>> est.pdf(meshgrid(r_[0:10:11j],r_[0:10:11j]))
 
+To be fair, there is one big disadvantage to this notation: entering points by hand is not as easy. For example, to estimate the pdf on points (0,0), (-1,-2) and (2,3) you would need to use either form:
+
+   >>> est.pdf([[0,-1,2], [0,-2,3]])
+   >>> est.pdf(transpose([[0,0], [-1,-2], [2,3]]))
+
+Which is not quite as nice, but maybe not that bad either.
+
 ## Existing code
 
 ### ``statsmodels``
