@@ -177,6 +177,16 @@ In particular, we want to be able to implement:
 
 There is an important question about deep vs. shallow copy of the data. Obviously, shallow copy is much much more efficient. But deep copy is a lot safer. For now, I will use shallow copy whenever possible. I'll make sure copy is always explicit, so it can be changed later (e.g. using property setters).
 
+### Shape of multi-dimensional arrays
+
+The current implementation of the MultivariateKDE accepts data as a list of points. This is in contrast to the scipy implementation, but also to the KernelReg as both of them accept the data as a list of variables (i.e. each dimension is on a different line). It also worth noting that the `numpy.atleast_2d` function will add 1s on the left of the array.
+
+For these reasons, I suggest to swap the lines and columns to match what is already used elsewhere.
+
+If the first dimension is the variable, this also has the advantage to allow for free shape for the input arrays when specifying evaluation points. For example in a 2D problem, one could submit a 2x10x10 array as a grid and receive a 10x10 array answer, keeping the grid. Given an estimator, the following become possible:
+
+    >>> est.pdf(meshgrid(r_[0:10:11j],r_[0:10:11j]))
+
 ## Existing code
 
 ### ``statsmodels``
