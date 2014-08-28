@@ -187,7 +187,7 @@ For example, to estimate the pdf on points (0,0), (-1,-2) and (2,3) you would us
 
     >>> est.pdf([[0,0], [-1,-2], [2,3]])
 
-Using the last index for the variable, allows to use the first indexes to shape the output. For example in a 2D problem, one could submit a 10x10x2 array as a grid and receive a 10x10 array answer, keeping the grid. Given an estimator, the following become possible:
+Using the last index for the variable, allows to use the first indexes to shape the output. For example in a 2D problem, one could submit a 11x11x2 array as a grid and receive a 11x11 array answer, keeping the grid, with a code like:
 
     >>> est.pdf(transpose(meshgrid(r_[0:10:11j],r_[0:10:11j])))
 
