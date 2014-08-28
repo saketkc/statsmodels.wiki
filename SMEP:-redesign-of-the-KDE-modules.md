@@ -179,20 +179,17 @@ There is an important question about deep vs. shallow copy of the data. Obviousl
 
 ### Shape of multi-dimensional arrays
 
-The current implementation of the MultivariateKDE accepts data as a list of points. This is in contrast to the scipy implementation, but also to the KernelReg as both of them accept the data as a list of variables (i.e. each dimension is on a different line). It also worth noting that the `numpy.atleast_2d` function will add 1s on the left of the array.
+Most of scipy statistical functions and statsmodels use Fortran ordering for arrays, which means the last index is the one selecting the variable.
 
-For these reasons, I suggest to swap the lines and columns to match what is already used elsewhere.
+There are two significant exceptions: `statsmodels.nonparametric.KernelReg` and `scipy.stats.gaussian_kde`. The former should probably be corrected, the latter reported.
 
-If the first dimension is the variable, this also has the advantage to allow for free shape for the input arrays when specifying evaluation points. For example in a 2D problem, one could submit a 2x10x10 array as a grid and receive a 10x10 array answer, keeping the grid. Given an estimator, the following become possible:
+For example, to estimate the pdf on points (0,0), (-1,-2) and (2,3) you would use:
 
-    >>> est.pdf(meshgrid(r_[0:10:11j],r_[0:10:11j]))
+    >>> est.pdf([[0,0], [-1,-2], [2,3]])
 
-To be fair, there is one big disadvantage to this notation: entering points by hand is not as easy. For example, to estimate the pdf on points (0,0), (-1,-2) and (2,3) you would need to use either form:
+Using the last index for the variable, allows to use the first indexes to shape the output. For example in a 2D problem, one could submit a 10x10x2 array as a grid and receive a 10x10 array answer, keeping the grid. Given an estimator, the following become possible:
 
-    >>> est.pdf([[0,-1,2], [0,-2,3]])
-    >>> est.pdf(transpose([[0,0], [-1,-2], [2,3]]))
-
-Which is not quite as nice, but maybe not that bad either.
+    >>> est.pdf(transpose(meshgrid(r_[0:10:11j],r_[0:10:11j])))
 
 ## Existing code
 
