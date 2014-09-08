@@ -54,6 +54,8 @@ Please post your contributions below!
 + L1 regularized logistic regression with data from medical utilization studies [HTML View]
 (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/az63gav7ly7y7jbxe9zd.ipynb)
  
++ L1 linear regression for a diabetes data set [HTML View](https://umich.box.com/shared/static/rg4sbfag376a5ffbhs47.ipynb)
+
 #### Generalized Linear Models
 
 + Logistic regression power analysis using simulation [HTML View] (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/ttstmmi3ushthhkl0g33.ipynb)
