@@ -110,7 +110,7 @@ Please post your contributions below!
 (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/mlc77aixvwl43xe9vvjf.ipynb?create=1)
 
 + GEE for repeated measures of outcomes that are proportions [HTML view] 
-(http://nbviewer.ipython.org/urls/umich.box.com/shared/static/mlc77aixvwl43xe9vvjf.ipynb?create=1)
+(http://nbviewer.ipython.org/urls/umich.box.com/shared/static/y0azjuau3t21b7p11m56.ipynb)
 
 + GEE analyses of test score data with nested dependence [HTML view] 
 (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/wt4jlup9nwbt2d69xvm6.ipynb?create=1)
