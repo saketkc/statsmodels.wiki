@@ -1,6 +1,6 @@
 Welcome to the statsmodels wiki!
 
-[![Coverage Status](https://coveralls.io/repos/statsmodels/statsmodels/badge.png?branch=master)](https://coveralls.io/r/statsmodels/statsmodels?branch=master)
+[![Coverage Status](https://coveralls.io/repos/statsmodels/statsmodels/badge.png?branch=master)](https://coveralls.io/r/statsmodels/statsmodels?branch=master)       [![Build Status](https://travis-ci.org/statsmodels/statsmodels.svg?branch=master)](https://travis-ci.org/statsmodels/statsmodels)
 
 ## Examples
 
