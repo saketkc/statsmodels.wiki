@@ -89,7 +89,7 @@ Please post your contributions below!
 #### Linear Mixed Models
 
 + Two examples using both R (LME4) and Statsmodels [HTML View]
-(http://nbviewer.ipython.org/urls/umich.box.com/shared/static/mmgp8ztqnt1kvhmw1kd9.ipynb)
+(http://nbviewer.ipython.org/urls/umich.box.com/shared/static/6tfc1e0q6jincsv5pgfa.ipynb)
 
 + Regression analysis of healthcare spending in Vietnam, using mixed models and GEE.  Stata results provided for comparison. [HTML View]
 (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/lc6uf6dmabmitjbup3yt.ipynb)
