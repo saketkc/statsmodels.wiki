@@ -71,8 +71,7 @@ Statsmodels includes now a general purpose Kalman filter and state space model. 
 - Additional models: VAR, VARMA, structural time series, dynamic factors, etc. (there are many more)
 - Additional estimation capability: EM algorithm, exact diffuse initialization
 - Additional post-estimation capability: test residuals for normality, heteroskedasticity, serial correlation (these should be very easy, not worth a GSOC unless there was more added)
-- Additional techniques: switching models (add the Kim filter which is a state space generalization of the Hamilton filter), non-linear and / or non-Gaussian filtering (see chapters 9 and 10 of the Durbin and Koopman book; examples include adding support for exponential family errors, stochastic volatility models, the extended Kalman filter, and
-the unscented Kalman filter).
+- Additional techniques: switching models (add the Kim filter which is a state space generalization of the Hamilton filter), non-linear and / or non-Gaussian filtering (see chapters 9 and 10 of the Durbin and Koopman book; examples include adding support for exponential family errors, stochastic volatility models, the extended Kalman filter, and the unscented Kalman filter).
 
 difficulty: medium to high
 
