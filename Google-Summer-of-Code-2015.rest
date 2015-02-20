@@ -1,5 +1,6 @@
-Statsmodels has participated for five years in GSOC under the umbrella of the the Python Software Foundation.
-The focus in previous years has been on adding new models. Our priority for 2014 is to improve the current codebase and to finish and integrate models and function that are work in progress, and need refactoring, additional unit tests and the addition of missing functionality. 
+Statsmodels has participated for six years in GSOC under the umbrella of the the Python Software Foundation.
+The focus in previous years has been on adding new models. There are still several areas where statsmodels is missing commonly used models, we also have several models that have been worked on but still need work to finish, add unit tests and integrate into statsmodels, and finally there are several areas where existing models can be extended.
+One important consideration in the selection of the project is the background of the student, and it is an advantage if the student is familiar with the topic and may be using it also in her or his research.
 
 Introduction
 ------------
@@ -9,25 +10,27 @@ Statsmodels is a library for statistics and econometrics written in Python with 
 Guidelines & requirements
 -------------------------
 
-Statsmodels will participate in GSoC 2014 under the `umbrella of Python Software Foundation <(https://wiki.python.org/moin/SummerOfCode/2014)>`_. (subject to approval by the PSF)
+Statsmodels will participate in GSoC 2015 under the `umbrella of Python Software Foundation <(https://wiki.python.org/moin/SummerOfCode/2014)>`_. (subject to approval by the PSF)
 
 PSF student guidelines: http://wiki.python.org/moin/SummerOfCode/Expectations
 
 `Advice on writing a proposal <http://turnbull.sk.tsukuba.ac.jp/Blog/SPAM.txt#how-to-spam-in-detail>`_ (written with the Mailman project in mind, but generally applicable)
 
 
-The most important requirement that we expect from students is a sufficient background in statistics or econometrics. Students should be comfortable with Python (intermediate level). Knowing how to use Git is also important; this can be learned before the official start of GSoC if needed though.
+The most important requirement that we expect from students is a sufficient background in statistics or econometrics. Students should be comfortable with Python (intermediate level). Knowing how to use Git is also important; this can be learned before the official start of GSoC if needed.
 
 Advice
 ------
 
-Potential candidates should to take a look at the guidelines on how to contribute to statsmodels. Making a small enhancement\/bugfix\/documentation fix\/etc (does not need to be related to your proposal) to statsmodels already before applying for the GSoC is a requirement from the PSF; it can help you get some idea how things would work during the GSoC.
+Potential candidates should take a look at the guidelines on how to contribute to statsmodels. Making a small enhancement\/bugfix\/documentation fix\/etc (does not need to be related to your proposal) to statsmodels already before applying for the GSoC is a requirement from the PSF; it can help you get some idea how things would work during the GSoC.
 
 Start on your proposal early, post a draft to the mailing list and iterate based on the feedback you receive. This will not only improve the quality of your proposal, but also help you find a suitable mentor.
 
 
 Ideas
 -----
+
+We encourage students to propose their own projects, but we also have several areas that are relatively high on our priority list. Our priority list is flexible, and it is important that the topic matches the interest and background of the student.
 
 The general objective is to increase unit test coverage, bring pull requests and higher priority code in the sandbox into a condition so they can be merged. Additional improvements and enhancements can also be added to the current core code. There are many improvements that will not require a large amount of time, below are a non-exhaustive list of ideas, that are mostly larger in terms of the required time.
 The issues on github will provide a starting point for most cases.
