@@ -65,6 +65,8 @@ Other possible projects
 - bring your own
 
 - regularization, penalized estimation on top of existing models
+- ...
+- ...
 
 
 
@@ -92,7 +94,7 @@ Migrate **Pandas.stats** to statsmodels: see https://github.com/pydata/pandas/is
 More
 ~~~~
 
-TODO: rearranged
+TODO: rearrange
 
 In Statistics, some examples for possible projects are
 
