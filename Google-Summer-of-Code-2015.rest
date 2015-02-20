@@ -32,36 +32,67 @@ Ideas
 
 We encourage students to propose their own projects, but we also have several areas that are relatively high on our priority list. Our priority list is flexible, and it is important that the topic matches the interest and background of the student.
 
-The general objective is to increase unit test coverage, bring pull requests and higher priority code in the sandbox into a condition so they can be merged. Additional improvements and enhancements can also be added to the current core code. There are many improvements that will not require a large amount of time, below are a non-exhaustive list of ideas, that are mostly larger in terms of the required time.
+
+Add Maximum Likelihood Models for other distributions
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+This is a relatively easy project in the sense that it can largely follow the existing patterns of current models. There is a large variety of distributions that can be added as Maximum Likelihood Models. One example are additional countmodels, zero-inflated, hurdle models, generalized distributions like generalized Poisson or NegativeBinomial, Poisson-inverse Gaussian and so on. Another example would be parametric survival or failure models, especially accelerated failure time models and similar. Another area that is not yet covered are models for compositional data (shares or proportions that add up to one, or to a constant).
+
+Panel Data
+~~~~~~~~~~
+
+This is still one large category of basic models that are currently missing in statsmodels. There is a pull request for the standard econometrics model, but no work for extensions or for dynamic panel data models.
+
+Mixed Effects Models
+~~~~~~~~~~~~~~~~~~~~
+
+statsmodels has now the basic linear mixed effects model. These can be extended to more general cases for the linear models, or extended to non-gaussian models like generalized linear models or discrete models.
+
+Survival Models
+~~~~~~~~~~~~~~~
+
+statsmodels has Cox proportional hazard model included and a pull request for Kaplan-Meier and similar that is almost finished. One possible extension would be to extend Cox proportional hazard model to time varying explanatory variables, and add a Poisson or generalized linear model representation that can be used for semi-parametric estimation, e.g. using splines for the baseline hazard.
+
+Propensity score matching, and treatment effects estimation
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+This is another area that is currently missing in statsmodels. There are some projects outside of statsmodels that implement partially implement it in Python. One possibility is to implement the equivalent of Stata's psmatch or the new tseffects, or similar packages in R, or GSOC sized parts of it.
+
+
+Other possible projects
+~~~~~~~~~~~~~~~~~~~~~~~
+
+- bring your own
+
+- regularization, penalized estimation on top of existing models
+
+
+
+
+Cleanup, Refactor and integrate unfinished projects
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The general objective is to increase unit test coverage and to bring pull requests and higher priority code in the sandbox into a condition so they can be merged. Additional improvements and enhancements can also be added to the current core code. There are many improvements that will not require a large amount of time, below are a non-exhaustive list of ideas, that are mostly larger in terms of the required time.
 The issues on github will provide a starting point for most cases.
 
-A second set of possible projects is in areas of statistics where statsmodels currently still has major gaps.
-
-Examples:
-
 Close gaps in **unit test coverage** and fix bugs if necessary: Almost all core code has good functional coverage (verifying correctness) but less common code paths and unusual user inputs are insufficiently tested. Some code on the "fringes" has insufficient test coverage. Some functions need updating for the full integration with and support of pandas data structures.
-
-**nonparametric**: kernel density estimation and kernel regression: part of it needs additional improvements, part of kernel regression is in the sandbox and needs unit test, bug fixes and some missing pieces.
 
 **system of equations, simultaneous equations**: a previous GSOC project that needs to be updated to the current 
 statsmodels code base, plus missing test coverage, and possibly additional results.
 
 **repeated measures anova**: rewrite code in pull request to integrate with pandas and conform to statsmodels code structure.
 
-**other Pull Requests**: ...
-
 Migrate **Pandas.stats** to statsmodels: see https://github.com/pydata/pandas/issues/6077
 
-stats
 **Power and effect size**: Currently power and sample size calculation provide mainly a low level interface. We need additional effect size calculations and additional functions that make power and sample size calculations easier to use.
 
-**Bootstrap**, resampling methods: we have bootstrap methods incorporated in several modesl, and there are additional examples and scripts inside and outside of statsmodels. statsmodels is still missing a consistent framework, helper functions and integration of it with existing models.
+**Bootstrap**, resampling methods: we have bootstrap methods incorporated in several models, and there are additional examples and scripts inside and outside of statsmodels. statsmodels is still missing a consistent framework, helper functions and integration of it with existing models.
 
-...
 
-and there are many more areas (see our github Issues, and some SMEPs have related comments) 
+More
+~~~~
 
----
+TODO: rearranged
 
 In Statistics, some examples for possible projects are
 
