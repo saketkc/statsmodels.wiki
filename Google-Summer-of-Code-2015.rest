@@ -102,7 +102,7 @@ Other possible projects
 **bring your own**
 
 **penalization or regularization approaches for generalized linear or maximum likelihood models** 
-Currently the only model with penalized estimation is L1-penalization for discrete models. We don't want to duplicate the excellent facilities of scikit-learn, but there is a large range of use cases and models
+Currently the only models with penalized estimation are L1-penalization for discrete models, and L1/L2 penalization for linear models and Cox proportional hazards models. We don't want to duplicate the excellent facilities of scikit-learn, but there is a large range of use cases and models
 
 **classical multivariate analysis:**
 pca, factor analysis and canonical correlation analysis
