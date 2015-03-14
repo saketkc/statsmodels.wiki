@@ -95,7 +95,7 @@ mentor: Kerby Shedden, Josef Perktold
 Propensity score matching, and treatment effects estimation
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-This is another area that is currently missing in statsmodels. There are some projects outside of statsmodels that implement partially implement it in Python. One possibility is to implement the equivalent of Stata's psmatch or the new tseffects, or similar packages in R, or GSOC sized parts of it.
+This is another area that is currently missing in statsmodels. There are some projects outside of statsmodels that implement partially implement it in Python. One possibility is to implement the equivalent of Stata's psmatch or the new tseffects, or similar packages in R, or GSOC sized parts of it. `Pr #2288 <https://github.com/statsmodels/statsmodels/pull/2288>`_ has an implementation of the basic parts, related discussion is in `issue #858 <https://github.com/statsmodels/statsmodels/issues/858>`_
 
 difficulty: intermediate
 
