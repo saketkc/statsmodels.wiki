@@ -32,12 +32,12 @@ Ideas
 
 We encourage students to propose their own projects, but we also have several areas that are relatively high on our priority list. Our priority list is flexible, and it is important that the topic matches the interest and background of the student.
 
-Note the difficulty level depends on the statistics/econometrics background and on the familiarity with the current statsmodels code.
+Note the difficulty level depends on the statistics/econometrics background and on the familiarity with the current statsmodels code. 
 
 common to all projects:
 
-**domain-specific** knowledge: high level of statistics or econometrics knowledge for the specific topic
-**programming language:** Python, intermediate level
+ - **domain-specific** knowledge: high level of statistics or econometrics knowledge for the specific topic
+ - **programming language:** Python, intermediate level
 
 
 Add Maximum Likelihood Models for other distributions
