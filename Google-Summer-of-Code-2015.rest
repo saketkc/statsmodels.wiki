@@ -52,7 +52,7 @@ mentor: Josef Perktold
 Panel Data
 ~~~~~~~~~~
 
-This is still one large category of basic models that are currently missing in statsmodels. There is a pull request for the standard econometrics model (PR #1133), but no work for extensions or for dynamic panel data models.
+This is still one large category of basic models that are currently missing in statsmodels. There is a pull request for the standard econometrics model (`PR #1133 <https://github.com/statsmodels/statsmodels/pull/1133>`_ ), but no work for extensions or for dynamic panel data models.
 
 difficulty: intermediate
 
