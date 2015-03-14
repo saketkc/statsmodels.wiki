@@ -34,13 +34,18 @@ We encourage students to propose their own projects, but we also have several ar
 
 Note the difficulty level depends on the statistics/econometrics background and on the familiarity with the current statsmodels code.
 
+common to all projects:
+
+**domain-specific** knowledge: high level of statistics or econometrics knowledge for the specific topic
+**programming language:** Python, intermediate level
+
 
 Add Maximum Likelihood Models for other distributions
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 This is a relatively easy project in the sense that it can largely follow the existing patterns of current models. There is a large variety of distributions that can be added as Maximum Likelihood Models. One example are additional countmodels, zero-inflated, hurdle models, generalized distributions like generalized Poisson or NegativeBinomial, Poisson-inverse Gaussian and so on. Another example would be parametric survival or failure models, especially accelerated failure time models and similar. Another area that is not yet covered are models for compositional data (shares or proportions that add up to one, or to a constant).
 
-difficulty: low
+difficulty: easy to intermediate
 
 mentor: Josef Perktold
 
@@ -49,7 +54,7 @@ Panel Data
 
 This is still one large category of basic models that are currently missing in statsmodels. There is a pull request for the standard econometrics model, but no work for extensions or for dynamic panel data models.
 
-difficulty: low to medium
+difficulty: intermediate
 
 mentor: Kevin Sheppard?, Josef Perktold
 
@@ -59,7 +64,7 @@ Mixed Effects Models
 
 statsmodels has now the basic linear mixed effects model. These can be extended to more general cases for the linear models, or extended to non-gaussian models like generalized linear models or discrete models.
 
-difficulty: high
+difficulty: hard
 
 mentor: Kerby Shedden, Josef Perktold
 
@@ -73,7 +78,7 @@ Statsmodels includes now a general purpose Kalman filter and state space model. 
 - Additional post-estimation capability: test residuals for normality, heteroskedasticity, serial correlation (these should be very easy, not worth a GSOC unless there was more added)
 - Additional techniques: switching models (add the Kim filter which is a state space generalization of the Hamilton filter), non-linear and / or non-Gaussian filtering (see chapters 9 and 10 of the Durbin and Koopman book; examples include adding support for exponential family errors, stochastic volatility models, the extended Kalman filter, and the unscented Kalman filter).
 
-difficulty: medium to high
+difficulty: intermediate to hard
 
 mentor: Chad Fulton
 
@@ -83,7 +88,7 @@ Survival Models
 
 statsmodels has Cox proportional hazard model included and a pull request for Kaplan-Meier and similar that is almost finished. One possible extension would be to extend Cox proportional hazard model to time varying explanatory variables, and add a Poisson or generalized linear model representation that can be used for semi-parametric estimation, e.g. using splines for the baseline hazard.
 
-difficulty: medium
+difficulty: intermediate
 
 mentor: Kerby Shedden, Josef Perktold
 
@@ -92,7 +97,7 @@ Propensity score matching, and treatment effects estimation
 
 This is another area that is currently missing in statsmodels. There are some projects outside of statsmodels that implement partially implement it in Python. One possibility is to implement the equivalent of Stata's psmatch or the new tseffects, or similar packages in R, or GSOC sized parts of it.
 
-difficulty: medium
+difficulty: intermediate
 
 mentor: Josef Perktold, Kerby Shedden
 
@@ -108,7 +113,6 @@ Currently the only models with penalized estimation are L1-penalization for disc
 pca, factor analysis and canonical correlation analysis
 There are algorithm for some of this in other python packages, but they either don't provide the full statistical model or don't have the associated statistical results for it. PCA is now available in statsmodels.
 
-
 - ...
 - ...
 
@@ -118,7 +122,7 @@ There are algorithm for some of this in other python packages, but they either d
 Cleanup, Refactor and integrate unfinished projects
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-difficulty: very high for GSOC, requires familiarity with large parts of current statsmodels code.
+difficulty: hard for GSOC, requires familiarity with large parts of current statsmodels code.
 
 The general objective is to increase unit test coverage and to bring pull requests and higher priority code in the sandbox into a condition so they can be merged. Additional improvements and enhancements can also be added to the current core code. There are many improvements that will not require a large amount of time, below are a non-exhaustive list of ideas, that are mostly larger in terms of the required time.
 The issues on github will provide a starting point for most cases.
