@@ -5,7 +5,7 @@ One important consideration in the selection of the project is the background of
 Introduction
 ------------
 
-Statsmodels is a library for statistics and econometrics written in Python with some extension using cython. It contains by now many of the most commonly used models for estimation, hypothesis tests and statistical graphs. See our `documentation <http://statsmodels.sourceforge.net/devel/>`_ for more information 
+Statsmodels is a library for statistics and econometrics written in Python with some extension using cython. It contains by now many of the most commonly used models for estimation, hypothesis tests and statistical graphs. See our `documentation <http://statsmodels.sourceforge.net/devel/>`_ for more information. The `developer pages <http://statsmodels.sourceforge.net/devel/dev/index.html>`_ describe in more details how to make contributions to statsmodels and our work flow for pull requests. Our `issues <https://github.com/statsmodels/statsmodels/issues>`_ are also on github, which include bug reports and wishlist items amd enhancement plans and ideas.
 
 Guidelines & requirements
 -------------------------
