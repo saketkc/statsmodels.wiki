@@ -10,7 +10,7 @@ Statsmodels is a library for statistics and econometrics written in Python with 
 Guidelines & requirements
 -------------------------
 
-Statsmodels will participate in GSoC 2015 under the `umbrella of Python Software Foundation <(https://wiki.python.org/moin/SummerOfCode/2014)>`_. (subject to approval by the PSF)
+Statsmodels will participate in GSoC 2015 under the `umbrella of Python Software Foundation <(https://wiki.python.org/moin/SummerOfCode/2014)>`_.
 
 PSF student guidelines: http://wiki.python.org/moin/SummerOfCode/Expectations
 
